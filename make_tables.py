@@ -5,7 +5,7 @@ Writes into generated/: tab_rules4.tex (percent of oracle by rule, four re-ranke
 by configuration of re-ranker and reader) and fig_answer_depth.pdf (answer F1 against the number of
 passages).  Configurations whose output files do not exist yet are skipped and listed on screen.
 
-Usage: python make_tables_draft.py
+Usage: python make_tables.py
 """
 import json
 import re
@@ -13,7 +13,7 @@ from pathlib import Path
 
 import pandas as pd
 
-HERE = Path(__file__).resolve().parent; OUT = HERE.parent.parent / "out"; GEN = HERE / "generated"
+HERE = Path(__file__).resolve().parent; OUT = HERE / "out"; GEN = HERE / "generated"
 
 
 def write(name, source, lines):
@@ -105,4 +105,4 @@ def figure():
 
 
 if __name__ == "__main__":
-    rules4(); labelcurve(); answers(); figure()
+    GEN.mkdir(exist_ok=True); rules4(); labelcurve(); answers(); figure()

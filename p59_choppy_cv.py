@@ -47,7 +47,7 @@ def run(CH, X, C, Xev, Cev, seed, lr):
 
 
 def cells():
-    spec = importlib.util.spec_from_file_location("choppy_orig", HERE.parent / "bc-rag-cohen-repro-pakdd2027" / "experiments" / "choppy_cutoff_n18.py"); CH = importlib.util.module_from_spec(spec); spec.loader.exec_module(CH)
+    spec = importlib.util.spec_from_file_location("choppy_orig", HERE / "choppy_cutoff_n18.py"); CH = importlib.util.module_from_spec(spec); spec.loader.exec_module(CH)
     for root, name in b.COLLECTIONS:
         S, C = b.load(b.H / root / ("out_minilm6" if RR == "minilm6" else "out_bgem3") / f"{name}_s1_candidates.csv"); perm = np.random.RandomState(0).permutation(len(S)); te, pool = perm[:b.NTEST], perm[b.NTEST:]
         yield CH, name, S, C, te, pool, b.views(S), b.shape(S)["choppy-shape"]

@@ -33,7 +33,7 @@ def sets():
 
 
 def cuts():
-    spec = importlib.util.spec_from_file_location("choppy_orig", HERE.parent / "bc-rag-cohen-repro-pakdd2027" / "experiments" / "choppy_cutoff_n18.py"); CH = importlib.util.module_from_spec(spec); spec.loader.exec_module(CH)
+    spec = importlib.util.spec_from_file_location("choppy_orig", HERE / "choppy_cutoff_n18.py"); CH = importlib.util.module_from_spec(spec); spec.loader.exec_module(CH)
     S, C, te, pool, rd, plan = sets(); X = b.shape(S)["choppy-shape"]; ST = p.stored(); ev = np.concatenate([te, rd])
     done = {(r["model"], r["n"], r["seed"]) for r in map(json.loads, open(CUTS))} if CUTS.exists() else set(); count = 0
     print(f"{NAME} {RR}: {len(rd)} questions of the reader study, {int(np.isin(rd, te).sum())} of them among the test queries of the learned models, {int(np.isin(rd, pool).sum())} in the training pool", flush=True)

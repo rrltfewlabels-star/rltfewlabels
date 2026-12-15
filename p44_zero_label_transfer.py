@@ -20,7 +20,7 @@ import torch
 
 HERE = Path(__file__).resolve().parent; H = Path.home() / "replica_cohen"; N, WINDOW, EPOCHS = 200, 5, 300
 ap = argparse.ArgumentParser(); ap.add_argument("--device", default="cpu"); A = ap.parse_args()
-spec = importlib.util.spec_from_file_location("choppy_orig", HERE.parent / "bc-rag-cohen-repro-pakdd2027" / "experiments" / "choppy_cutoff_n18.py")
+spec = importlib.util.spec_from_file_location("choppy_orig", HERE / "choppy_cutoff_n18.py")
 CH = importlib.util.module_from_spec(spec); spec.loader.exec_module(CH)
 SETS = [("p22", "ood2", ""), ("p27", "ood3", "cqadupstack-"), ("p28", "ood4", "bright-")]
 

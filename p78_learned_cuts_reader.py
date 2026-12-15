@@ -84,7 +84,7 @@ def stored():
 
 
 def cuts():
-    spec = importlib.util.spec_from_file_location("choppy_orig", HERE.parent / "bc-rag-cohen-repro-pakdd2027" / "experiments" / "choppy_cutoff_n18.py"); CH = importlib.util.module_from_spec(spec); spec.loader.exec_module(CH)
+    spec = importlib.util.spec_from_file_location("choppy_orig", HERE / "choppy_cutoff_n18.py"); CH = importlib.util.module_from_spec(spec); spec.loader.exec_module(CH)
     ST = stored(); done = {(r["model"], r["collection"], r["n"], r["seed"]) for r in map(json.loads, open(CUTS))} if CUTS.exists() else set(); count = 0
     for root, name in NAMES:
         path = H / root / OUTDIR / f"{name}_s1_candidates.csv"; S, C = b.load(path); ids = load_ids(path); assert len(ids) == len(S)

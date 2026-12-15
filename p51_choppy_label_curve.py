@@ -78,7 +78,7 @@ def train_eval(CH, X, C, Xte, Cte, seed):
 
 
 def train():
-    spec = importlib.util.spec_from_file_location("choppy_orig", HERE.parent / "bc-rag-cohen-repro-pakdd2027" / "experiments" / "choppy_cutoff_n18.py"); CH = importlib.util.module_from_spec(spec); spec.loader.exec_module(CH)
+    spec = importlib.util.spec_from_file_location("choppy_orig", HERE / "choppy_cutoff_n18.py"); CH = importlib.util.module_from_spec(spec); spec.loader.exec_module(CH)
     done = {(r["collection"], r["n"], r["seed"]) for r in map(json.loads, open(LOG))} if LOG.exists() else set()
     for root, name in COLLECTIONS[:1] if A.smoke else COLLECTIONS:
         S, C = load(H / root / "out_minilm6" / f"{name}_s1_candidates.csv"); perm = np.random.RandomState(0).permutation(len(S)); te, pool = perm[:NTEST], perm[NTEST:]; Vall, Xall = views(S), shape(S)
