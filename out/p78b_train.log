@@ -1,0 +1,84 @@
+nq bgem3: 1000 questions of the reader study, 656 of them among the test queries of the learned models, 344 in the training pool
+~/.venvs/cohen_replica/lib/python3.12/site-packages/torch/cuda/__init__.py:1061: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+  choppy   n= 10 seed=2 recipe 0.001/200: reproduced 0.545679735 | stored 0.545679735 | gate PASS | left out 3 | 4 s
+  attncut  n= 10 seed=2 recipe 3e-05/200: reproduced 0.569630952 | stored 0.569630952 | gate PASS | left out 3 | 5 s
+  choppy   n= 10 seed=3 recipe 0.0001/200: reproduced 0.555533813 | stored 0.555533813 | gate PASS | left out 2 | 3 s
+  attncut  n= 10 seed=3 recipe 0.001/50: reproduced 0.574300000 | stored 0.574300000 | gate PASS | left out 2 | 2 s
+  choppy   n= 10 seed=4 recipe 0.001/200: reproduced 0.544068179 | stored 0.544068179 | gate PASS | left out 0 | 3 s
+  attncut  n= 10 seed=4 recipe 0.001/100: reproduced 0.576913564 | stored 0.576913564 | gate PASS | left out 0 | 3 s
+  choppy   n= 30 seed=0 recipe 0.0001/300: reproduced 0.557218414 | stored 0.557218414 | gate PASS | left out 6 | 9 s
+  attncut  n= 30 seed=0 recipe 0.0001/200: reproduced 0.559947619 | stored 0.559947619 | gate PASS | left out 6 | 9 s
+  choppy   n= 30 seed=1 recipe 0.001/50: reproduced 0.524859897 | stored 0.524859897 | gate PASS | left out 7 | 2 s
+  attncut  n= 30 seed=1 recipe 0.001/100: reproduced 0.591999506 | stored 0.591999506 | gate PASS | left out 7 | 5 s
+  choppy   n= 30 seed=2 recipe 0.001/300: reproduced 0.580607359 | stored 0.580607359 | gate PASS | left out 6 | 9 s
+  attncut  n= 30 seed=2 recipe 3e-05/25: reproduced 0.572266667 | stored 0.572266667 | gate PASS | left out 6 | 2 s
+  choppy   n= 30 seed=3 recipe 0.0001/200: reproduced 0.568233502 | stored 0.568233502 | gate PASS | left out 7 | 6 s
+  attncut  n= 30 seed=3 recipe 0.0001/100: reproduced 0.577656263 | stored 0.577656263 | gate PASS | left out 7 | 5 s
+  choppy   n= 30 seed=4 recipe 0.001/25: reproduced 0.562886139 | stored 0.562886139 | gate PASS | left out 5 | 1 s
+  attncut  n= 30 seed=4 recipe 0.0001/300: reproduced 0.555312607 | stored 0.555312607 | gate PASS | left out 5 | 14 s
+  choppy   n=100 seed=0 recipe 0.0001/300: reproduced 0.561690304 | stored 0.561690304 | gate PASS | left out 19 | 26 s
+  attncut  n=100 seed=0 recipe 0.0001/100: reproduced 0.588243651 | stored 0.588243651 | gate PASS | left out 19 | 13 s
+  choppy   n=100 seed=1 recipe 0.0001/200: reproduced 0.568161399 | stored 0.568161399 | gate PASS | left out 20 | 17 s
+  attncut  n=100 seed=1 recipe 0.0001/100: reproduced 0.588819048 | stored 0.588819048 | gate PASS | left out 20 | 13 s
+  choppy   n=100 seed=2 recipe 0.001/25: reproduced 0.572027502 | stored 0.572027502 | gate PASS | left out 20 | 2 s
+  attncut  n=100 seed=2 recipe 3e-05/25: reproduced 0.575133333 | stored 0.575133333 | gate PASS | left out 20 | 3 s
+  choppy   n=100 seed=3 recipe 0.001/50: reproduced 0.578105968 | stored 0.578105968 | gate PASS | left out 18 | 5 s
+  attncut  n=100 seed=3 recipe 0.001/25: reproduced 0.571666667 | stored 0.571666667 | gate PASS | left out 18 | 3 s
+  choppy   n=100 seed=4 recipe 0.001/50: reproduced 0.581290476 | stored 0.581290476 | gate PASS | left out 18 | 5 s
+  attncut  n=100 seed=4 recipe 3e-05/300: reproduced 0.572133333 | stored 0.572133333 | gate PASS | left out 18 | 36 s
+  choppy   n=300 seed=0 recipe 0.0001/200: reproduced 0.573798557 | stored 0.573798557 | gate PASS | left out 56 | 50 s
+  attncut  n=300 seed=0 recipe 3e-05/50: reproduced 0.578900000 | stored 0.578900000 | gate PASS | left out 56 | 18 s
+  choppy   n=300 seed=1 recipe 0.001/50: reproduced 0.592974736 | stored 0.592974736 | gate PASS | left out 56 | 13 s
+  attncut  n=300 seed=1 recipe 0.0001/25: reproduced 0.586492929 | stored 0.586492929 | gate PASS | left out 56 | 9 s
+  choppy   n=300 seed=2 recipe 0.0001/200: reproduced 0.582766811 | stored 0.582766811 | gate PASS | left out 58 | 50 s
+  attncut  n=300 seed=2 recipe 0.001/25: reproduced 0.569966667 | stored 0.569966667 | gate PASS | left out 58 | 9 s
+  choppy   n=300 seed=3 recipe 0.001/25: reproduced 0.585983478 | stored 0.585983478 | gate PASS | left out 59 | 6 s
+  attncut  n=300 seed=3 recipe 0.001/25: reproduced 0.573466667 | stored 0.573466667 | gate PASS | left out 59 | 9 s
+  choppy   n=300 seed=4 recipe 0.001/200: reproduced 0.589314084 | stored 0.589314084 | gate PASS | left out 63 | 50 s
+  attncut  n=300 seed=4 recipe 0.0001/300: reproduced 0.570715873 | stored 0.570715873 | gate PASS | left out 63 | 102 s
+P78B_CUTS_DONE bgem3
+nq minilm6: 1000 questions of the reader study, 656 of them among the test queries of the learned models, 344 in the training pool
+~/.venvs/cohen_replica/lib/python3.12/site-packages/torch/cuda/__init__.py:1061: UserWarning: Can't initialize NVML
+  raw_cnt = _raw_device_count_nvml()
+  choppy   n= 10 seed=0 recipe 0.001/25: reproduced 0.440433952 | stored 0.440433952 | gate PASS | left out 2 | 2 s
+  attncut  n= 10 seed=0 recipe 0.001/25: reproduced 0.450262239 | stored 0.450262239 | gate PASS | left out 2 | 1 s
+  choppy   n= 10 seed=1 recipe 0.0001/50: reproduced 0.291125886 | stored 0.291125886 | gate PASS | left out 4 | 1 s
+  attncut  n= 10 seed=1 recipe 0.0001/25: reproduced 0.439486767 | stored 0.439486767 | gate PASS | left out 4 | 1 s
+  choppy   n= 10 seed=2 recipe 0.0001/50: reproduced 0.295930720 | stored 0.295930720 | gate PASS | left out 3 | 1 s
+  attncut  n= 10 seed=2 recipe 0.001/50: reproduced 0.455633333 | stored 0.455633333 | gate PASS | left out 3 | 2 s
+  choppy   n= 10 seed=3 recipe 0.001/25: reproduced 0.403199561 | stored 0.403199561 | gate PASS | left out 2 | 1 s
+  attncut  n= 10 seed=3 recipe 0.001/25: reproduced 0.417835830 | stored 0.417835830 | gate PASS | left out 2 | 1 s
+  choppy   n= 10 seed=4 recipe 0.001/25: reproduced 0.411410541 | stored 0.411410541 | gate PASS | left out 0 | 1 s
+  attncut  n= 10 seed=4 recipe 0.001/50: reproduced 0.442954938 | stored 0.442954938 | gate PASS | left out 0 | 2 s
+  choppy   n= 30 seed=0 recipe 0.0001/200: reproduced 0.442625609 | stored 0.442625609 | gate PASS | left out 6 | 7 s
+  attncut  n= 30 seed=0 recipe 0.0001/25: reproduced 0.446048485 | stored 0.446048485 | gate PASS | left out 6 | 2 s
+  choppy   n= 30 seed=1 recipe 0.0001/100: reproduced 0.433553866 | stored 0.433553866 | gate PASS | left out 7 | 4 s
+  attncut  n= 30 seed=1 recipe 3e-05/25: reproduced 0.448376190 | stored 0.448376190 | gate PASS | left out 7 | 2 s
+  choppy   n= 30 seed=2 recipe 0.001/300: reproduced 0.412465945 | stored 0.412465945 | gate PASS | left out 6 | 9 s
+  attncut  n= 30 seed=2 recipe 0.001/25: reproduced 0.442000000 | stored 0.442000000 | gate PASS | left out 6 | 2 s
+  choppy   n= 30 seed=3 recipe 0.001/100: reproduced 0.424330007 | stored 0.424330007 | gate PASS | left out 7 | 4 s
+  attncut  n= 30 seed=3 recipe 0.0001/200: reproduced 0.431397001 | stored 0.431397001 | gate PASS | left out 7 | 10 s
+  choppy   n= 30 seed=4 recipe 0.001/200: reproduced 0.404313583 | stored 0.404313583 | gate PASS | left out 5 | 6 s
+  attncut  n= 30 seed=4 recipe 0.001/50: reproduced 0.447333333 | stored 0.447333333 | gate PASS | left out 5 | 3 s
+  choppy   n=100 seed=0 recipe 0.0001/100: reproduced 0.460762883 | stored 0.460762883 | gate PASS | left out 19 | 9 s
+  attncut  n=100 seed=0 recipe 0.001/100: reproduced 0.444166667 | stored 0.444166667 | gate PASS | left out 19 | 13 s
+  choppy   n=100 seed=1 recipe 0.0001/100: reproduced 0.458010951 | stored 0.458010951 | gate PASS | left out 20 | 9 s
+  attncut  n=100 seed=1 recipe 0.001/25: reproduced 0.443333333 | stored 0.443333333 | gate PASS | left out 20 | 4 s
+  choppy   n=100 seed=2 recipe 0.001/25: reproduced 0.444556850 | stored 0.444556850 | gate PASS | left out 20 | 2 s
+  attncut  n=100 seed=2 recipe 0.001/200: reproduced 0.443640476 | stored 0.443640476 | gate PASS | left out 20 | 25 s
+  choppy   n=100 seed=3 recipe 0.0001/100: reproduced 0.454359998 | stored 0.454359998 | gate PASS | left out 18 | 9 s
+  attncut  n=100 seed=3 recipe 3e-05/100: reproduced 0.452441270 | stored 0.452441270 | gate PASS | left out 18 | 13 s
+  choppy   n=100 seed=4 recipe 0.001/200: reproduced 0.423804188 | stored 0.423804188 | gate PASS | left out 18 | 18 s
+  attncut  n=100 seed=4 recipe 0.001/300: reproduced 0.441639273 | stored 0.441639273 | gate PASS | left out 18 | 36 s
+  choppy   n=300 seed=0 recipe 0.0001/200: reproduced 0.454576570 | stored 0.454576570 | gate PASS | left out 56 | 51 s
+  attncut  n=300 seed=0 recipe 3e-05/25: reproduced 0.443500000 | stored 0.443500000 | gate PASS | left out 56 | 9 s
+  choppy   n=300 seed=1 recipe 0.001/25: reproduced 0.463743778 | stored 0.463743778 | gate PASS | left out 56 | 6 s
+  attncut  n=300 seed=1 recipe 0.0001/50: reproduced 0.451000000 | stored 0.451000000 | gate PASS | left out 56 | 18 s
+  choppy   n=300 seed=2 recipe 0.0001/300: reproduced 0.442518213 | stored 0.442518213 | gate PASS | left out 58 | 75 s
+  attncut  n=300 seed=2 recipe 0.001/200: reproduced 0.410897027 | stored 0.410897027 | gate PASS | left out 58 | 68 s
+  choppy   n=300 seed=3 recipe 0.001/50: reproduced 0.457796104 | stored 0.457796104 | gate PASS | left out 59 | 13 s
+  attncut  n=300 seed=3 recipe 3e-05/200: reproduced 0.448071429 | stored 0.448071429 | gate PASS | left out 59 | 69 s
+  choppy   n=300 seed=4 recipe 0.0001/200: reproduced 0.447863021 | stored 0.447863021 | gate PASS | left out 63 | 51 s
+  attncut  n=300 seed=4 recipe 3e-05/100: reproduced 0.451109524 | stored 0.451109524 | gate PASS | left out 63 | 35 s
+P78B_CUTS_DONE minilm6

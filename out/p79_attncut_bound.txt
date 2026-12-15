@@ -1,0 +1,14 @@
+re-ranker minilm6: percent of the oracle F1, macro-average over five collections, mean of five training sets
+   n  margin  AttnCut CV  AttnCut bound  bound - margin
+  10   77.29       75.95          78.00           +0.71
+  30   78.27       77.46          78.64           +0.37
+ 100   78.43       77.81          78.84           +0.41
+ 300   79.11       78.21          79.11           -0.00
+
+re-ranker bgem3: percent of the oracle F1, macro-average over five collections, mean of five training sets
+   n  margin  AttnCut CV  AttnCut bound  bound - margin
+  10   80.94       79.38          82.14           +1.20
+  30   81.29       81.27          82.47           +1.18
+ 100   81.83       82.21          82.74           +0.91
+ 300   82.02       82.54          83.07           +1.05
+
