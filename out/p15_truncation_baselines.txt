@@ -1,0 +1,48 @@
+
+== dl19: 42 queries, mean over 5 seeds; F1 and percent of oracle ==
+  fixed5         F1 0.2115   42.57 %
+  fixed10        F1 0.2780   55.95 %
+  fixed20        F1 0.3201   64.42 %
+  fixed50        F1 0.2961   59.59 %
+  greedy         F1 0.3129   62.97 %
+  maxgap         F1 0.2777   55.89 %
+  choppy_D       F1 0.3079   61.96 %
+  choppy_DSHAPE  F1 0.3432   69.07 %
+  choppy_B       F1 0.3231   65.11 %
+  choppy_DSHAPE - greedy: +0.0303 F1, p=0.186, better in 18/42
+  choppy_D - greedy: -0.0050 F1, p=0.747, better in 19/42
+  choppy_DSHAPE - fixed10: +0.0652 F1, p=0.018, better in 29/42
+  choppy_DSHAPE - maxgap: +0.0655 F1, p=0.004, better in 31/42
+  greedy - maxgap: +0.0352 F1, p=0.276, better in 32/42
+
+== dl20: 53 queries, mean over 5 seeds; F1 and percent of oracle ==
+  fixed5         F1 0.2610   56.49 %
+  fixed10        F1 0.3078   66.62 %
+  fixed20        F1 0.3110   67.31 %
+  fixed50        F1 0.2599   56.26 %
+  greedy         F1 0.3088   66.83 %
+  maxgap         F1 0.2739   59.27 %
+  choppy_D       F1 0.3178   68.77 %
+  choppy_DSHAPE  F1 0.3317   71.78 %
+  choppy_B       F1 0.3175   68.80 %
+  choppy_DSHAPE - greedy: +0.0229 F1, p=0.068, better in 30/53
+  choppy_D - greedy: +0.0090 F1, p=0.465, better in 26/53
+  choppy_DSHAPE - fixed10: +0.0239 F1, p=0.108, better in 26/53
+  choppy_DSHAPE - maxgap: +0.0578 F1, p=0.001, better in 39/53
+  greedy - maxgap: +0.0349 F1, p=0.084, better in 35/53
+
+== pooled: 95 queries, mean over 5 seeds; F1 and percent of oracle ==
+  fixed5         F1 0.2391   50.09 %
+  fixed10        F1 0.2946   61.71 %
+  fixed20        F1 0.3150   65.98 %
+  fixed50        F1 0.2759   57.79 %
+  greedy         F1 0.3106   65.05 %
+  maxgap         F1 0.2756   57.72 %
+  choppy_D       F1 0.3134   65.64 %
+  choppy_DSHAPE  F1 0.3368   70.53 %
+  choppy_B       F1 0.3200   67.10 %
+  choppy_DSHAPE - greedy: +0.0262 F1, p=0.032, better in 48/95
+  choppy_D - greedy: +0.0028 F1, p=0.771, better in 45/95
+  choppy_DSHAPE - fixed10: +0.0421 F1, p=0.004, better in 55/95
+  choppy_DSHAPE - maxgap: +0.0612 F1, p=0.000, better in 70/95
+  greedy - maxgap: +0.0350 F1, p=0.052, better in 67/95

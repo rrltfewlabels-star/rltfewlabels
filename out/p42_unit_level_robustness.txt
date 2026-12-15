@@ -1,0 +1,39 @@
+
+=== BERT-L2 ===
+range - fixed over 15 units: mean +0.0154, median +0.0178; positive in 13/15 (sign test p=0.0074, Wilcoxon p=0.0054); bootstrap over units 95 % [+0.0056; +0.0260]
+   leave one unit out: from +0.0117 (without bioasq) to +0.0184 (without trec-news)
+   p22: mean +0.0104 over 6; leave one out from +0.0081 (without hotpotqa) to +0.0117 (without scidocs)
+   p27: mean +0.0152 over 5; leave one out from +0.0093 (without robust04) to +0.0257 (without trec-news)
+   p28: mean +0.0231 over 4; leave one out from +0.0084 (without bioasq) to +0.0316 (without bright)
+drop - fixed over 15 units: mean +0.0143, median +0.0185; positive in 13/15 (sign test p=0.0074, Wilcoxon p=0.0103); bootstrap over units 95 % [+0.0035; +0.0246]
+   leave one unit out: from +0.0110 (without bioasq) to +0.0183 (without trec-news)
+   p22: mean +0.0107 over 6; leave one out from +0.0085 (without hotpotqa) to +0.0127 (without scidocs)
+   p27: mean +0.0120 over 5; leave one out from +0.0062 (without robust04) to +0.0254 (without trec-news)
+   p28: mean +0.0226 over 4; leave one out from +0.0097 (without bioasq) to +0.0310 (without bright)
+range - maxgap over units: mean +0.0343, positive in 10/15, sign test p=0.3018
+
+=== MiniLM-L6 ===
+range - fixed over 15 units: mean +0.0227, median +0.0201; positive in 14/15 (sign test p=0.0010, Wilcoxon p=0.0002); bootstrap over units 95 % [+0.0132; +0.0332]
+   leave one unit out: from +0.0187 (without bioasq) to +0.0247 (without trec-news)
+   p22: mean +0.0197 over 6; leave one out from +0.0154 (without webis-touche2020) to +0.0222 (without arguana)
+   p27: mean +0.0181 over 5; leave one out from +0.0134 (without quora) to +0.0240 (without trec-news)
+   p28: mean +0.0328 over 4; leave one out from +0.0179 (without bioasq) to +0.0422 (without bright)
+drop - fixed over 15 units: mean +0.0184, median +0.0207; positive in 13/15 (sign test p=0.0074, Wilcoxon p=0.0125); bootstrap over units 95 % [+0.0055; +0.0310]
+   leave one unit out: from +0.0145 (without bioasq) to +0.0223 (without trec-news)
+   p22: mean +0.0188 over 6; leave one out from +0.0149 (without webis-touche2020) to +0.0212 (without arguana)
+   p27: mean +0.0127 over 5; leave one out from +0.0068 (without quora) to +0.0249 (without trec-news)
+   p28: mean +0.0248 over 4; leave one out from +0.0089 (without bioasq) to +0.0384 (without signal1m)
+range - maxgap over units: mean +0.0389, positive in 11/15, sign test p=0.1185
+
+=== bge-reranker-base ===
+range - fixed over 15 units: mean +0.0179, median +0.0208; positive in 12/15 (sign test p=0.0352, Wilcoxon p=0.0020); bootstrap over units 95 % [+0.0088; +0.0277]
+   leave one unit out: from +0.0146 (without bioasq) to +0.0196 (without fever)
+   p22: mean +0.0188 over 6; leave one out from +0.0147 (without hotpotqa) to +0.0223 (without scidocs)
+   p27: mean +0.0135 over 5; leave one out from +0.0113 (without quora) to +0.0184 (without fever)
+   p28: mean +0.0219 over 4; leave one out from +0.0080 (without bioasq) to +0.0296 (without bright)
+drop - fixed over 15 units: mean +0.0123, median +0.0097; positive in 8/15 (sign test p=1.0000, Wilcoxon p=0.0946); bootstrap over units 95 % [+0.0022; +0.0231]
+   leave one unit out: from +0.0089 (without bioasq) to +0.0143 (without signal1m)
+   p22: mean +0.0143 over 6; leave one out from +0.0104 (without hotpotqa) to +0.0185 (without scidocs)
+   p27: mean +0.0063 over 5; leave one out from +0.0024 (without quora) to +0.0116 (without trec-news)
+   p28: mean +0.0170 over 4; leave one out from +0.0024 (without bioasq) to +0.0278 (without signal1m)
+range - maxgap over units: mean +0.0382, positive in 10/15, sign test p=0.3018

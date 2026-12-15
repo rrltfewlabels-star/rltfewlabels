@@ -1,0 +1,19 @@
+Part 1, hotpotqa (6 285 new questions), re-ranker minilm6; judgment = Phi-4 as judge; 33615 judged triples, 0 replies that are neither correct nor incorrect (counted 0)
+reader qwen7b, 6285 questions
+  policy        answer F1   exact  judged   judge and exact match disagree
+  fixed 8          0.5130  0.4062  0.6267                           0.2342
+  margin(8)        0.5050  0.3970  0.6224                           0.2391
+  prefix(8)        0.5063  0.3986  0.6240                           0.2372
+  answer F1  margin(8) - fixed 8: -0.0080 [-0.0157; -0.0005], p=0.0376, Holm p=0.0752
+  answer F1  margin(8) - prefix(8): -0.0013 [-0.0091; +0.0063], p=0.7280, Holm p=0.7280
+  judged     margin(8) - fixed 8: -0.0043 [-0.0129; +0.0041], p=0.3334, Holm p=0.6668
+  judged     margin(8) - prefix(8): -0.0016 [-0.0100; +0.0070], p=0.7456, Holm p=0.7456
+reader qwen14b, 6285 questions
+  policy        answer F1   exact  judged   judge and exact match disagree
+  fixed 8          0.5099  0.4080  0.6137                           0.2175
+  margin(8)        0.4763  0.3807  0.5777                           0.2075
+  prefix(8)        0.5152  0.4134  0.6188                           0.2165
+  answer F1  margin(8) - fixed 8: -0.0336 [-0.0417; -0.0255], p=0.0001, Holm p=0.0002
+  answer F1  margin(8) - prefix(8): -0.0389 [-0.0470; -0.0306], p=0.0001, Holm p=0.0002
+  judged     margin(8) - fixed 8: -0.0360 [-0.0450; -0.0266], p=0.0001, Holm p=0.0002
+  judged     margin(8) - prefix(8): -0.0411 [-0.0501; -0.0318], p=0.0001, Holm p=0.0002

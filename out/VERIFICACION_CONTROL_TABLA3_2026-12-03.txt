@@ -1,0 +1,22 @@
+Table 3 control, raw-data recomputation. Smallest optimal cut in 1..30.
+[PASS] hotpotqa/minilm6/qwen7b: F1 0.508466 vs p55 0.5085; k 1.965000 vs p55 1.97; minus fixed10 +0.004161 [-0.020241, +0.028600], p=0.7330
+[PASS] hotpotqa/minilm6/phi35: F1 0.490352 vs p55 0.4904; k 1.965000 vs p55 1.97; minus fixed10 +0.018037 [-0.004305, +0.040642], p=0.1090
+[PASS] hotpotqa/bgem3/qwen7b: F1 0.575941 vs p55 0.5759; k 1.867000 vs p55 1.87; minus fixed10 +0.050268 [+0.026752, +0.073660], p=0.0001
+[PASS] hotpotqa/bgem3/phi35: F1 0.541995 vs p55 0.5420; k 1.867000 vs p55 1.87; minus fixed10 +0.049795 [+0.027034, +0.073022], p=0.0001
+[PASS] nq/minilm6/qwen7b: F1 0.709307 vs p55 0.7093; k 3.768000 vs p55 3.77; minus fixed10 +0.040833 [+0.020861, +0.060877], p=0.0001
+[PASS] nq/minilm6/phi35: F1 0.652016 vs p55 0.6520; k 3.768000 vs p55 3.77; minus fixed10 +0.059540 [+0.039739, +0.078967], p=0.0001
+[PASS] nq/bgem3/qwen7b: F1 0.726706 vs p55 0.7267; k 2.581000 vs p55 2.58; minus fixed10 +0.048387 [+0.029131, +0.067549], p=0.0001
+[PASS] nq/bgem3/phi35: F1 0.682112 vs p55 0.6821; k 2.581000 vs p55 2.58; minus fixed10 +0.082670 [+0.061779, +0.104288], p=0.0001
+[COUNTEREXAMPLE] NQ/bge-m3/Phi, margin fitted on passage F1: F1 0.627467, mean k 1.818865, tokens 379.265180; closest fixed k=2, tokens 406.495000, F1 0.605104; difference +0.022363 [+0.008022, +0.037000], p=0.0006
+
+Holm over the eight descriptive oracle comparisons
+hotpotqa/minilm6/qwen7b: adjusted p=0.7330
+hotpotqa/minilm6/phi35: adjusted p=0.2180
+hotpotqa/bgem3/qwen7b: adjusted p=0.0008
+hotpotqa/bgem3/phi35: adjusted p=0.0008
+nq/minilm6/qwen7b: adjusted p=0.0008
+nq/minilm6/phi35: adjusted p=0.0008
+nq/bgem3/qwen7b: adjusted p=0.0008
+nq/bgem3/phi35: adjusted p=0.0008
+Positive means 8/8; unadjusted p<0.05 6/8; Holm p<0.05 6/8
+p55 oracle means checked: 8 PASS, 0 FAIL

@@ -1,0 +1,47 @@
+gate: 100 cells; fixed depth equal to the value stored by p59 in 100 of 100, margin rule in 100 of 100
+percent of oracle F1 on 1000 held-out queries, re-ranker minilm6, mean of the training sets
+                     fixed  margin  range  choppy-shape, cross-validated  attncut, original recipe  attncut, cross-validated  runs
+collection      n                                                                                                                 
+hotpotqa        10    79.4    82.7   83.6                           83.0                      81.7                      81.9     5
+                30    79.4    84.1   83.7                           84.6                      84.6                      83.1     5
+                100   79.4    83.3   83.9                           85.0                      84.7                      84.8     5
+                300   79.1    84.1   84.1                           85.8                      85.7                      86.3     5
+nq              10    66.2    66.8   66.8                           55.1                      58.7                      65.9     5
+                30    65.6    66.0   66.9                           63.3                      65.7                      66.2     5
+                100   65.6    67.0   68.4                           67.0                      67.3                      66.5     5
+                300   65.6    69.1   68.6                           67.7                      67.2                      65.9     5
+fever           10    86.4    85.2   86.2                           82.0                      85.0                      85.2     5
+                30    86.4    87.5   87.5                           84.2                      86.6                      86.5     5
+                100   86.4    87.4   87.3                           85.4                      86.8                      86.4     5
+                300   86.4    87.9   87.7                           86.8                      86.8                      86.2     5
+quora           10    76.4    81.0   80.4                           76.1                      78.9                      79.1     5
+                30    78.6    82.8   82.5                           79.9                      81.1                      80.7     5
+                100   78.6    82.8   83.1                           81.1                      81.4                      81.0     5
+                300   78.6    82.8   82.6                           81.7                      81.5                      81.1     5
+cqadupstack-tex 10    62.2    70.8   70.7                           67.6                      67.0                      68.5     5
+                30    67.5    71.1   71.2                           69.7                      68.1                      70.9     5
+                100   67.5    71.6   72.1                           71.7                      70.2                      70.3     5
+                300   68.8    71.6   71.7                           71.5                      70.8                      71.5     5
+
+macro-average over the 5 collections
+     fixed  margin  range  choppy-shape, cross-validated  attncut, original recipe  attncut, cross-validated
+n                                                                                                           
+10    74.1    77.3   77.5                           72.7                      74.3                      76.1
+30    75.5    78.3   78.4                           76.3                      77.2                      77.5
+100   75.5    78.4   78.9                           78.0                      78.1                      77.8
+300   75.7    79.1   79.0                           78.7                      78.4                      78.2
+
+chosen recipes (learning rate / epoch: number of runs)
+n
+10     {'0.001/25': 9, '3e-05/25': 3, '0.0001/25': 3,...
+30     {'0.001/25': 9, '0.0001/25': 3, '0.001/50': 3,...
+100    {'3e-05/300': 4, '0.001/25': 4, '3e-05/200': 3...
+300    {'3e-05/200': 3, '3e-05/300': 3, '0.001/25': 3...
+
+smallest n at which AttnCut with the cross-validated recipe reaches the margin rule fitted with 10 queries; difference to the margin rule at each n
+  hotpotqa: 30; n=10 -0.8, n=30 -1.0, n=100 +1.5, n=300 +2.2
+  nq: never; n=10 -0.8, n=30 +0.2, n=100 -0.5, n=300 -3.2
+  fever: 10; n=10 +0.0, n=30 -1.0, n=100 -0.9, n=300 -1.7
+  quora: 300; n=10 -1.9, n=30 -2.1, n=100 -1.8, n=300 -1.7
+  cqadupstack-tex: 30; n=10 -2.3, n=30 -0.2, n=100 -1.3, n=300 -0.1
+  macro-average: 30; n=10 -1.2, n=30 -0.8, n=100 -0.6, n=300 -0.9

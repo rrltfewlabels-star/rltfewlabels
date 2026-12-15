@@ -1,0 +1,35 @@
+gate, re-ranker bgem3: 100 cells, 100 distinct; rule that was run gives the stored recipe in 100 of 100; stored test F1 of that recipe equals the stored cross-validated value in 100 of 100; macro-averages equal to the original report: True; PASS
+
+cells where the two rules choose a different recipe: 9 of 100; cells where the test F1 differs: 7
+
+percent of the oracle F1 on the held-out queries, mean of the training sets
+collection          n   margin  attncut, rule run  attncut, rule written
+hotpotqa           10    86.01              89.57                  89.57
+hotpotqa           30    87.74              89.91                  89.91
+hotpotqa          100    87.43              91.39                  91.39
+hotpotqa          300    88.22              91.73                  91.73
+nq                 10    74.72              70.97                  70.97
+nq                 30    75.19              74.31                  74.17
+nq                100    75.79              75.18                  75.18
+nq                300    76.11              74.75                  74.75
+fever              10    92.29              89.31                  89.46
+fever              30    92.38              91.89                  91.75
+fever             100    92.51              91.87                  91.87
+fever             300    92.68              92.37                  92.37
+quora              10    86.79              83.58                  83.78
+quora              30    86.82              85.33                  85.34
+quora             100    86.81              86.53                  86.53
+quora             300    86.88              86.81                  86.81
+cqadupstack-tex    10    64.90              63.14                  63.14
+cqadupstack-tex    30    64.31              65.19                  65.19
+cqadupstack-tex   100    66.62              66.08                  66.08
+cqadupstack-tex   300    66.19              67.05                  67.05
+
+macro-average over the collections, and difference to the margin rule
+   n   margin  rule run  rule written  run - margin  written - margin
+  10    80.94     79.31         79.38         -1.63             -1.56
+  30    81.29     81.33         81.27         +0.04             -0.02
+ 100    81.83     82.21         82.21         +0.38             +0.38
+ 300    82.02     82.54         82.54         +0.53             +0.53
+
+These are differences of means over five training sets per collection, without an interval; a difference of a few hundredths of a point is not evidence for either method.

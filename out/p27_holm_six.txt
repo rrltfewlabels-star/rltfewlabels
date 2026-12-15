@@ -1,0 +1,7 @@
+p27_confirmation: Holm over 6 primary tests (bootstrap p-values, floor 0.0001)
+  BERT-L2            drop(10) - fixed(10)     +0.0120 [+0.0053; +0.0188]  p=0.0008  Holm p=0.0024  positive in 4/5  confirmed
+  BERT-L2            drop(10) - adaptive-k    +0.1836 [+0.1742; +0.1929]  p=0.0001  Holm p=0.0006  positive in 5/5  confirmed
+  MiniLM-L6          drop(10) - fixed(10)     +0.0127 [+0.0046; +0.0210]  p=0.0018  Holm p=0.0036  positive in 4/5  confirmed
+  MiniLM-L6          drop(10) - adaptive-k    +0.2349 [+0.2250; +0.2450]  p=0.0001  Holm p=0.0006  positive in 5/5  confirmed
+  bge-reranker-base  drop(10) - fixed(10)     +0.0063 [-0.0025; +0.0149]  p=0.1598  Holm p=0.1598  positive in 3/5  not confirmed
+  bge-reranker-base  drop(10) - adaptive-k    +0.2434 [+0.2308; +0.2556]  p=0.0001  Holm p=0.0006  positive in 5/5  confirmed

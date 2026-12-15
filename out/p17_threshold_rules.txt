@@ -1,0 +1,31 @@
+
+== dl19: 42 queries, mean of 5 seeds; percent of oracle ==
+  fixed20 64.4 | greedy 63.0 | maxgap 55.9 | thr_raw 70.4 | thr_z 62.7 | thr_reldrop 74.1 | thr_drop 73.9 | choppy_D 62.0 | choppy_B 65.1 | choppy_DSHAPE 69.1
+  thr_drop - greedy: +0.0543 F1, p=0.0541, better in 21/42
+  thr_drop - choppy_DSHAPE: +0.0239 F1, p=0.0177, better in 27/42
+  thr_drop - thr_raw: +0.0174 F1, p=0.0698, better in 23/42
+  thr_raw - greedy: +0.0369 F1, p=0.2101, better in 18/42
+  thr_reldrop - greedy: +0.0554 F1, p=0.0463, better in 24/42
+
+== dl20: 53 queries, mean of 5 seeds; percent of oracle ==
+  fixed20 67.3 | greedy 66.8 | maxgap 59.3 | thr_raw 71.3 | thr_z 58.8 | thr_reldrop 80.7 | thr_drop 81.6 | choppy_D 68.8 | choppy_B 68.8 | choppy_DSHAPE 71.8
+  thr_drop - greedy: +0.0685 F1, p=0.0000, better in 39/53
+  thr_drop - choppy_DSHAPE: +0.0456 F1, p=0.0000, better in 44/53
+  thr_drop - thr_raw: +0.0480 F1, p=0.0004, better in 37/53
+  thr_raw - greedy: +0.0205 F1, p=0.2513, better in 30/53
+  thr_reldrop - greedy: +0.0642 F1, p=0.0000, better in 39/53
+
+== pooled: 95 queries, mean of 5 seeds; percent of oracle ==
+  fixed20 66.0 | greedy 65.1 | maxgap 57.7 | thr_raw 70.9 | thr_z 60.6 | thr_reldrop 77.7 | thr_drop 78.1 | choppy_D 65.6 | choppy_B 67.1 | choppy_DSHAPE 70.5
+  thr_drop - greedy: +0.0622 F1, p=0.0000, better in 60/95
+  thr_drop - choppy_DSHAPE: +0.0360 F1, p=0.0000, better in 71/95
+  thr_drop - thr_raw: +0.0344 F1, p=0.0001, better in 60/95
+  thr_raw - greedy: +0.0278 F1, p=0.0880, better in 48/95
+  thr_reldrop - greedy: +0.0603 F1, p=0.0001, better in 63/95
+
+per seed, pooled, percent of oracle:
+  seed 1: greedy 66.7 | thr_raw 71.6 | thr_drop 78.7 | choppy_D 67.8 | choppy_DSHAPE 70.3
+  seed 2: greedy 63.7 | thr_raw 71.0 | thr_drop 77.3 | choppy_D 63.5 | choppy_DSHAPE 70.7
+  seed 3: greedy 65.2 | thr_raw 71.9 | thr_drop 76.8 | choppy_D 67.1 | choppy_DSHAPE 70.7
+  seed 4: greedy 65.5 | thr_raw 70.0 | thr_drop 79.3 | choppy_D 65.2 | choppy_DSHAPE 70.5
+  seed 5: greedy 64.2 | thr_raw 69.9 | thr_drop 78.2 | choppy_D 64.6 | choppy_DSHAPE 70.5

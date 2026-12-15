@@ -1,0 +1,34 @@
+{
+ "bgem3/phi4": {
+  "10": {
+   "budget": 1371.0,
+   "delta": 8.5302734375,
+   "target tokens": 1295.325,
+   "tokens with budget": 1295.032,
+   "tokens with delta": 1295.341
+  },
+  "8": {
+   "budget": 1125.0,
+   "delta": 7.6533203125,
+   "target tokens": 1047.66,
+   "tokens with budget": 1048.182,
+   "tokens with delta": 1047.487
+  }
+ },
+ "minilm6/phi4": {
+  "10": {
+   "budget": 1177.0,
+   "delta": 4.6669921875,
+   "target tokens": 1117.555,
+   "tokens with budget": 1117.385,
+   "tokens with delta": 1117.563
+  },
+  "8": {
+   "budget": 974.0,
+   "delta": 4.07720947265625,
+   "target tokens": 911.347,
+   "tokens with budget": 911.416,
+   "tokens with delta": 911.34
+  }
+ }
+}

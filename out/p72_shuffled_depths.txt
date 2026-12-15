@@ -1,0 +1,48 @@
+hotpotqa, re-ranker bgem3, 1000 queries; original cuts against the same cuts shuffled among the queries
+reader    rule                 passages | answer F1: original shuffled | difference [95 % interval] | prompt tokens: original shuffled
+qwen7b    margin (F1), 10 labels   1.99 | 0.4980 0.4698 | +0.0282 [+0.0159; +0.0405] |    303    304
+qwen7b    margin (F3), 10 labels   3.23 | 0.5210 0.4883 | +0.0327 [+0.0201; +0.0452] |    453    457
+qwen7b    margin, 8 on average     8.00 | 0.5532 0.5181 | +0.0352 [+0.0204; +0.0499] |   1036   1046
+phi35     margin (F1), 10 labels   1.99 | 0.4724 0.4549 | +0.0174 [+0.0063; +0.0290] |    329    331
+phi35     margin (F3), 10 labels   3.23 | 0.4921 0.4690 | +0.0231 [+0.0121; +0.0344] |    497    502
+phi35     margin, 8 on average     8.00 | 0.5141 0.4849 | +0.0292 [+0.0158; +0.0426] |   1148   1161
+qwen14b   margin (F1), 10 labels   1.99 | 0.4304 0.3979 | +0.0325 [+0.0211; +0.0442] |    303    304
+qwen14b   margin (F3), 10 labels   3.23 | 0.4712 0.4288 | +0.0424 [+0.0309; +0.0540] |    453    457
+qwen14b   margin, 8 on average     8.00 | 0.5326 0.4916 | +0.0410 [+0.0268; +0.0558] |   1036   1046
+
+nq, re-ranker bgem3, 1000 queries; original cuts against the same cuts shuffled among the queries
+reader    rule                 passages | answer F1: original shuffled | difference [95 % interval] | prompt tokens: original shuffled
+qwen7b    margin (F1), 10 labels   1.82 | 0.6682 0.6592 | +0.0090 [+0.0025; +0.0154] |    347    343
+qwen7b    margin (F3), 10 labels   3.54 | 0.6804 0.6664 | +0.0141 [+0.0053; +0.0229] |    617    608
+qwen7b    margin, 8 on average     8.00 | 0.6804 0.6736 | +0.0067 [-0.0055; +0.0189] |   1312   1305
+phi35     margin (F1), 10 labels   1.82 | 0.6275 0.6169 | +0.0106 [+0.0043; +0.0169] |    380    376
+phi35     margin (F3), 10 labels   3.54 | 0.6273 0.6108 | +0.0165 [+0.0085; +0.0245] |    685    674
+phi35     margin, 8 on average     8.00 | 0.6174 0.6001 | +0.0173 [+0.0047; +0.0298] |   1473   1461
+qwen14b   margin (F1), 10 labels   1.82 | 0.6187 0.6125 | +0.0062 [-0.0006; +0.0130] |    347    343
+qwen14b   margin (F3), 10 labels   3.54 | 0.6418 0.6325 | +0.0093 [-0.0000; +0.0185] |    617    608
+qwen14b   margin, 8 on average     8.00 | 0.6578 0.6555 | +0.0023 [-0.0112; +0.0156] |   1312   1305
+
+hotpotqa, re-ranker minilm6, 1000 queries; original cuts against the same cuts shuffled among the queries
+reader    rule                 passages | answer F1: original shuffled | difference [95 % interval] | prompt tokens: original shuffled
+qwen7b    margin (F1), 10 labels   2.02 | 0.4390 0.4230 | +0.0160 [+0.0081; +0.0241] |    291    290
+qwen7b    margin (F3), 10 labels   3.88 | 0.4599 0.4405 | +0.0194 [+0.0087; +0.0299] |    483    483
+qwen7b    margin, 8 on average     8.00 | 0.4766 0.4650 | +0.0116 [-0.0033; +0.0262] |    908    913
+phi35     margin (F1), 10 labels   2.02 | 0.4257 0.4108 | +0.0149 [+0.0074; +0.0225] |    315    315
+phi35     margin (F3), 10 labels   3.88 | 0.4467 0.4246 | +0.0221 [+0.0121; +0.0322] |    529    530
+phi35     margin, 8 on average     8.00 | 0.4561 0.4376 | +0.0185 [+0.0035; +0.0330] |   1000   1010
+qwen14b   margin (F1), 10 labels   2.02 | 0.3614 0.3509 | +0.0105 [+0.0024; +0.0188] |    291    290
+qwen14b   margin (F3), 10 labels   3.88 | 0.4076 0.3811 | +0.0265 [+0.0151; +0.0379] |    483    483
+qwen14b   margin, 8 on average     8.00 | 0.4575 0.4254 | +0.0322 [+0.0163; +0.0477] |    908    913
+
+nq, re-ranker minilm6, 1000 queries; original cuts against the same cuts shuffled among the queries
+reader    rule                 passages | answer F1: original shuffled | difference [95 % interval] | prompt tokens: original shuffled
+qwen7b    margin (F1), 10 labels   2.25 | 0.6122 0.5934 | +0.0188 [+0.0115; +0.0263] |    377    376
+qwen7b    margin (F3), 10 labels   4.94 | 0.6485 0.6239 | +0.0246 [+0.0167; +0.0325] |    774    766
+qwen7b    margin, 8 on average     7.99 | 0.6614 0.6474 | +0.0140 [+0.0012; +0.0269] |   1232   1210
+phi35     margin (F1), 10 labels   2.25 | 0.5667 0.5451 | +0.0216 [+0.0147; +0.0286] |    414    413
+phi35     margin (F3), 10 labels   4.94 | 0.5890 0.5607 | +0.0283 [+0.0209; +0.0359] |    862    854
+phi35     margin, 8 on average     7.99 | 0.5985 0.5726 | +0.0259 [+0.0136; +0.0390] |   1379   1355
+qwen14b   margin (F1), 10 labels   2.25 | 0.5598 0.5426 | +0.0171 [+0.0089; +0.0255] |    377    376
+qwen14b   margin (F3), 10 labels   4.94 | 0.6104 0.5889 | +0.0215 [+0.0128; +0.0301] |    774    766
+qwen14b   margin, 8 on average     7.99 | 0.6496 0.6260 | +0.0236 [+0.0105; +0.0364] |   1232   1210
+

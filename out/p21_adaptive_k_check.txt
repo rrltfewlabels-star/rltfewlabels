@@ -1,0 +1,39 @@
+relevant = grade >= 2; R = all judged relevant
+held-out             n | percent of oracle: fixed(others) raw(others) drop(others) maxgap | drop - fixed: dF1, p | drop - maxgap: dF1, p
+macro-average over collections, percent of oracle: fixed 32.6 | raw 54.3 | drop 53.0 | maxgap 59.5
+percent of oracle | maxgap, Adaptive-k (B=5), fixed depth n=5, drop n=5, drop n=10 | drop(n=10) - Adaptive-k: mean dF1 over draws, share of draws with drop better
+  dl19             n=  42 |  57.9  64.9  58.0  71.6  74.1 | +0.0467, 93 %
+  dl20             n=  53 |  60.8  65.3  63.5  78.4  79.8 | +0.0672, 99 %
+  trec-covid       n=  50 |  48.7  54.1  89.6  90.0  91.0 | +0.0896, 100 %
+  scifact          n= 282 |  77.6  31.5  76.1  76.5  78.1 | +0.3153, 100 %
+  nfcorpus         n=  89 |  61.1  53.1  50.0  59.3  60.9 | +0.0295, 92 %
+  fiqa             n= 517 |  58.6  42.1  51.0  55.7  56.5 | +0.0508, 96 %
+  dbpedia-entity   n= 287 |  52.1  40.6  47.1  55.5  56.4 | +0.0621, 99 %
+  macro-average           |  59.5  50.2  62.2  69.6  71.0
+
+relevant = grade >= 2; R = relevant among the 200 candidates
+held-out             n | percent of oracle: fixed(others) raw(others) drop(others) maxgap | drop - fixed: dF1, p | drop - maxgap: dF1, p
+macro-average over collections, percent of oracle: fixed 35.1 | raw 55.5 | drop 56.5 | maxgap 59.9
+percent of oracle | maxgap, Adaptive-k (B=5), fixed depth n=5, drop n=5, drop n=10 | drop(n=10) - Adaptive-k: mean dF1 over draws, share of draws with drop better
+  dl19             n=  42 |  57.2  63.8  58.2  69.4  71.9 | +0.0558, 94 %
+  dl20             n=  53 |  61.2  60.9  58.9  74.4  77.7 | +0.1026, 100 %
+  trec-covid       n=  50 |  48.7  56.7  76.0  84.3  84.8 | +0.1579, 100 %
+  scifact          n= 282 |  77.5  31.5  76.0  76.5  78.1 | +0.3153, 100 %
+  nfcorpus         n=  89 |  63.6  51.3  50.5  60.8  61.5 | +0.0452, 96 %
+  fiqa             n= 517 |  59.2  39.8  51.7  56.4  57.2 | +0.0700, 98 %
+  dbpedia-entity   n= 287 |  51.7  40.9  47.3  54.4  55.7 | +0.0708, 100 %
+  macro-average           |  59.9  49.3  59.8  68.0  69.6
+
+relevant = grade >= 1; R = all judged relevant
+held-out             n | percent of oracle: fixed(others) raw(others) drop(others) maxgap | drop - fixed: dF1, p | drop - maxgap: dF1, p
+macro-average over collections, percent of oracle: fixed 22.6 | raw 60.9 | drop 51.2 | maxgap 54.2
+percent of oracle | maxgap, Adaptive-k (B=5), fixed depth n=5, drop n=5, drop n=10 | drop(n=10) - Adaptive-k: mean dF1 over draws, share of draws with drop better
+  dl19             n=  43 |  47.9  61.2  67.2  79.5  80.2 | +0.0997, 100 %
+  dl20             n=  54 |  56.2  65.7  68.4  76.5  77.4 | +0.0547, 100 %
+  trec-covid       n=  50 |  46.5  51.1  95.4  90.0  91.2 | +0.0965, 100 %
+  scifact          n= 282 |  77.6  31.5  76.1  76.5  78.1 | +0.3153, 100 %
+  nfcorpus         n=  94 |  45.9  53.5  47.8  54.4  57.5 | +0.0099, 86 %
+  fiqa             n= 517 |  58.6  42.1  51.0  55.7  56.5 | +0.0508, 96 %
+  dbpedia-entity   n= 338 |  46.5  55.0  55.7  66.0  68.5 | +0.0478, 95 %
+  macro-average           |  54.2  51.4  65.9  71.2  72.8
+

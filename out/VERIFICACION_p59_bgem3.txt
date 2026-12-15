@@ -1,0 +1,53 @@
+[PASS] number of runs: recomputed 100 | stated 100 | tolerance exact
+[PASS] cells (collection, n): recomputed 20 | stated 20 | tolerance exact
+[PASS] training sets 0 to 4 in every cell: recomputed 20 | stated 20 | tolerance exact
+[PASS] chosen recipe is the best stored validation F1: recomputed 100 | stated 100 | tolerance exact
+[PASS] cross-validated value is the test checkpoint of the chosen recipe: recomputed 100 | stated 100 | tolerance exact
+[PASS] fixed recipe is the test checkpoint 0.001/300: recomputed 100 | stated 100 | tolerance exact
+[PASS] hotpotqa, n=10, five training sets: largest difference of the oracle F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] hotpotqa, n=10, five training sets: largest difference of the fixed F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] hotpotqa, n=10, five training sets: largest difference of the margin F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] nq, n=10, five training sets: largest difference of the oracle F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] nq, n=10, five training sets: largest difference of the fixed F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] nq, n=10, five training sets: largest difference of the margin F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] fever, n=10, five training sets: largest difference of the oracle F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] fever, n=10, five training sets: largest difference of the fixed F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] fever, n=10, five training sets: largest difference of the margin F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] quora, n=10, five training sets: largest difference of the oracle F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] quora, n=10, five training sets: largest difference of the fixed F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] quora, n=10, five training sets: largest difference of the margin F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] cqadupstack-tex, n=10, five training sets: largest difference of the oracle F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] cqadupstack-tex, n=10, five training sets: largest difference of the fixed F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] cqadupstack-tex, n=10, five training sets: largest difference of the margin F1 to the stored one: recomputed 0.000000 | stated 0 | tolerance 0.0005
+[PASS] macro-average, n=10, fixed: recomputed 77.12 | stated 77.1 | tolerance 0.05
+[PASS] macro-average, n=10, margin: recomputed 80.94 | stated 80.9 | tolerance 0.05
+[PASS] macro-average, n=10, range: recomputed 80.73 | stated 80.7 | tolerance 0.05
+[PASS] macro-average, n=10, choppy-shape, fixed recipe: recomputed 76.72 | stated 76.7 | tolerance 0.05
+[PASS] macro-average, n=10, choppy-shape, cross-validated: recomputed 76.86 | stated 76.9 | tolerance 0.05
+[PASS] macro-average, n=30, fixed: recomputed 77.20 | stated 77.2 | tolerance 0.05
+[PASS] macro-average, n=30, margin: recomputed 81.29 | stated 81.3 | tolerance 0.05
+[PASS] macro-average, n=30, range: recomputed 81.75 | stated 81.8 | tolerance 0.05
+[PASS] macro-average, n=30, choppy-shape, fixed recipe: recomputed 78.81 | stated 78.8 | tolerance 0.05
+[PASS] macro-average, n=30, choppy-shape, cross-validated: recomputed 80.05 | stated 80.0 | tolerance 0.05
+[PASS] macro-average, n=100, fixed: recomputed 78.87 | stated 78.9 | tolerance 0.05
+[PASS] macro-average, n=100, margin: recomputed 81.83 | stated 81.8 | tolerance 0.05
+[PASS] macro-average, n=100, range: recomputed 82.03 | stated 82.0 | tolerance 0.05
+[PASS] macro-average, n=100, choppy-shape, fixed recipe: recomputed 81.06 | stated 81.1 | tolerance 0.05
+[PASS] macro-average, n=100, choppy-shape, cross-validated: recomputed 81.57 | stated 81.6 | tolerance 0.05
+[PASS] macro-average, n=300, fixed: recomputed 78.99 | stated 79.0 | tolerance 0.05
+[PASS] macro-average, n=300, margin: recomputed 82.02 | stated 82.0 | tolerance 0.05
+[PASS] macro-average, n=300, range: recomputed 82.48 | stated 82.5 | tolerance 0.05
+[PASS] macro-average, n=300, choppy-shape, fixed recipe: recomputed 81.91 | stated 81.9 | tolerance 0.05
+[PASS] macro-average, n=300, choppy-shape, cross-validated: recomputed 82.31 | stated 82.3 | tolerance 0.05
+[PASS] macro-average, n=10: Choppy cross-validated minus margin rule: recomputed -4.08 | stated -4.1 | tolerance 0.05
+[PASS] macro-average, n=30: Choppy cross-validated minus margin rule: recomputed -1.24 | stated -1.2 | tolerance 0.05
+[PASS] macro-average, n=100: Choppy cross-validated minus margin rule: recomputed -0.26 | stated -0.3 | tolerance 0.05
+[PASS] macro-average, n=300: Choppy cross-validated minus margin rule: recomputed +0.29 | stated +0.3 | tolerance 0.05
+[PASS] smallest n at which Choppy reaches the margin rule fitted with ten queries: recomputed 100 | stated 100 | tolerance exact
+[PASS] hotpotqa: differences to the margin rule at the four sizes, largest deviation from the report: recomputed 0.034 | stated 0 | tolerance 0.05
+[PASS] nq: differences to the margin rule at the four sizes, largest deviation from the report: recomputed 0.034 | stated 0 | tolerance 0.05
+[PASS] fever: differences to the margin rule at the four sizes, largest deviation from the report: recomputed 0.037 | stated 0 | tolerance 0.05
+[PASS] quora: differences to the margin rule at the four sizes, largest deviation from the report: recomputed 0.029 | stated 0 | tolerance 0.05
+[PASS] cqadupstack-tex: differences to the margin rule at the four sizes, largest deviation from the report: recomputed 0.035 | stated 0 | tolerance 0.05
+
+51 PASS, 0 FAIL

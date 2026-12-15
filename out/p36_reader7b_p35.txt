@@ -1,0 +1,53 @@
+HotpotQA, 1000 queries, reader Qwen/Qwen2.5-7B-Instruct, re-ranker MiniLM-L6, cuts capped at 30
+rule            answer F1  passages   tokens  all relevant delivered
+fixed-F2           0.4421      2.00      288                   0.529
+fixed-F3           0.4546      2.60      350                   0.628
+k=1                0.4055      1.00      184                   0.273
+k=2                0.4488      2.00      288                   0.568
+k=3                0.4584      3.00      391                   0.668
+k=4                0.4710      4.00      496                   0.732
+k=5                0.4774      5.00      599                   0.765
+k=7                0.4953      7.00      808                   0.801
+k=10               0.5043     10.00     1118                   0.841
+k=15               0.4909     15.00     1638                   0.874
+k=20               0.5002     20.00     2161                   0.900
+margin@2           0.4531      2.06      296                   0.457
+margin@3           0.4584      2.99      393                   0.557
+margin@4           0.4666      3.82      476                   0.602
+margin@5           0.4666      4.54      551                   0.636
+margin@7           0.4687      5.99      702                   0.694
+margin-F2          0.4524      2.45      336                   0.479
+margin-F3          0.4564      2.89      381                   0.514
+margin@10          0.4776      8.00      908                   0.746
+range@2            0.4540      2.03      292                   0.466
+range@3            0.4626      3.02      395                   0.561
+range@4            0.4661      3.90      484                   0.621
+range@5            0.4677      4.72      568                   0.673
+range@7            0.4685      6.33      735                   0.726
+range-F2           0.4525      2.48      339                   0.498
+range-F3           0.4568      2.85      377                   0.534
+range@10           0.4765      8.60      969                   0.779
+
+same budget: anchored rule against fixed depth (paired bootstrap, not corrected for the 12 comparisons)
+  range@2      - k=2       : answer F1 +0.0052 [-0.0139; +0.0239], p=0.5962; tokens +4; all relevant delivered -0.102
+  range@3      - k=3       : answer F1 +0.0043 [-0.0152; +0.0238], p=0.6746; tokens +4; all relevant delivered -0.107
+  range@4      - k=4       : answer F1 -0.0050 [-0.0245; +0.0144], p=0.6016; tokens -12; all relevant delivered -0.111
+  range@5      - k=5       : answer F1 -0.0097 [-0.0301; +0.0100], p=0.3358; tokens -32; all relevant delivered -0.092
+  range@7      - k=7       : answer F1 -0.0268 [-0.0467; -0.0067], p=0.0098; tokens -74; all relevant delivered -0.075
+  range@10     - k=10      : answer F1 -0.0278 [-0.0483; -0.0081], p=0.0068; tokens -149; all relevant delivered -0.062
+  margin@2     - k=2       : answer F1 +0.0043 [-0.0153; +0.0239], p=0.6732; tokens +8; all relevant delivered -0.111
+  margin@3     - k=3       : answer F1 -0.0000 [-0.0199; +0.0196], p=0.9950; tokens +2; all relevant delivered -0.111
+  margin@4     - k=4       : answer F1 -0.0044 [-0.0243; +0.0157], p=0.6504; tokens -19; all relevant delivered -0.130
+  margin@5     - k=5       : answer F1 -0.0108 [-0.0312; +0.0095], p=0.2994; tokens -48; all relevant delivered -0.129
+  margin@7     - k=7       : answer F1 -0.0266 [-0.0464; -0.0064], p=0.0116; tokens -106; all relevant delivered -0.107
+  margin@10    - k=10      : answer F1 -0.0267 [-0.0473; -0.0068], p=0.0104; tokens -210; all relevant delivered -0.095
+
+recall-weighted fitting with 10 labelled queries (mean over five draws)
+  range-F2     - fixed-F2  : answer F1 +0.0104 [-0.0027; +0.0233], p=0.1170; tokens +51; all relevant delivered -0.031
+  range-F2     - k=5       : answer F1 -0.0250 [-0.0456; -0.0043], p=0.0170; tokens -260; all relevant delivered -0.267
+  margin-F2    - fixed-F2  : answer F1 +0.0104 [-0.0030; +0.0237], p=0.1308; tokens +48; all relevant delivered -0.050
+  margin-F2    - k=5       : answer F1 -0.0250 [-0.0463; -0.0035], p=0.0236; tokens -264; all relevant delivered -0.286
+  range-F3     - fixed-F3  : answer F1 +0.0022 [-0.0128; +0.0173], p=0.7638; tokens +27; all relevant delivered -0.094
+  range-F3     - k=5       : answer F1 -0.0207 [-0.0405; -0.0007], p=0.0414; tokens -223; all relevant delivered -0.231
+  margin-F3    - fixed-F3  : answer F1 +0.0018 [-0.0138; +0.0174], p=0.8166; tokens +31; all relevant delivered -0.114
+  margin-F3    - k=5       : answer F1 -0.0210 [-0.0412; -0.0004], p=0.0446; tokens -218; all relevant delivered -0.251

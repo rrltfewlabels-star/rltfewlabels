@@ -1,0 +1,95 @@
+
+=== BERT-L2: realised risk (target alpha) and mean passages delivered, macro-average over the units with enough queries ===
+   n alpha units |  fixed risk      k |    raw risk      k |   drop risk      k |  range risk      k | units where the rule delivers fewest
+  10   0.1    15 |       0.049  128.3 |       0.055  131.8 |       0.053  128.1 |       0.052  125.7 | fixed 2, raw 4, drop 5, range 4
+  10   0.2    15 |       0.147   79.8 |       0.153   89.1 |       0.150   83.9 |       0.150   80.0 | fixed 9, raw 0, drop 4, range 2
+  10   0.3    15 |       0.243   54.4 |       0.253   63.8 |       0.251   57.7 |       0.251   55.2 | fixed 8, raw 0, drop 3, range 4
+  20   0.1    15 |       0.072  107.7 |       0.075  116.5 |       0.074  110.5 |       0.074  106.9 | fixed 4, raw 0, drop 6, range 5
+  20   0.2    15 |       0.170   69.3 |       0.174   79.9 |       0.174   73.6 |       0.173   70.0 | fixed 8, raw 0, drop 4, range 3
+  20   0.3    15 |       0.266   47.7 |       0.274   57.7 |       0.274   51.0 |       0.274   49.1 | fixed 9, raw 0, drop 3, range 3
+  50   0.1    13 |       0.086   88.7 |       0.090  101.3 |       0.088   92.3 |       0.089   89.3 | fixed 4, raw 0, drop 7, range 2
+  50   0.2    13 |       0.184   57.0 |       0.189   69.2 |       0.188   60.3 |       0.188   58.4 | fixed 7, raw 0, drop 3, range 3
+  50   0.3    13 |       0.280   39.0 |       0.289   49.6 |       0.289   41.5 |       0.290   40.8 | fixed 7, raw 0, drop 1, range 5
+ 100   0.1    10 |       0.092   63.9 |       0.095   80.7 |       0.094   68.6 |       0.095   65.2 | fixed 4, raw 0, drop 5, range 1
+ 100   0.2    10 |       0.190   35.3 |       0.195   49.9 |       0.195   39.3 |       0.194   37.5 | fixed 6, raw 0, drop 1, range 3
+ 100   0.3    10 |       0.284   21.7 |       0.293   33.0 |       0.294   24.6 |       0.295   23.4 | fixed 7, raw 0, drop 1, range 2
+passages delivered per unit at n = 50, alpha = 0.2
+rule           fixed    raw   drop  range
+unit                                     
+arguana         18.8   27.8   28.6   25.2
+bioasq          50.9   63.2   50.1   48.2
+bright         142.0  144.8  143.2  139.3
+climate-fever   79.3   94.5   89.0   84.9
+cqadupstack     52.1   69.4   48.5   53.2
+fever            7.3   21.9    6.8    6.9
+hotpotqa        17.1   37.6   22.3   21.4
+miracl-en       27.0   49.2   32.8   31.1
+nq              17.2   34.8   19.6   18.9
+quora            6.5   12.6    5.7    5.6
+robust04       121.7  114.9  111.9  113.6
+scidocs         93.5  104.3  106.8   96.6
+signal1m       107.2  124.1  118.7  114.8
+
+=== MiniLM-L6: realised risk (target alpha) and mean passages delivered, macro-average over the units with enough queries ===
+   n alpha units |  fixed risk      k |    raw risk      k |   drop risk      k |  range risk      k | units where the rule delivers fewest
+  10   0.1    15 |       0.048  105.0 |       0.056  111.0 |       0.051  107.1 |       0.051  101.8 | fixed 3, raw 0, drop 6, range 6
+  10   0.2    15 |       0.141   60.4 |       0.151   70.1 |       0.146   65.2 |       0.148   60.1 | fixed 6, raw 0, drop 3, range 6
+  10   0.3    15 |       0.234   38.0 |       0.247   47.8 |       0.243   42.9 |       0.244   39.7 | fixed 9, raw 0, drop 2, range 4
+  20   0.1    15 |       0.071   84.6 |       0.076   94.4 |       0.073   88.2 |       0.074   83.2 | fixed 5, raw 1, drop 4, range 5
+  20   0.2    15 |       0.166   50.5 |       0.176   60.9 |       0.173   55.8 |       0.173   51.4 | fixed 8, raw 0, drop 3, range 4
+  20   0.3    15 |       0.258   32.6 |       0.271   42.1 |       0.270   37.0 |       0.271   34.3 | fixed 8, raw 0, drop 2, range 5
+  50   0.1    13 |       0.086   64.0 |       0.090   78.3 |       0.088   69.0 |       0.089   64.8 | fixed 5, raw 0, drop 3, range 5
+  50   0.2    13 |       0.180   37.0 |       0.191   49.0 |       0.188   42.5 |       0.188   38.7 | fixed 9, raw 0, drop 2, range 2
+  50   0.3    13 |       0.270   23.3 |       0.288   32.5 |       0.285   27.4 |       0.285   25.3 | fixed 9, raw 0, drop 2, range 2
+ 100   0.1    10 |       0.091   39.4 |       0.095   54.1 |       0.095   45.5 |       0.095   39.8 | fixed 5, raw 0, drop 2, range 3
+ 100   0.2    10 |       0.182   20.4 |       0.195   31.2 |       0.194   24.6 |       0.194   21.7 | fixed 5, raw 0, drop 2, range 3
+ 100   0.3    10 |       0.272   11.9 |       0.292   19.3 |       0.291   14.0 |       0.291   13.0 | fixed 6, raw 0, drop 0, range 4
+passages delivered per unit at n = 50, alpha = 0.2
+rule           fixed    raw   drop  range
+unit                                     
+arguana         18.0   42.9   36.7   26.9
+bioasq          31.2   48.0   31.7   27.5
+bright         105.3  115.7  110.6  105.9
+climate-fever   33.4   47.1   44.4   37.2
+cqadupstack     28.8   44.1   27.7   28.7
+fever            2.2    2.9    1.5    1.5
+hotpotqa         3.8    9.8    5.4    4.8
+miracl-en       13.6   25.7   15.9   14.9
+nq               7.5   15.1    7.7    7.8
+quora            3.4    4.3    2.6    2.5
+robust04        87.2   96.2   87.6   88.3
+scidocs         72.7   84.8   84.9   76.8
+signal1m        73.8  100.9   96.4   79.9
+
+=== bge-reranker-base: realised risk (target alpha) and mean passages delivered, macro-average over the units with enough queries ===
+   n alpha units |  fixed risk      k |    raw risk      k |   drop risk      k |  range risk      k | units where the rule delivers fewest
+  10   0.1    15 |       0.046  113.6 |       0.052  112.9 |       0.049  115.5 |       0.049  107.6 | fixed 2, raw 1, drop 0, range 12
+  10   0.2    15 |       0.138   67.4 |       0.146   75.1 |       0.145   74.4 |       0.145   67.2 | fixed 6, raw 0, drop 1, range 8
+  10   0.3    15 |       0.227   44.4 |       0.237   55.1 |       0.238   52.5 |       0.237   47.1 | fixed 8, raw 0, drop 2, range 5
+  20   0.1    15 |       0.069   92.4 |       0.074   96.7 |       0.071   98.1 |       0.073   89.2 | fixed 3, raw 1, drop 0, range 11
+  20   0.2    15 |       0.161   57.9 |       0.168   67.5 |       0.167   66.1 |       0.168   59.5 | fixed 8, raw 0, drop 1, range 6
+  20   0.3    15 |       0.248   38.8 |       0.262   49.6 |       0.261   46.9 |       0.261   41.8 | fixed 9, raw 0, drop 1, range 5
+  50   0.1    13 |       0.084   73.7 |       0.088   81.4 |       0.088   79.3 |       0.088   71.7 | fixed 6, raw 0, drop 0, range 7
+  50   0.2    13 |       0.175   44.5 |       0.182   56.0 |       0.182   53.2 |       0.182   47.2 | fixed 7, raw 1, drop 1, range 4
+  50   0.3    13 |       0.256   29.2 |       0.274   40.5 |       0.273   37.4 |       0.274   32.2 | fixed 9, raw 1, drop 1, range 2
+ 100   0.1    10 |       0.089   52.6 |       0.094   60.7 |       0.093   56.9 |       0.094   49.6 | fixed 2, raw 0, drop 1, range 7
+ 100   0.2    10 |       0.175   28.7 |       0.186   39.4 |       0.185   35.5 |       0.185   29.9 | fixed 5, raw 0, drop 1, range 4
+ 100   0.3    10 |       0.251   16.7 |       0.275   26.8 |       0.274   23.1 |       0.275   19.3 | fixed 6, raw 1, drop 0, range 3
+passages delivered per unit at n = 50, alpha = 0.2
+rule           fixed    raw   drop  range
+unit                                     
+arguana         81.4  125.1  116.2   99.6
+bioasq          34.9   49.9   34.9   32.1
+bright         108.6  120.7  119.3  113.6
+climate-fever   13.9   21.8   24.8   16.0
+cqadupstack     37.6   49.4   36.7   34.0
+fever            1.0    1.0    1.0    1.0
+hotpotqa         2.0    1.8    1.9    1.8
+miracl-en       22.1   32.8   31.9   25.0
+nq               8.1   13.5    7.9    7.4
+quora            9.7   12.8    7.8    7.8
+robust04        90.1   98.3  102.6   96.1
+scidocs         84.9   97.2  103.3   85.9
+signal1m        84.0  104.3  103.5   93.7
+
+largest realised risk minus alpha over all collections, rules and settings (mean over draws): +0.0053

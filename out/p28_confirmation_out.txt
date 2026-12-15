@@ -1,0 +1,72 @@
+seed 1; relevant = stored grade >= 1; R = relevant among the 200 candidates
+bioasq: 469 of 500 pooled queries kept, mean oracle F1 0.538
+bright-aops: 57 of 111 pooled queries kept, mean oracle F1 0.133
+bright-biology: 79 of 103 pooled queries kept, mean oracle F1 0.126
+bright-earth-science: 105 of 116 pooled queries kept, mean oracle F1 0.129
+bright-economics: 69 of 103 pooled queries kept, mean oracle F1 0.135
+bright-leetcode: 98 of 142 pooled queries kept, mean oracle F1 0.253
+bright-pony: 107 of 112 pooled queries kept, mean oracle F1 0.104
+bright-psychology: 65 of 101 pooled queries kept, mean oracle F1 0.130
+bright-robotics: 63 of 101 pooled queries kept, mean oracle F1 0.124
+bright-stackoverflow: 77 of 117 pooled queries kept, mean oracle F1 0.129
+bright-sustainable-living: 80 of 108 pooled queries kept, mean oracle F1 0.148
+bright-theoremqa-questions: 44 of 194 pooled queries kept, mean oracle F1 0.193
+bright-theoremqa-theorems: 18 of 76 pooled queries kept, mean oracle F1 0.070
+miracl-en: 734 of 799 pooled queries kept, mean oracle F1 0.501
+signal1m: 86 of 97 pooled queries kept, mean oracle F1 0.348
+scores: out
+
+percent of oracle
+                  adaptive-k     maxgap   fixed(5)     raw(5)    drop(5)   range(5)  fixed(10)    raw(10)   drop(10)  range(10)  fixed(20)    raw(20)   drop(20)  range(20)
+bioasq                  48.1       67.9       54.7       60.6       64.7       65.3       55.4       62.1       66.8       67.9       56.6       63.3       68.1       69.0
+bright-aops             31.6       24.9       32.3       26.2       29.9       30.4       33.0       27.1       30.7       31.4       33.8       27.2       30.7       32.8
+bright-biology          36.7       17.2       31.2       26.4       31.1       30.4       33.0       27.5       32.3       32.0       35.7       30.3       34.8       34.4
+bright-earth-science      35.2       23.2       27.9       24.8       28.8       29.3       27.8       25.9       29.2       30.1       29.3       26.6       29.8       32.0
+bright-economics        34.3       18.9       37.4       33.3       36.5       36.9       36.7       34.6       36.1       35.9       40.1       36.9       36.7       38.1
+bright-leetcode         46.1       22.1       42.0       35.9       36.6       37.8       43.8       39.9       41.3       42.1       43.3       41.7       43.9       45.0
+bright-pony             25.6        5.0       43.3       46.0       43.3       43.6       49.7       51.7       48.3       48.3       54.0       55.2       54.4       53.4
+bright-psychology       33.4       30.1       28.9       23.5       31.3       31.2       27.5       22.6       30.8       30.7       28.2       21.0       32.5       32.1
+bright-robotics         33.3       30.8       31.6       26.2       28.0       28.1       31.3       26.1       29.2       28.4       32.1       29.1       28.8       28.6
+bright-stackoverflow      23.3       20.6       26.7       23.7       26.9       26.3       26.1       23.8       26.2       25.7       24.9       23.1       24.6       24.0
+bright-sustainable-living      30.4       24.3       30.3       31.8       26.7       27.0       30.1       32.0       26.4       26.7       29.6       32.1       25.4       25.9
+bright-theoremqa-questions      35.5       59.8       39.8       35.2       43.6       41.6       50.3       38.0       44.8       43.9       59.9       42.5       47.7       49.8
+bright-theoremqa-theorems      16.0        0.0       27.2       11.1       19.7       21.2       30.5       10.7       23.0       28.1        0.0        0.0        0.0        0.0
+miracl-en               44.6       53.7       53.9       49.8       58.0       57.6       55.0       51.0       58.9       58.7       55.9       52.2       60.9       60.5
+signal1m                56.1       51.8       56.4       48.5       58.5       58.6       57.7       49.4       61.2       60.2       59.0       50.7       62.5       61.2
+-- with the grouped collections averaged into one --
+bioasq                  48.1       67.9       54.7       60.6       64.7       65.3       55.4       62.1       66.8       67.9       56.6       63.3       68.1       69.0
+bright-                 31.8       23.1       33.2       28.7       31.9       32.0       35.0       30.0       33.2       33.6       34.2       30.5       32.4       33.0
+miracl-en               44.6       53.7       53.9       49.8       58.0       57.6       55.0       51.0       58.9       58.7       55.9       52.2       60.9       60.5
+signal1m                56.1       51.8       56.4       48.5       58.5       58.6       57.7       49.4       61.2       60.2       59.0       50.7       62.5       61.2
+macro-average           45.1       49.1       49.6       46.9       53.3       53.4       50.8       48.1       55.0       55.1       51.4       49.2       56.0       55.9
+
+macro-average difference in F1 [95 % bootstrap interval], p, collections with positive difference
+  PRIMARY A  drop(10) - fixed(10): +0.0226 [+0.0166; +0.0286], p=0.0001, positive in 3/4
+  PRIMARY B  drop(10) - adaptive-k: +0.0478 [+0.0388; +0.0568], p=0.0001, positive in 4/4
+  secondary  drop(10) - raw(10): +0.0275 [+0.0222; +0.0329], p=0.0001, positive in 4/4
+  secondary  drop(10) - maxgap: +0.0162 [+0.0080; +0.0247], p=0.0002, positive in 3/4
+  secondary  drop(5) - fixed(5): +0.0199 [+0.0144; +0.0254], p=0.0001, positive in 3/4
+  secondary  drop(5) - adaptive-k: +0.0410 [+0.0323; +0.0497], p=0.0001, positive in 3/4
+  secondary  drop(5) - maxgap: +0.0094 [+0.0013; +0.0178], p=0.0226, positive in 3/4
+  secondary  drop(20) - fixed(20): +0.0239 [+0.0175; +0.0304], p=0.0001, positive in 3/4
+  secondary  drop(20) - raw(20): +0.0283 [+0.0221; +0.0346], p=0.0001, positive in 4/4
+  secondary  range(10) - drop(10): +0.0005 [-0.0016; +0.0027], p=0.6536, positive in 2/4
+  secondary  range(10) - fixed(10): +0.0231 [+0.0173; +0.0290], p=0.0001, positive in 3/4
+  Holm-adjusted p of the two primary tests: A 0.0002, B 0.0002
+
+per collection, drop(10) minus fixed(10) | minus adaptive-k | minus raw(10): mean dF1, paired t-test p, queries better/worse
+  bioasq             | +0.0613 p=0.0000 331/103 | +0.1008 p=0.0000 268/167 | +0.0254 p=0.0002 262/169
+  bright-aops        | -0.0030 p=0.2702 21/22 | -0.0013 p=0.8463 25/18 | +0.0047 p=0.3715 25/23
+  bright-biology     | -0.0010 p=0.7812 59/20 | -0.0056 p=0.4122 63/16 | +0.0060 p=0.0684 34/45
+  bright-earth-science | +0.0019 p=0.6349 70/34 | -0.0077 p=0.2565 85/19 | +0.0043 p=0.1624 45/60
+  bright-economics   | -0.0008 p=0.6782 41/28 | +0.0025 p=0.7628 58/11 | +0.0021 p=0.5637 40/29
+  bright-leetcode    | -0.0064 p=0.5523 51/24 | -0.0123 p=0.3164 46/28 | +0.0034 p=0.2232 36/38
+  bright-pony        | -0.0014 p=0.0017 41/66 | +0.0235 p=0.0000 88/19 | -0.0036 p=0.0001 38/69
+  bright-psychology  | +0.0043 p=0.3057 45/19 | -0.0035 p=0.5748 52/12 | +0.0106 p=0.0635 34/31
+  bright-robotics    | -0.0026 p=0.1462 37/26 | -0.0051 p=0.3810 48/15 | +0.0038 p=0.2460 27/36
+  bright-stackoverflow | +0.0001 p=0.9453 29/48 | +0.0037 p=0.5308 63/12 | +0.0031 p=0.1343 28/49
+  bright-sustainable-living | -0.0055 p=0.0156 35/41 | -0.0060 p=0.4391 56/16 | -0.0083 p=0.1033 35/44
+  bright-theoremqa-questions | -0.0106 p=0.4629 28/13 | +0.0178 p=0.3720 31/9 | +0.0130 p=0.1525 16/26
+  bright-theoremqa-theorems | -0.0053 p=0.3749 3/3 | +0.0049 p=0.5460 4/1 | +0.0085 p=0.2263 4/4
+  miracl-en          | +0.0197 p=0.0000 398/292 | +0.0719 p=0.0000 427/262 | +0.0398 p=0.0000 463/217
+  signal1m           | +0.0120 p=0.2381 41/39 | +0.0177 p=0.0625 48/27 | +0.0408 p=0.0000 62/19

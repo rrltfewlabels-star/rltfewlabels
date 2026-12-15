@@ -1,0 +1,3 @@
+validation_random_200 (estimate of the agreement): 200 triples, agreement 0.9250 [0.8800; 0.9540] (Wilson 95 % interval), Cohen's kappa 0.8500; author correct 0.5000, judge correct 0.5350
+  rule of the pre-specification: agreement of at least 0.90, the judged comparisons are reported
+validation_disagreements_100: 0 of 100 triples labelled by the author; not reported until all are labelled

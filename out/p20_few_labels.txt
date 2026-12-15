@@ -1,0 +1,18 @@
+
+parameter fitted on all queries of each collection:
+  dl19             n=  42  best fixed depth  20  drop threshold   3.91  raw threshold   0.40  mean relevant in pool 1
+  dl20             n=  53  best fixed depth  12  drop threshold   2.90  raw threshold   0.86  mean relevant in pool 1
+  trec-covid       n=  50  best fixed depth 181  drop threshold   6.57  raw threshold  -5.06  mean relevant in pool 1
+  scifact          n= 282  best fixed depth   1  drop threshold   0.81  raw threshold   0.13  mean relevant in pool 1
+  nfcorpus         n=  89  best fixed depth   2  drop threshold   2.56  raw threshold  -6.09  mean relevant in pool 1
+  fiqa             n= 517  best fixed depth   2  drop threshold   1.05  raw threshold   1.50  mean relevant in pool 1
+  dbpedia-entity   n= 287  best fixed depth   3  drop threshold   1.26  raw threshold   5.40  mean relevant in pool 1
+
+percent of oracle on the held-out queries (mean over draws); maxgap needs no labels
+  dl19             maxgap  57.9 | n= 5: fixed  58.0 raw  67.1 drop  71.6 | n=10: fixed  60.2 raw  68.9 drop  74.3 | n=20: fixed  62.9 raw  70.7 drop  75.6 |
+  dl20             maxgap  60.8 | n= 5: fixed  63.5 raw  66.7 drop  78.4 | n=10: fixed  65.0 raw  69.5 drop  79.9 | n=20: fixed  66.9 raw  71.7 drop  81.6 | n=40: fixed  68.6 raw  71.6 drop  82.6 |
+  trec-covid       maxgap  48.7 | n= 5: fixed  89.6 raw  87.6 drop  90.0 | n=10: fixed  90.6 raw  89.6 drop  91.0 | n=20: fixed  90.8 raw  90.7 drop  91.6 | n=40: fixed  91.1 raw  91.5 drop  92.0 |
+  scifact          maxgap  77.6 | n= 5: fixed  76.1 raw  72.1 drop  76.5 | n=10: fixed  78.1 raw  75.0 drop  78.2 | n=20: fixed  79.5 raw  78.6 drop  79.7 | n=40: fixed  80.3 raw  79.3 drop  79.9 |
+  nfcorpus         maxgap  61.1 | n= 5: fixed  50.0 raw  50.6 drop  59.3 | n=10: fixed  50.4 raw  51.1 drop  61.1 | n=20: fixed  51.7 raw  51.6 drop  61.9 | n=40: fixed  52.4 raw  51.7 drop  61.3 |
+  fiqa             maxgap  58.6 | n= 5: fixed  51.0 raw  45.8 drop  55.7 | n=10: fixed  52.7 raw  47.4 drop  56.5 | n=20: fixed  53.4 raw  48.4 drop  57.7 | n=40: fixed  54.2 raw  49.8 drop  58.4 |
+  dbpedia-entity   maxgap  52.1 | n= 5: fixed  47.1 raw  46.9 drop  55.5 | n=10: fixed  48.1 raw  47.8 drop  56.4 | n=20: fixed  49.3 raw  48.4 drop  57.1 | n=40: fixed  50.9 raw  48.7 drop  57.8 |

@@ -1,0 +1,46 @@
+percent of oracle F1 on 1000 held-out queries, re-ranker minilm6, mean of the training sets
+                     fixed  margin  range  choppy-shape, fixed recipe  choppy-shape, cross-validated  runs
+collection      n                                                                                         
+hotpotqa        10    79.4    82.7   83.6                        83.3                           83.0     5
+                30    79.4    84.1   83.7                        83.5                           84.6     5
+                100   79.4    83.3   83.9                        84.8                           85.0     5
+                300   79.1    84.1   84.1                        85.4                           85.8     5
+nq              10    66.2    66.8   66.8                        55.5                           55.1     5
+                30    65.6    66.0   66.9                        62.4                           63.3     5
+                100   65.6    67.0   68.4                        65.0                           67.0     5
+                300   65.6    69.1   68.6                        66.8                           67.7     5
+fever           10    86.4    85.2   86.2                        82.1                           82.0     5
+                30    86.4    87.5   87.5                        83.6                           84.2     5
+                100   86.4    87.4   87.3                        85.6                           85.4     5
+                300   86.4    87.9   87.7                        86.5                           86.8     5
+quora           10    76.4    81.0   80.4                        73.4                           76.1     5
+                30    78.6    82.8   82.5                        79.2                           79.9     5
+                100   78.6    82.8   83.1                        80.6                           81.1     5
+                300   78.6    82.8   82.6                        80.7                           81.7     5
+cqadupstack-tex 10    62.2    70.8   70.7                        63.9                           67.6     5
+                30    67.5    71.1   71.2                        68.0                           69.7     5
+                100   67.5    71.6   72.1                        68.4                           71.7     5
+                300   68.8    71.6   71.7                        70.1                           71.5     5
+
+macro-average over the 5 collections
+     fixed  margin  range  choppy-shape, fixed recipe  choppy-shape, cross-validated
+n                                                                                   
+10    74.1    77.3   77.5                        71.6                           72.7
+30    75.5    78.3   78.4                        75.3                           76.3
+100   75.5    78.4   78.9                        76.9                           78.0
+300   75.7    79.1   79.0                        77.9                           78.7
+
+chosen recipes (learning rate / epoch: number of runs)
+n
+10     {'0.001/25': 10, '0.0001/50': 4, '0.0001/200':...
+30     {'0.001/200': 6, '0.0001/200': 5, '0.0001/100'...
+100    {'0.001/25': 5, '0.001/200': 5, '0.0001/100': ...
+300    {'0.001/50': 7, '0.0001/200': 6, '0.0001/100':...
+
+smallest n at which Choppy with the cross-validated recipe reaches the margin rule fitted with 10 queries; difference to the margin rule at each n
+  hotpotqa: 10; n=10 +0.3, n=30 +0.5, n=100 +1.6, n=300 +1.7
+  nq: 100; n=10 -11.7, n=30 -2.7, n=100 -0.0, n=300 -1.4
+  fever: 100; n=10 -3.2, n=30 -3.3, n=100 -2.0, n=300 -1.1
+  quora: 100; n=10 -4.9, n=30 -2.9, n=100 -1.7, n=300 -1.1
+  cqadupstack-tex: 100; n=10 -3.2, n=30 -1.3, n=100 +0.0, n=300 -0.1
+  macro-average: 100; n=10 -4.5, n=30 -1.9, n=100 -0.4, n=300 -0.4

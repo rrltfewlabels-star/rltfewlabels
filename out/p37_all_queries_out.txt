@@ -1,0 +1,28 @@
+seed 1; relevant = stored grade >= 1; R = relevant among the 200 candidates
+robust04-all: 244 of 249 pooled queries kept, mean oracle F1 0.408
+trec-news-all: 56 of 57 pooled queries kept, mean oracle F1 0.456
+scores: out
+
+percent of oracle
+                  adaptive-k     maxgap   fixed(5)     raw(5)    drop(5)   range(5)  fixed(10)    raw(10)   drop(10)  range(10)  fixed(20)    raw(20)   drop(20)  range(20)
+robust04-all            59.1       36.5       63.1       64.8       68.3       69.7       64.8       66.2       70.8       71.8       66.0       67.6       72.0       72.5
+trec-news-all           54.7       31.0       68.9       64.3       58.6       63.1       70.7       65.9       60.1       64.0       71.3       67.3       62.4       65.5
+macro-average           56.9       33.7       66.0       64.6       63.4       66.4       67.8       66.1       65.4       67.9       68.6       67.5       67.2       69.0
+
+macro-average difference in F1 [95 % bootstrap interval], p, collections with positive difference
+  PRIMARY A  drop(10) - fixed(10): -0.0120 [-0.0265; +0.0020], p=0.0932, positive in 1/2
+  PRIMARY B  drop(10) - adaptive-k: +0.0362 [+0.0176; +0.0552], p=0.0002, positive in 2/2
+  secondary  drop(10) - raw(10): -0.0039 [-0.0221; +0.0133], p=0.6694, positive in 1/2
+  secondary  drop(10) - maxgap: +0.1364 [+0.1126; +0.1595], p=0.0001, positive in 2/2
+  secondary  drop(5) - fixed(5): -0.0132 [-0.0261; -0.0007], p=0.0386, positive in 1/2
+  secondary  drop(5) - adaptive-k: +0.0276 [+0.0097; +0.0458], p=0.0012, positive in 2/2
+  secondary  drop(5) - maxgap: +0.1278 [+0.1047; +0.1498], p=0.0001, positive in 2/2
+  secondary  drop(20) - fixed(20): -0.0081 [-0.0244; +0.0074], p=0.3336, positive in 1/2
+  secondary  drop(20) - raw(20): -0.0022 [-0.0232; +0.0179], p=0.8440, positive in 1/2
+  secondary  range(10) - drop(10): +0.0110 [+0.0020; +0.0200], p=0.0156, positive in 2/2
+  secondary  range(10) - fixed(10): -0.0010 [-0.0131; +0.0112], p=0.8568, positive in 1/2
+  Holm-adjusted p of the two primary tests: A 0.0932, B 0.0004
+
+per collection, drop(10) minus fixed(10) | minus adaptive-k | minus raw(10): mean dF1, paired t-test p, queries better/worse
+  robust04-all       | +0.0244 p=0.0000 155/88 | +0.0478 p=0.0000 162/80 | +0.0186 p=0.0014 151/92
+  trec-news-all      | -0.0484 p=0.0010 12/44 | +0.0246 p=0.1642 31/25 | -0.0265 p=0.1301 26/30

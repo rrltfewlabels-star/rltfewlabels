@@ -1,0 +1,56 @@
+hotpotqa, 1000 queries, reader Qwen/Qwen2.5-7B-Instruct, re-ranker minilm6; fixed depth: 1:0.4055/184tok  2:0.4488/288tok  3:0.4584/391tok  5:0.4774/599tok  10:0.5043/1118tok
+best k<=10 per question (bound): 0.6328
+rule   answer F1  final k  calls  summed tokens  at cap   difference to k=10 [95 % interval], p   | fixed depth of closest cost: k, F1, difference
+S2        0.4668     2.68   2.68            806   0.002   -0.0375 [-0.0605; -0.0153], p=0.0006   | k=7, 0.4953, -0.0285 [-0.0485; -0.0089]
+S3        0.4902     4.35   4.35           1780   0.042   -0.0141 [-0.0322; +0.0035], p=0.1222   | k=10, 0.5043, -0.0141 [-0.0322; +0.0035]
+G         0.4718     3.04   2.61            793   0.042   -0.0325 [-0.0547; -0.0110], p=0.0018   | k=7, 0.4953, -0.0235 [-0.0429; -0.0043]
+
+nq, 1000 queries, reader Qwen/Qwen2.5-7B-Instruct, re-ranker minilm6; fixed depth: 1:0.5570/200tok  2:0.6271/338tok  3:0.6351/479tok  5:0.6600/762tok  10:0.6685/1481tok
+best k<=10 per question (bound): 0.7832
+rule   answer F1  final k  calls  summed tokens  at cap   difference to k=10 [95 % interval], p   | fixed depth of closest cost: k, F1, difference
+S2        0.6425     2.62   2.62            931   0.003   -0.0259 [-0.0470; -0.0055], p=0.0112   | k=6, 0.6575, -0.0150 [-0.0329; +0.0035]
+S3        0.6612     4.22   4.22           2082   0.031   -0.0072 [-0.0232; +0.0085], p=0.3640   | k=10, 0.6685, -0.0072 [-0.0232; +0.0085]
+G         0.6466     3.04   2.57            955   0.047   -0.0219 [-0.0419; -0.0024], p=0.0282   | k=6, 0.6575, -0.0109 [-0.0295; +0.0074]
+
+hotpotqa, 1000 queries, reader Qwen/Qwen2.5-7B-Instruct, re-ranker bgem3; fixed depth: 1:0.4256/183tok  2:0.5252/303tok  3:0.5352/426tok  5:0.5418/671tok  10:0.5257/1295tok
+best k<=10 per question (bound): 0.6814
+rule   answer F1  final k  calls  summed tokens  at cap   difference to k=10 [95 % interval], p   | fixed depth of closest cost: k, F1, difference
+S2        0.5424     2.75   2.75            870   0.000   +0.0168 [-0.0040; +0.0371], p=0.1066   | k=7, 0.5366, +0.0058 [-0.0137; +0.0252]
+S3        0.5496     4.29   4.29           1863   0.034   +0.0240 [+0.0065; +0.0415], p=0.0052   | k=10, 0.5257, +0.0240 [+0.0065; +0.0415]
+G         0.5458     3.21   2.72            909   0.047   +0.0202 [+0.0003; +0.0396], p=0.0468   | k=7, 0.5366, +0.0092 [-0.0106; +0.0288]
+
+nq, 1000 queries, reader Qwen/Qwen2.5-7B-Instruct, re-ranker bgem3; fixed depth: 1:0.6521/217tok  2:0.6688/371tok  3:0.6756/523tok  5:0.6759/826tok  10:0.6783/1599tok
+best k<=10 per question (bound): 0.8167
+rule   answer F1  final k  calls  summed tokens  at cap   difference to k=10 [95 % interval], p   | fixed depth of closest cost: k, F1, difference
+S2        0.6870     2.51   2.51            921   0.000   +0.0087 [-0.0100; +0.0278], p=0.3694   | k=6, 0.6835, +0.0035 [-0.0147; +0.0215]
+S3        0.6902     4.09   4.09           2144   0.032   +0.0118 [-0.0038; +0.0272], p=0.1386   | k=10, 0.6783, +0.0118 [-0.0038; +0.0272]
+G         0.6828     2.87   2.48            959   0.036   +0.0045 [-0.0139; +0.0229], p=0.6362   | k=6, 0.6835, -0.0007 [-0.0189; +0.0172]
+
+hotpotqa, 1000 queries, reader microsoft/Phi-3.5-mini-instruct, re-ranker minilm6; fixed depth: 1:0.3963/196tok  2:0.4348/313tok  3:0.4518/428tok  5:0.4601/660tok  10:0.4723/1238tok
+best k<=10 per question (bound): 0.6120
+rule   answer F1  final k  calls  summed tokens  at cap   difference to k=10 [95 % interval], p   | fixed depth of closest cost: k, F1, difference
+S2        0.4684     3.06   3.06           1103   0.010   -0.0039 [-0.0247; +0.0169], p=0.6918   | k=9, 0.4681, +0.0003 [-0.0201; +0.0207]
+S3        0.4752     4.86   4.86           2337   0.068   +0.0029 [-0.0143; +0.0199], p=0.7472   | k=10, 0.4723, +0.0029 [-0.0143; +0.0199]
+G         0.4746     3.80   2.92           1093   0.105   +0.0023 [-0.0171; +0.0218], p=0.8314   | k=9, 0.4681, +0.0065 [-0.0130; +0.0262]
+
+nq, 1000 queries, reader microsoft/Phi-3.5-mini-instruct, re-ranker minilm6; fixed depth: 1:0.5253/215tok  2:0.5550/370tok  3:0.5783/529tok  5:0.5782/848tok  10:0.5925/1660tok
+best k<=10 per question (bound): 0.7389
+rule   answer F1  final k  calls  summed tokens  at cap   difference to k=10 [95 % interval], p   | fixed depth of closest cost: k, F1, difference
+S2        0.5887     3.08   3.08           1428   0.018   -0.0038 [-0.0235; +0.0161], p=0.7144   | k=9, 0.5991, -0.0104 [-0.0304; +0.0094]
+S3        0.6044     4.87   4.87           3054   0.097   +0.0119 [-0.0033; +0.0274], p=0.1236   | k=10, 0.5925, +0.0119 [-0.0033; +0.0274]
+G         0.5885     3.70   2.84           1290   0.108   -0.0040 [-0.0224; +0.0146], p=0.6784   | k=8, 0.5877, +0.0008 [-0.0187; +0.0207]
+
+hotpotqa, 1000 queries, reader microsoft/Phi-3.5-mini-instruct, re-ranker bgem3; fixed depth: 1:0.4154/196tok  2:0.5078/330tok  3:0.5090/467tok  5:0.5094/743tok  10:0.4922/1442tok
+best k<=10 per question (bound): 0.6594
+rule   answer F1  final k  calls  summed tokens  at cap   difference to k=10 [95 % interval], p   | fixed depth of closest cost: k, F1, difference
+S2        0.5281     3.06   3.06           1165   0.007   +0.0359 [+0.0159; +0.0564], p=0.0004   | k=8, 0.5067, +0.0213 [+0.0025; +0.0404]
+S3        0.5215     4.75   4.75           2470   0.058   +0.0293 [+0.0127; +0.0462], p=0.0004   | k=10, 0.4922, +0.0293 [+0.0127; +0.0462]
+G         0.5244     3.81   2.96           1187   0.103   +0.0322 [+0.0131; +0.0514], p=0.0006   | k=8, 0.5067, +0.0176 [-0.0008; +0.0364]
+
+nq, 1000 queries, reader microsoft/Phi-3.5-mini-instruct, re-ranker bgem3; fixed depth: 1:0.6223/233tok  2:0.6051/406tok  3:0.6054/578tok  5:0.6142/920tok  10:0.5994/1792tok
+best k<=10 per question (bound): 0.7756
+rule   answer F1  final k  calls  summed tokens  at cap   difference to k=10 [95 % interval], p   | fixed depth of closest cost: k, F1, difference
+S2        0.6293     3.01   3.01           1486   0.014   +0.0299 [+0.0118; +0.0484], p=0.0020   | k=8, 0.6084, +0.0209 [+0.0040; +0.0382]
+S3        0.6261     4.87   4.87           3288   0.102   +0.0267 [+0.0118; +0.0417], p=0.0002   | k=10, 0.5994, +0.0267 [+0.0118; +0.0417]
+G         0.6292     3.70   2.81           1403   0.123   +0.0298 [+0.0129; +0.0472], p=0.0016   | k=8, 0.6084, +0.0208 [+0.0042; +0.0372]
+

@@ -1,0 +1,62 @@
+dl19: 42 queries
+dl20: 53 queries
+trec-covid: 50 queries
+scifact: 282 queries
+nfcorpus: 94 queries
+fiqa: 517 queries
+dbpedia-entity: 338 queries
+arguana: 1342 queries
+scidocs: 826 queries
+webis-touche2020: 48 queries
+climate-fever: 1205 queries
+nq: 2857 queries
+hotpotqa: 7285 queries
+done dl19
+done dl20
+done trec-covid
+done scifact
+done nfcorpus
+done fiqa
+done dbpedia-entity
+done arguana
+done scidocs
+done webis-touche2020
+done climate-fever
+done nq
+done hotpotqa
+
+== FEW LABELS (10 labelled queries of the collection), percent of oracle; scores: bgebase ==
+                  maxgap  adaptive-k   raw  drop  drop/range  drop/sd200  drop/sd50  drop/median  drop/d10  drop/d20  top-p(T=1)  top-p(T=2)  top-p(T=4)  fixed  ef1(raw)  ef1(drop)
+dl19                54.2        68.1  75.4  76.2        76.4        75.4       63.1         74.2      57.3      66.3        75.0        70.1        62.9   61.6      74.1       74.4
+dl20                56.5        65.5  79.0  77.1        79.6        77.3       72.7         77.6      66.5      72.5        78.2        72.9        66.3   66.5      80.7       76.8
+trec-covid          53.0        59.0  81.7  86.5        82.7        81.8       81.4         81.6      82.2      82.1        85.2        83.6        83.1   82.2      85.2       84.8
+scifact             80.5        32.2  79.1  79.8        80.7        80.2       79.9         80.3      80.5      80.3        79.5        80.3        81.1   80.8      75.0       80.4
+nfcorpus            50.4        54.9  48.4  52.8        55.3        53.9       58.1         57.7      53.0      57.0        45.7        44.2        47.2   51.7      52.5       51.7
+fiqa                64.8        42.5  60.0  62.0        62.7        61.8       63.6         62.8      63.6      63.7        59.0        58.6        59.8   58.6      61.0       62.4
+dbpedia-entity      50.4        60.0  60.6  66.1        67.7        66.7       64.5         67.6      56.7      61.4        63.9        61.8        58.8   56.8      68.0       66.3
+arguana             44.8        31.8  37.4  39.9        41.3        40.9       42.2         41.5      42.0      41.9        38.0        38.4        40.1   41.2      29.8       43.3
+scidocs             45.6        50.7  44.1  46.2        48.8        47.8       48.5         48.8      49.1      49.0        42.8        42.9        45.0   48.4      49.6       45.7
+webis-touche2020    44.5        60.6  69.7  68.8        69.8        67.4       65.1         70.3      71.3      67.4        69.0        70.6        70.6   69.0      72.4       71.3
+climate-fever       69.5        44.6  62.1  67.0        67.9        66.9       67.9         67.4      67.0      67.8        64.8        63.6        65.0   62.2      65.0       67.2
+nq                  65.3        33.1  61.9  67.3        67.9        67.3       67.1         67.2      67.5      67.4        66.2        64.4        64.1   62.5      62.9       68.4
+hotpotqa            88.9        40.7  86.1  86.6        87.1        85.6       87.0         87.7      88.4      88.1        84.3        77.7        74.8   82.9      86.4       85.9
+macro-average       59.1        49.5  65.0  67.4        68.3        67.2       66.2         68.1      65.0      66.5        65.5        63.8        63.0   63.4      66.3       67.6
+wins vs drop         5.0         2.0   2.0   0.0        12.0         6.0        7.0         10.0       8.0       8.0         2.0         2.0         3.0    4.0       4.0        7.0
+
+== TRANSFER (parameter from the other twelve collections), percent of oracle; scores: bgebase ==
+                  maxgap  adaptive-k  fixed   raw  drop  drop/range  drop/sd200  drop/sd50  drop/median  drop/d10  drop/d20  top-p(T=1)  top-p(T=2)  top-p(T=4)
+dl19                54.2        68.1   30.3  77.3  69.8        65.8        72.9       64.0         65.0      44.9      54.2        54.6        37.1        28.8
+dl20                56.5        65.5   42.1  80.6  73.1        79.0        79.5       73.1         75.2      55.8      66.4        67.6        61.5        38.5
+trec-covid          53.0        59.0    7.8  75.3  63.2        57.2        65.7       29.5         28.0      14.7      18.9        67.0        46.6        21.4
+scifact             80.5        32.2   51.8  82.0  66.0        74.9        79.6       75.7         72.0      73.0      73.2        59.6        39.6        37.5
+nfcorpus            50.4        54.9   49.8  40.4  58.3        57.0        57.7       59.6         58.4      52.3      59.2        52.3        49.2        49.9
+fiqa                64.8        42.5   61.7  63.0  50.1        59.4        57.5       62.9         59.5      65.2      63.5        42.2        31.1        53.2
+dbpedia-entity      50.4        60.0   45.3  60.1  66.5        67.5        65.4       63.1         64.4      51.2      59.2        63.4        57.0        49.0
+arguana             44.8        31.8   43.3  37.7  19.5        38.5        42.3       44.4         42.9      47.0      44.7        10.4        11.9        30.0
+scidocs             45.6        50.7   47.7  38.7  51.4        53.4        51.9       53.8         54.4      51.5      54.8        41.5        37.5        50.4
+webis-touche2020    44.5        60.6   23.8  71.7  66.1        70.4        69.4       65.7         70.3      33.8      60.1        57.9        52.3        22.6
+climate-fever       69.5        44.6   64.8  64.8  62.4        67.5        68.5       68.7         66.3      68.8      67.9        57.0        47.0        63.5
+nq                  65.3        33.1   62.4  43.1  45.0        44.6        43.5       49.5         47.3      59.1      53.9        42.4        35.1        45.5
+hotpotqa            88.9        40.7   70.0  78.9  88.1        87.4        86.9       86.0         83.7      86.6      85.4        86.3        76.7        76.3
+macro-average       59.1        49.5   46.2  62.6  60.0        63.3        64.7       61.2         60.6      54.2      58.6        54.0        44.8        43.6
+wins vs drop         6.0         1.0    4.0   8.0   0.0         8.0         9.0        8.0          9.0       6.0       7.0         1.0         0.0         4.0

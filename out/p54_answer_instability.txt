@@ -1,0 +1,56 @@
+hotpotqa, 1000 queries, reader Qwen/Qwen2.5-7B-Instruct, re-ranker minilm6; correct = answer F1 >= 0.5; depths 1 to 30
+  correct at k=1 0.429, k=10 0.526, k=30 0.521; correct at every depth 0.254, at none 0.305, at some but not all 0.441
+  adding one passage, depths 1 to 10: text of the answer changes in 0.204 of the steps; correct -> wrong 296 (0.0329), wrong -> correct 393 (0.0437)
+    added passage labelled relevant (647 steps): correct -> wrong 0.0355, wrong -> correct 0.2566; not relevant (8353 steps): correct -> wrong 0.0327, wrong -> correct 0.0272
+  adding one passage, depths 10 to 30: text of the answer changes in 0.126 of the steps; correct -> wrong 427 (0.0214), wrong -> correct 422 (0.0211)
+    added passage labelled relevant (92 steps): correct -> wrong 0.0109, wrong -> correct 0.2609; not relevant (19908 steps): correct -> wrong 0.0214, wrong -> correct 0.0200
+  questions by number of changes of correctness over the 29 steps: 0: 0.559, 1: 0.151, 2: 0.075, 3 or more: 0.215; correct, then wrong, then correct again at some point: 0.259
+nq, 1000 queries, reader Qwen/Qwen2.5-7B-Instruct, re-ranker minilm6; correct = answer F1 >= 0.5; depths 1 to 30
+  correct at k=1 0.583, k=10 0.703, k=30 0.694; correct at every depth 0.426, at none 0.147, at some but not all 0.427
+  adding one passage, depths 1 to 10: text of the answer changes in 0.183 of the steps; correct -> wrong 265 (0.0294), wrong -> correct 385 (0.0428)
+    added passage labelled relevant (554 steps): correct -> wrong 0.0217, wrong -> correct 0.2329; not relevant (8446 steps): correct -> wrong 0.0300, wrong -> correct 0.0303
+  adding one passage, depths 10 to 30: text of the answer changes in 0.118 of the steps; correct -> wrong 472 (0.0236), wrong -> correct 463 (0.0232)
+    added passage labelled relevant (124 steps): correct -> wrong 0.0081, wrong -> correct 0.1371; not relevant (19876 steps): correct -> wrong 0.0237, wrong -> correct 0.0224
+  questions by number of changes of correctness over the 29 steps: 0: 0.573, 1: 0.124, 2: 0.077, 3 or more: 0.226; correct, then wrong, then correct again at some point: 0.272
+hotpotqa, 1000 queries, reader Qwen/Qwen2.5-7B-Instruct, re-ranker bgem3; correct = answer F1 >= 0.5; depths 1 to 30
+  correct at k=1 0.446, k=10 0.549, k=30 0.551; correct at every depth 0.275, at none 0.259, at some but not all 0.466
+  adding one passage, depths 1 to 10: text of the answer changes in 0.194 of the steps; correct -> wrong 334 (0.0371), wrong -> correct 437 (0.0486)
+    added passage labelled relevant (695 steps): correct -> wrong 0.0345, wrong -> correct 0.3007; not relevant (8305 steps): correct -> wrong 0.0373, wrong -> correct 0.0275
+  adding one passage, depths 10 to 30: text of the answer changes in 0.115 of the steps; correct -> wrong 402 (0.0201), wrong -> correct 404 (0.0202)
+    added passage labelled relevant (35 steps): correct -> wrong 0.0000, wrong -> correct 0.3429; not relevant (19965 steps): correct -> wrong 0.0201, wrong -> correct 0.0196
+  questions by number of changes of correctness over the 29 steps: 0: 0.534, 1: 0.174, 2: 0.084, 3 or more: 0.208; correct, then wrong, then correct again at some point: 0.247
+nq, 1000 queries, reader Qwen/Qwen2.5-7B-Instruct, re-ranker bgem3; correct = answer F1 >= 0.5; depths 1 to 30
+  correct at k=1 0.680, k=10 0.723, k=30 0.712; correct at every depth 0.496, at none 0.123, at some but not all 0.381
+  adding one passage, depths 1 to 10: text of the answer changes in 0.172 of the steps; correct -> wrong 292 (0.0324), wrong -> correct 335 (0.0372)
+    added passage labelled relevant (495 steps): correct -> wrong 0.0263, wrong -> correct 0.1636; not relevant (8505 steps): correct -> wrong 0.0328, wrong -> correct 0.0299
+  adding one passage, depths 10 to 30: text of the answer changes in 0.118 of the steps; correct -> wrong 438 (0.0219), wrong -> correct 427 (0.0214)
+    added passage labelled relevant (61 steps): correct -> wrong 0.0328, wrong -> correct 0.0820; not relevant (19939 steps): correct -> wrong 0.0219, wrong -> correct 0.0212
+  questions by number of changes of correctness over the 29 steps: 0: 0.619, 1: 0.103, 2: 0.080, 3 or more: 0.198; correct, then wrong, then correct again at some point: 0.238
+hotpotqa, 1000 queries, reader microsoft/Phi-3.5-mini-instruct, re-ranker minilm6; correct = answer F1 >= 0.5; depths 1 to 30
+  correct at k=1 0.405, k=10 0.486, k=30 0.412; correct at every depth 0.191, at none 0.308, at some but not all 0.501
+  adding one passage, depths 1 to 10: text of the answer changes in 0.267 of the steps; correct -> wrong 312 (0.0347), wrong -> correct 393 (0.0437)
+    added passage labelled relevant (647 steps): correct -> wrong 0.0526, wrong -> correct 0.2674; not relevant (8353 steps): correct -> wrong 0.0333, wrong -> correct 0.0263
+  adding one passage, depths 10 to 30: text of the answer changes in 0.198 of the steps; correct -> wrong 507 (0.0254), wrong -> correct 433 (0.0216)
+    added passage labelled relevant (92 steps): correct -> wrong 0.0217, wrong -> correct 0.2065; not relevant (19908 steps): correct -> wrong 0.0254, wrong -> correct 0.0208
+  questions by number of changes of correctness over the 29 steps: 0: 0.499, 1: 0.158, 2: 0.111, 3 or more: 0.232; correct, then wrong, then correct again at some point: 0.269
+nq, 1000 queries, reader microsoft/Phi-3.5-mini-instruct, re-ranker minilm6; correct = answer F1 >= 0.5; depths 1 to 30
+  correct at k=1 0.544, k=10 0.621, k=30 0.587; correct at every depth 0.283, at none 0.175, at some but not all 0.542
+  adding one passage, depths 1 to 10: text of the answer changes in 0.279 of the steps; correct -> wrong 356 (0.0396), wrong -> correct 433 (0.0481)
+    added passage labelled relevant (554 steps): correct -> wrong 0.0289, wrong -> correct 0.2509; not relevant (8446 steps): correct -> wrong 0.0403, wrong -> correct 0.0348
+  adding one passage, depths 10 to 30: text of the answer changes in 0.256 of the steps; correct -> wrong 673 (0.0336), wrong -> correct 639 (0.0319)
+    added passage labelled relevant (124 steps): correct -> wrong 0.0565, wrong -> correct 0.0403; not relevant (19876 steps): correct -> wrong 0.0335, wrong -> correct 0.0319
+  questions by number of changes of correctness over the 29 steps: 0: 0.458, 1: 0.086, 2: 0.140, 3 or more: 0.316; correct, then wrong, then correct again at some point: 0.392
+hotpotqa, 1000 queries, reader microsoft/Phi-3.5-mini-instruct, re-ranker bgem3; correct = answer F1 >= 0.5; depths 1 to 30
+  correct at k=1 0.418, k=10 0.508, k=30 0.450; correct at every depth 0.196, at none 0.276, at some but not all 0.528
+  adding one passage, depths 1 to 10: text of the answer changes in 0.252 of the steps; correct -> wrong 334 (0.0371), wrong -> correct 424 (0.0471)
+    added passage labelled relevant (695 steps): correct -> wrong 0.0590, wrong -> correct 0.2691; not relevant (8305 steps): correct -> wrong 0.0353, wrong -> correct 0.0285
+  adding one passage, depths 10 to 30: text of the answer changes in 0.212 of the steps; correct -> wrong 614 (0.0307), wrong -> correct 556 (0.0278)
+    added passage labelled relevant (35 steps): correct -> wrong 0.0286, wrong -> correct 0.1429; not relevant (19965 steps): correct -> wrong 0.0307, wrong -> correct 0.0276
+  questions by number of changes of correctness over the 29 steps: 0: 0.472, 1: 0.137, 2: 0.098, 3 or more: 0.293; correct, then wrong, then correct again at some point: 0.330
+nq, 1000 queries, reader microsoft/Phi-3.5-mini-instruct, re-ranker bgem3; correct = answer F1 >= 0.5; depths 1 to 30
+  correct at k=1 0.645, k=10 0.632, k=30 0.602; correct at every depth 0.330, at none 0.152, at some but not all 0.518
+  adding one passage, depths 1 to 10: text of the answer changes in 0.277 of the steps; correct -> wrong 384 (0.0427), wrong -> correct 371 (0.0412)
+    added passage labelled relevant (495 steps): correct -> wrong 0.0283, wrong -> correct 0.1677; not relevant (8505 steps): correct -> wrong 0.0435, wrong -> correct 0.0339
+  adding one passage, depths 10 to 30: text of the answer changes in 0.269 of the steps; correct -> wrong 737 (0.0369), wrong -> correct 707 (0.0353)
+    added passage labelled relevant (61 steps): correct -> wrong 0.0164, wrong -> correct 0.0164; not relevant (19939 steps): correct -> wrong 0.0369, wrong -> correct 0.0354
+  questions by number of changes of correctness over the 29 steps: 0: 0.482, 1: 0.065, 2: 0.128, 3 or more: 0.325; correct, then wrong, then correct again at some point: 0.408

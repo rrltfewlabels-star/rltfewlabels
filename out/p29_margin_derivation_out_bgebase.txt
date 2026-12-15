@@ -1,0 +1,27 @@
+arguana                    q= 1342 | log loss base 0.0315 raw 0.0306 drop 0.0300 range 0.0288 per-query(in) 0.0279 | shift vs s1: slope +0.75 R2 0.61 | % oracle fixed 44.5 margin 43.8 plug-in 41.0
+climate-fever              q= 1205 | log loss base 0.0502 raw 0.0313 drop 0.0333 range 0.0301 per-query(in) 0.0270 | shift vs s1: slope +0.45 R2 0.59 | % oracle fixed 64.8 margin 69.2 plug-in 68.0
+hotpotqa                   q= 7285 | log loss base 0.0485 raw 0.0113 drop 0.0124 range 0.0111 per-query(in) 0.0066 | shift vs s1: slope +0.49 R2 0.21 | % oracle fixed 84.6 margin 88.5 plug-in 87.7
+nq                         q= 2857 | log loss base 0.0360 raw 0.0218 drop 0.0188 range 0.0184 per-query(in) 0.0167 | shift vs s1: slope +0.78 R2 0.78 | % oracle fixed 65.7 margin 70.0 plug-in 69.6
+scidocs                    q=  826 | log loss base 0.0661 raw 0.0590 drop 0.0608 range 0.0581 per-query(in) 0.0545 | shift vs s1: slope +0.37 R2 0.28 | % oracle fixed 52.2 margin 49.7 plug-in 49.6
+webis-touche2020           q=   48 | log loss base 0.2259 raw 0.2105 drop 0.2106 range 0.2082 per-query(in) 0.2009 | shift vs s1: slope +0.64 R2 0.15 | % oracle fixed 67.6 margin 69.1 plug-in 72.7
+cqadupstack-android        q=  559 | log loss base 0.0469 raw 0.0350 drop 0.0339 range 0.0328 per-query(in) 0.0279 | shift vs s1: slope +0.59 R2 0.58 | % oracle fixed 66.0 margin 70.5 plug-in 69.3
+cqadupstack-english        q= 1070 | log loss base 0.0466 raw 0.0324 drop 0.0323 range 0.0305 per-query(in) 0.0250 | shift vs s1: slope +0.55 R2 0.57 | % oracle fixed 71.1 margin 76.9 plug-in 76.4
+cqadupstack-gaming         q= 1353 | log loss base 0.0392 raw 0.0253 drop 0.0250 range 0.0236 per-query(in) 0.0203 | shift vs s1: slope +0.55 R2 0.64 | % oracle fixed 73.4 margin 75.8 plug-in 74.6
+cqadupstack-gis            q=  640 | log loss base 0.0348 raw 0.0281 drop 0.0266 range 0.0262 per-query(in) 0.0241 | shift vs s1: slope +0.67 R2 0.61 | % oracle fixed 68.7 margin 69.9 plug-in 69.6
+cqadupstack-mathematica    q=  509 | log loss base 0.0384 raw 0.0318 drop 0.0314 range 0.0306 per-query(in) 0.0284 | shift vs s1: slope +0.57 R2 0.58 | % oracle fixed 63.5 margin 65.6 plug-in 65.0
+cqadupstack-physics        q=  800 | log loss base 0.0412 raw 0.0321 drop 0.0314 range 0.0302 per-query(in) 0.0274 | shift vs s1: slope +0.58 R2 0.59 | % oracle fixed 65.2 margin 70.1 plug-in 68.5
+cqadupstack-programmers    q=  615 | log loss base 0.0414 raw 0.0307 drop 0.0311 range 0.0300 per-query(in) 0.0261 | shift vs s1: slope +0.49 R2 0.51 | % oracle fixed 70.3 margin 72.2 plug-in 70.9
+cqadupstack-stats          q=  429 | log loss base 0.0349 raw 0.0269 drop 0.0255 range 0.0251 per-query(in) 0.0229 | shift vs s1: slope +0.65 R2 0.58 | % oracle fixed 69.6 margin 70.9 plug-in 72.3
+cqadupstack-tex            q= 1747 | log loss base 0.0383 raw 0.0311 drop 0.0295 range 0.0291 per-query(in) 0.0261 | shift vs s1: slope +0.69 R2 0.58 | % oracle fixed 65.3 margin 68.7 plug-in 67.2
+cqadupstack-unix           q=  706 | log loss base 0.0370 raw 0.0270 drop 0.0259 range 0.0254 per-query(in) 0.0228 | shift vs s1: slope +0.58 R2 0.64 | % oracle fixed 70.3 margin 72.2 plug-in 72.3
+cqadupstack-webmasters     q=  358 | log loss base 0.0501 raw 0.0415 drop 0.0386 range 0.0392 per-query(in) 0.0301 | shift vs s1: slope +0.57 R2 0.52 | % oracle fixed 65.7 margin 69.8 plug-in 71.0
+cqadupstack-wordpress      q=  336 | log loss base 0.0350 raw 0.0280 drop 0.0255 range 0.0254 per-query(in) 0.0229 | shift vs s1: slope +0.75 R2 0.64 | % oracle fixed 67.9 margin 68.4 plug-in 69.4
+fever                      q= 6428 | log loss base 0.0340 raw 0.0067 drop 0.0063 range 0.0062 per-query(in) 0.0041 | shift vs s1: slope +0.72 R2 0.22 | % oracle fixed 94.3 margin 94.0 plug-in 91.5
+quora                      q= 9924 | log loss base 0.0439 raw 0.0265 drop 0.0245 range 0.0243 per-query(in) 0.0204 | shift vs s1: slope +0.74 R2 0.57 | % oracle fixed 75.1 margin 78.4 plug-in 76.5
+robust04                   q=   81 | log loss base 0.3322 raw 0.2932 drop 0.2946 range 0.2831 per-query(in) 0.2561 | shift vs s1: slope +0.47 R2 0.31 | % oracle fixed 71.1 margin 72.0 plug-in 71.8
+trec-news                  q=   53 | log loss base 0.3834 raw 0.3340 drop 0.3559 range 0.3360 per-query(in) 0.2931 | shift vs s1: slope +0.18 R2 0.04 | % oracle fixed 65.8 margin 67.3 plug-in 67.2
+
+22 collections. Drop model has lower held-out log loss than the raw model in 15, range lower than drop in 21.
+Share of the gap between the raw model and the per-query-intercept model closed (median): drop 0.15, range 0.32
+Slope of the per-query shift on s_1 (prediction: +1 for c_q, i.e. shift follows the top score): median +0.58, median R2 0.58
+Percent of oracle, mean over collections: fixed 68.3, margin 70.6, plug-in expected-F1 cut on the drop model 70.1

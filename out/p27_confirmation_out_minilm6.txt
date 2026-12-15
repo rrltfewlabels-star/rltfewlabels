@@ -1,0 +1,78 @@
+seed 1; relevant = stored grade >= 1; R = relevant among the 200 candidates
+robust04: 81 of 82 pooled queries kept, mean oracle F1 0.550
+trec-news: 53 of 54 pooled queries kept, mean oracle F1 0.538
+fever: 6428 of 6666 pooled queries kept, mean oracle F1 0.859
+quora: 9924 of 9994 pooled queries kept, mean oracle F1 0.833
+cqadupstack-android: 559 of 699 pooled queries kept, mean oracle F1 0.594
+cqadupstack-english: 1070 of 1556 pooled queries kept, mean oracle F1 0.651
+cqadupstack-gaming: 1353 of 1591 pooled queries kept, mean oracle F1 0.671
+cqadupstack-gis: 640 of 885 pooled queries kept, mean oracle F1 0.508
+cqadupstack-mathematica: 509 of 802 pooled queries kept, mean oracle F1 0.449
+cqadupstack-physics: 800 of 1032 pooled queries kept, mean oracle F1 0.563
+cqadupstack-programmers: 615 of 876 pooled queries kept, mean oracle F1 0.570
+cqadupstack-stats: 429 of 652 pooled queries kept, mean oracle F1 0.562
+cqadupstack-tex: 1747 of 2905 pooled queries kept, mean oracle F1 0.530
+cqadupstack-unix: 706 of 1072 pooled queries kept, mean oracle F1 0.577
+cqadupstack-webmasters: 358 of 505 pooled queries kept, mean oracle F1 0.536
+cqadupstack-wordpress: 336 of 541 pooled queries kept, mean oracle F1 0.556
+~/rlt-few-labels/p22_few_label_confirmation.py:99: Pandas4Warning: Starting with pandas version 4.0 all arguments of mean will be keyword-only.
+  print(f"{'macro-average':18s}" + " ".join(f"{x:10.1f}" for x in U.mean(0)))
+scores: out_minilm6
+
+percent of oracle
+                  adaptive-k     maxgap   fixed(5)     raw(5)    drop(5)   range(5)  fixed(10)    raw(10)   drop(10)  range(10)  fixed(20)    raw(20)   drop(20)  range(20)
+robust04                67.9       47.8       69.9       66.8       76.1       75.6       71.4       68.7       77.2       76.7       72.5       70.1       78.1       77.6
+trec-news               61.2       39.0       70.4       63.4       63.7       69.1       71.6       64.6       65.0       70.6       72.6       65.1       66.6       72.2
+fever                   29.1       79.2       82.8       81.8       84.7       84.5       84.3       83.0       85.0       84.9       85.0       83.9       86.0       85.8
+quora                   32.3       77.6       75.3       77.6       80.6       80.4       76.9       78.3       81.3       81.3       78.4       78.8       81.9       81.7
+cqadupstack-android      34.5       72.5       66.7       67.4       70.8       70.6       69.3       70.7       72.4       72.2       71.1       72.5       73.3       73.2
+cqadupstack-english      34.8       73.7       66.7       66.5       73.1       72.8       68.8       70.4       74.2       74.1       70.3       71.2       75.2       75.1
+cqadupstack-gaming      33.0       75.5       71.1       70.8       74.4       74.5       72.2       72.5       75.5       75.5       73.5       73.8       76.5       76.1
+cqadupstack-gis         30.2       70.3       61.8       61.6       66.2       66.8       65.7       64.4       68.8       69.1       66.0       65.9       70.4       70.5
+cqadupstack-mathematica      33.1       65.4       54.9       54.2       60.8       59.7       57.0       57.0       62.9       62.0       57.8       58.6       63.8       62.8
+cqadupstack-physics      35.7       71.1       61.8       62.5       66.6       66.2       63.0       64.3       68.6       68.0       64.0       65.8       69.6       69.0
+cqadupstack-programmers      34.8       71.0       62.4       62.6       68.9       68.5       62.9       64.3       70.1       70.5       64.4       65.7       71.3       71.2
+cqadupstack-stats       31.2       73.6       68.8       68.3       70.5       70.6       68.8       69.3       72.3       72.1       70.2       71.7       73.2       73.3
+cqadupstack-tex         32.1       69.7       62.8       62.9       66.9       66.8       64.6       65.5       68.8       69.3       66.2       67.2       70.0       70.3
+cqadupstack-unix        32.2       74.4       67.7       68.2       72.5       72.3       70.2       70.8       74.2       74.1       71.4       71.8       75.4       75.7
+cqadupstack-webmasters      33.5       71.4       61.3       62.6       68.8       68.0       63.7       64.1       69.9       69.5       65.4       66.1       70.7       70.4
+cqadupstack-wordpress      31.1       69.8       66.6       65.1       68.9       68.7       68.4       68.4       70.4       70.6       69.2       70.4       71.1       71.2
+-- with the grouped collections averaged into one --
+robust04                67.9       47.8       69.9       66.8       76.1       75.6       71.4       68.7       77.2       76.7       72.5       70.1       78.1       77.6
+trec-news               61.2       39.0       70.4       63.4       63.7       69.1       71.6       64.6       65.0       70.6       72.6       65.1       66.6       72.2
+fever                   29.1       79.2       82.8       81.8       84.7       84.5       84.3       83.0       85.0       84.9       85.0       83.9       86.0       85.8
+quora                   32.3       77.6       75.3       77.6       80.6       80.4       76.9       78.3       81.3       81.3       78.4       78.8       81.9       81.7
+cqadupstack-            33.0       71.5       64.4       64.4       69.0       68.8       66.2       66.8       70.7       70.6       67.5       68.4       71.7       71.6
+macro-average           44.7       63.0       72.6       70.8       74.8       75.7       74.1       72.3       75.8       76.8       75.2       73.3       76.9       77.8
+
+macro-average difference in F1 [95 % bootstrap interval], p, collections with positive difference
+  PRIMARY A  drop(10) - fixed(10): +0.0127 [+0.0046; +0.0210], p=0.0018, positive in 4/5
+  PRIMARY B  drop(10) - adaptive-k: +0.2349 [+0.2250; +0.2450], p=0.0001, positive in 5/5
+  secondary  drop(10) - raw(10): +0.0224 [+0.0140; +0.0303], p=0.0001, positive in 5/5
+  secondary  drop(10) - maxgap: +0.0755 [+0.0615; +0.0897], p=0.0001, positive in 4/5
+  secondary  drop(5) - fixed(5): +0.0169 [+0.0095; +0.0244], p=0.0001, positive in 4/5
+  secondary  drop(5) - adaptive-k: +0.2287 [+0.2192; +0.2385], p=0.0001, positive in 5/5
+  secondary  drop(5) - maxgap: +0.0694 [+0.0557; +0.0833], p=0.0001, positive in 4/5
+  secondary  drop(20) - fixed(20): +0.0120 [+0.0032; +0.0211], p=0.0086, positive in 4/5
+  secondary  drop(20) - raw(20): +0.0229 [+0.0136; +0.0316], p=0.0001, positive in 5/5
+  secondary  range(10) - drop(10): +0.0053 [+0.0008; +0.0104], p=0.0188, positive in 2/5
+  secondary  range(10) - fixed(10): +0.0181 [+0.0108; +0.0258], p=0.0001, positive in 4/5
+  Holm-adjusted p of the two primary tests: A 0.0018, B 0.0002
+
+per collection, drop(10) minus fixed(10) | minus adaptive-k | minus raw(10): mean dF1, paired t-test p, queries better/worse
+  robust04           | +0.0320 p=0.0334 41/40 | +0.0516 p=0.0001 51/30 | +0.0467 p=0.0000 54/27
+  trec-news          | -0.0359 p=0.0203 15/38 | +0.0202 p=0.3431 27/26 | +0.0020 p=0.9141 31/22
+  fever              | +0.0062 p=0.0000 4016/2105 | +0.4805 p=0.0000 5334/941 | +0.0172 p=0.0000 2869/2078
+  quora              | +0.0364 p=0.0000 7288/2249 | +0.4084 p=0.0000 8001/1694 | +0.0246 p=0.0000 5101/2926
+  cqadupstack-android | +0.0182 p=0.0000 329/129 | +0.2251 p=0.0000 344/121 | +0.0098 p=0.0219 283/167
+  cqadupstack-english | +0.0351 p=0.0000 679/234 | +0.2569 p=0.0000 674/244 | +0.0252 p=0.0000 590/275
+  cqadupstack-gaming | +0.0220 p=0.0000 872/293 | +0.2851 p=0.0000 910/271 | +0.0200 p=0.0000 712/341
+  cqadupstack-gis    | +0.0159 p=0.0000 398/113 | +0.1961 p=0.0000 389/127 | +0.0227 p=0.0000 343/207
+  cqadupstack-mathematica | +0.0265 p=0.0000 299/96 | +0.1335 p=0.0000 279/114 | +0.0263 p=0.0000 267/154
+  cqadupstack-physics | +0.0316 p=0.0000 500/161 | +0.1853 p=0.0000 449/218 | +0.0244 p=0.0000 418/221
+  cqadupstack-programmers | +0.0406 p=0.0000 399/108 | +0.2012 p=0.0000 377/132 | +0.0328 p=0.0000 366/138
+  cqadupstack-stats  | +0.0199 p=0.0000 251/76 | +0.2310 p=0.0000 244/88 | +0.0170 p=0.0003 199/129
+  cqadupstack-tex    | +0.0223 p=0.0000 965/375 | +0.1948 p=0.0000 987/369 | +0.0178 p=0.0000 926/531
+  cqadupstack-unix   | +0.0230 p=0.0000 447/133 | +0.2426 p=0.0000 430/147 | +0.0198 p=0.0000 383/170
+  cqadupstack-webmasters | +0.0335 p=0.0000 254/61 | +0.1955 p=0.0000 243/72 | +0.0313 p=0.0000 224/87
+  cqadupstack-wordpress | +0.0111 p=0.0226 217/70 | +0.2183 p=0.0000 208/81 | +0.0107 p=0.0463 185/107

@@ -1,0 +1,25 @@
+gates qwen7b_pc: 33599 answers; same (question, depth) pairs as the original run: True; prompt tokens minus those of the original message: [2]
+hotpotqa, re-ranker bgem3, reader Qwen/Qwen2.5-7B-Instruct: 6285 of 6285 new questions with every answer needed (first in permutation order)
+policy        answer F1   exact  passages   tokens
+fixed 8          0.5548  0.4329      8.00     1049
+fixed 9          0.5499  0.4278      9.00     1173
+fixed 10         0.5487  0.4285     10.00     1298
+margin(8)        0.5677  0.4436      7.94     1034
+prefix(8)        0.5540  0.4318      8.46     1053
+margin(10)       0.5639  0.4407      9.90     1277
+prefix(10)       0.5490  0.4282     10.50     1300
+answer F1, mean difference [95 % bootstrap interval], p, Holm p over the two (primary tests)
+  margin(8) - fixed 8: +0.0129 [+0.0055; +0.0203], p=0.0006, Holm p=0.0006
+  margin(8) - prefix(8): +0.0137 [+0.0063; +0.0212], p=0.0002, Holm p=0.0004
+cost: mean prompt tokens of margin(8) are -1.4 % of those of fixed 8 (within the 3 % band)
+secondary, descriptive
+  margin(8) - fixed 9: +0.0177 [+0.0101; +0.0254], p=0.0001
+  prefix(8) - fixed 8: -0.0008 [-0.0054; +0.0037], p=0.7022
+  margin(10) - fixed 10: +0.0152 [+0.0081; +0.0223], p=0.0001
+  margin(10) - prefix(10): +0.0149 [+0.0079; +0.0222], p=0.0001
+  prefix(10) - fixed 10: +0.0002 [-0.0043; +0.0049], p=0.9172
+  exact match, margin(8) - fixed 8: +0.0107 [+0.0029; +0.0186], p=0.0078
+  exact match, margin(8) - prefix(8): +0.0118 [+0.0040; +0.0196], p=0.0020
+  answers that are exactly yes or no: fixed 8 0.064, margin(8) 0.064, prefix(8) 0.064; references 0.062
+  effect of the message, (margin(8) - fixed 8) with message C minus the same with the original message, 6285 questions: +0.0015 [-0.0052; +0.0081]
+  mean answer F1 of fixed 8: original message 0.5431, message C 0.5548

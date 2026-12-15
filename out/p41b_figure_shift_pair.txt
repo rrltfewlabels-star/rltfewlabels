@@ -1,0 +1,6 @@
+bioasq out_minilm6 score at the best cut: slope +0.940, R2 0.529, 469 queries
+bioasq out_minilm6 drop at the best cut: slope +0.060, R2 0.005, 469 queries
+trec-news-all out_minilm6 score at the best cut: slope +0.266, R2 0.067, 56 queries
+trec-news-all out_minilm6 drop at the best cut: slope +0.734, R2 0.352, 56 queries
+saved ~/rlt-few-labels/figures/shift_pair_out_minilm6.pdf
+saved ~/rlt-few-labels/pakdd/paper/generated/shift_pair_out_minilm6.pdf

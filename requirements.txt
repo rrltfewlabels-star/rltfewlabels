@@ -1,0 +1,11 @@
+# Versions of the environment in which every result in analisis_propio/out/ was produced (Python 3.12).
+# The analysis scripts (p15 to p27) only need numpy, pandas and scipy; torch and transformers are
+# needed to score passages, to train the rankers and for the Choppy experiments (p3, p4, p6, p15).
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.16.3
+pyarrow==23.0.1
+torch==2.11.0
+transformers==5.18.0
+tokenizers==0.23.3
+safetensors==0.8.0

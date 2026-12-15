@@ -1,0 +1,26 @@
+hotpotqa, re-ranker bgem3, reader Qwen/Qwen2.5-7B-Instruct, 1000 queries
+  original message; mean answer F1 of the best cut of passage F1 0.5759, of a fixed depth of ten 0.5257
+    margin (F1) - k=10: -0.0277 [-0.0520; -0.0030]
+    margin (F3) - margin (F1): +0.0230 [+0.0162; +0.0299]
+    best cut of passage F1 - k=10: +0.0503 [+0.0268; +0.0737]
+  gate: prompt tokens with message B minus those of the original message: [-13]
+  message B; mean answer F1 of the best cut of passage F1 0.5939, of a fixed depth of ten 0.5477
+    margin (F1) - k=10: -0.0282 [-0.0519; -0.0050]   | message B minus original: -0.0005 [-0.0184; +0.0167]
+    margin (F3) - margin (F1): +0.0212 [+0.0146; +0.0280]   | message B minus original: -0.0018 [-0.0059; +0.0020]
+    best cut of passage F1 - k=10: +0.0462 [+0.0239; +0.0682]   | message B minus original: -0.0041 [-0.0220; +0.0134]
+  depth: answer F1 original, message B | share of yes/no original, message B
+   0: 0.257 0.271 | 0.08 0.06;  1: 0.426 0.450 | 0.15 0.06;  2: 0.525 0.556 | 0.13 0.06;  3: 0.535 0.552 | 0.11 0.06;  5: 0.542 0.561 | 0.10 0.06;  8: 0.526 0.555 | 0.09 0.06;  10: 0.526 0.548 | 0.09 0.06;  15: 0.526 0.552 | 0.08 0.06;  20: 0.526 0.554 | 0.09 0.07;  30: 0.527 0.547 | 0.08 0.07;
+
+hotpotqa, re-ranker bgem3, reader Qwen/Qwen2.5-14B-Instruct, 1000 queries
+  original message; mean answer F1 of the best cut of passage F1 0.5117, of a fixed depth of ten 0.5511
+    margin (F1) - k=10: -0.1207 [-0.1443; -0.0970]
+    margin (F3) - margin (F1): +0.0408 [+0.0342; +0.0475]
+    best cut of passage F1 - k=10: -0.0394 [-0.0611; -0.0172]
+  gate: prompt tokens with message B minus those of the original message: [-13]
+  message B; mean answer F1 of the best cut of passage F1 0.6108, of a fixed depth of ten 0.6057
+    margin (F1) - k=10: -0.0652 [-0.0864; -0.0444]   | message B minus original: +0.0554 [+0.0358; +0.0753]
+    margin (F3) - margin (F1): +0.0242 [+0.0180; +0.0305]   | message B minus original: -0.0166 [-0.0223; -0.0112]
+    best cut of passage F1 - k=10: +0.0050 [-0.0141; +0.0244]   | message B minus original: +0.0444 [+0.0231; +0.0656]
+  depth: answer F1 original, message B | share of yes/no original, message B
+   0: 0.204 0.313 | 0.56 0.06;  1: 0.335 0.478 | 0.52 0.06;  2: 0.463 0.559 | 0.39 0.06;  3: 0.485 0.567 | 0.34 0.06;  5: 0.519 0.584 | 0.28 0.06;  8: 0.559 0.601 | 0.21 0.06;  10: 0.551 0.606 | 0.20 0.06;  15: 0.558 0.592 | 0.18 0.06;  20: 0.557 0.593 | 0.17 0.06;  30: 0.559 0.583 | 0.16 0.06;
+

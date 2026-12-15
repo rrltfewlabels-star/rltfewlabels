@@ -1,0 +1,48 @@
+
+=== MiniLM-L6 ===
+(a) R2 between the reference and the raw score at the best cut, mean over units: top score 0.50, anchor-empty 0.08, anchor-self 0.05, anchor-generic 0.06
+(b) 10 labelled queries, percent of oracle, macro-average over 15 units: raw 61.5, drop 66.0, range 66.8, anchor-empty 61.3, anchor-self 61.2, anchor-generic 61.6, fixed 62.7
+(c) no labels in the target collection (threshold from the other 14 units), percent of oracle:
+                  fixed  maxgap   raw  drop  range  anchor-empty  anchor-self  anchor-generic
+unit                                                                                         
+arguana            48.6    49.5  48.6  47.4   51.9          48.6         48.6            48.6
+bioasq             58.0    68.5  60.5  70.7   66.5          60.4         60.7            60.4
+bright             36.6    44.9  36.5  42.8   40.9          36.6         37.6            36.6
+climate-fever      49.8    54.9  49.9  56.4   54.7          49.8         49.8            49.8
+cqadupstack        61.2    71.7  70.8  71.0   66.7          67.9         70.0            69.4
+fever              85.4    79.2  79.5  81.0   81.1          85.2         85.0            83.3
+hotpotqa           79.2    83.5  79.2  83.5   83.9          79.2         79.1            79.2
+miracl-en          55.2    62.8  61.2  69.4   68.8          60.9         48.5            62.5
+nq                 65.0    56.5  55.8  63.0   60.5          57.2         50.3            57.1
+quora              79.5    77.6  79.7  82.2   83.1          79.6         80.8            79.7
+robust04           19.9    47.8  19.9  38.6   33.0          19.9         20.7            19.9
+scidocs            40.4    52.0  40.9  50.3   48.3          40.8         40.5            40.8
+signal1m           32.6    57.1  46.9  55.9   50.7          40.6         39.8            45.1
+trec-news          12.5    39.0  12.5  31.1   25.9          12.5         12.5            12.5
+webis-touche2020   16.9    48.2  40.5  38.9   36.3          26.4         31.3            35.9
+macro-average: fixed 49.4, maxgap 59.6, raw 52.2, drop 58.8, range 56.8, anchor-empty 51.0, anchor-self 50.3, anchor-generic 52.0
+units where each rule is best: fixed 2, maxgap 7, raw 0, drop 3, range 3, anchor-empty 0, anchor-self 0, anchor-generic 0
+
+=== bge-reranker-base ===
+(a) R2 between the reference and the raw score at the best cut, mean over units: top score 0.45, anchor-empty 0.07, anchor-self 0.02, anchor-generic 0.05
+(b) 10 labelled queries, percent of oracle, macro-average over 15 units: raw 61.7, drop 64.9, range 66.2, anchor-empty 60.6, anchor-self 61.1, anchor-generic 61.5, fixed 63.3
+(c) no labels in the target collection (threshold from the other 14 units), percent of oracle:
+                  fixed  maxgap   raw  drop  range  anchor-empty  anchor-self  anchor-generic
+unit                                                                                         
+arguana            44.5    44.8  44.5  35.9   43.2          44.5         42.5            44.5
+bioasq             56.5    63.6  58.5  67.2   67.8          58.9         57.9            58.8
+bright             31.4    36.5  33.4  42.6   39.6          31.4         33.7            31.9
+climate-fever      62.9    69.5  63.2  69.6   70.3          63.2         63.1            63.2
+cqadupstack        59.9    70.6  68.4  64.5   69.4          68.5         68.3            68.4
+fever              94.3    87.4  86.8  92.6   89.1          90.0         90.8            86.8
+hotpotqa           77.6    88.9  88.0  87.5   88.9          87.0         86.8            88.0
+miracl-en          58.1    65.0  61.2  66.9   67.3          61.2         60.0            61.0
+nq                 65.7    65.3  64.2  67.3   61.7          64.0         51.7            64.6
+quora              75.1    75.2  55.0  75.8   66.5          68.9         68.6            67.9
+robust04           17.5    37.0  17.5  42.3   31.7          17.5         18.8            17.5
+scidocs            36.2    45.6  36.3  50.0   46.2          36.2         36.2            36.3
+signal1m           23.6    46.0  32.4  42.8   44.3          28.6         31.5            32.3
+trec-news          13.3    27.3  13.8  34.8   30.5          13.3         13.3            13.8
+webis-touche2020   11.3    44.5  38.1  46.2   49.6          14.8         20.6            35.8
+macro-average: fixed 48.5, maxgap 57.8, raw 50.8, drop 59.1, range 57.7, anchor-empty 49.9, anchor-self 49.6, anchor-generic 51.4
+units where each rule is best: fixed 1, maxgap 4, raw 0, drop 6, range 4, anchor-empty 0, anchor-self 0, anchor-generic 0

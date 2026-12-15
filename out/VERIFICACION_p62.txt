@@ -1,0 +1,201 @@
+[PASS] A bgem3: new questions are positions 1 000 onwards of the permutation, in order: recomputed 6285 | stated 6285 | tolerance 0 | candidates csv, p62 plan.json
+[PASS] A bgem3: the 1 000 earlier questions are the first of the permutation and none is among the new ones: recomputed 0 | stated 0 | tolerance 0 | ragv plan.json
+[PASS] B bgem3: passages and distances to the top score of the plan equal those of the candidate file (questions that differ): recomputed 0 | stated 0 | tolerance 0 | candidates csv
+[PASS] C bgem3, m=8: mean prompt tokens of the fixed depth on the earlier questions: recomputed 1047.660 | stated 1047.660 | tolerance 0.001 | p62_frozen.json
+[PASS] C bgem3, m=8: frozen delta (value whose mean tokens are closest to the fixed depth): recomputed 7.653320 | stated 7.653320 | tolerance 1e-06 | p62_frozen.json
+[PASS] C bgem3, m=8: frozen budget (value whose mean tokens are closest to the fixed depth): recomputed 1125.000000 | stated 1125.000000 | tolerance 1e-06 | p62_frozen.json
+[PASS] C bgem3, m=10: mean prompt tokens of the fixed depth on the earlier questions: recomputed 1295.325 | stated 1295.325 | tolerance 0.001 | p62_frozen.json
+[PASS] C bgem3, m=10: frozen delta (value whose mean tokens are closest to the fixed depth): recomputed 8.530273 | stated 8.530273 | tolerance 1e-06 | p62_frozen.json
+[PASS] C bgem3, m=10: frozen budget (value whose mean tokens are closest to the fixed depth): recomputed 1371.000000 | stated 1371.000000 | tolerance 1e-06 | p62_frozen.json
+[PASS] E bgem3: questions with every answer needed: recomputed 6285 | stated 6285 | tolerance 0 | p62_bgem3.txt
+[PASS] E bgem3, fixed 8: answer F1: recomputed 0.5431 | stated 0.5431 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, fixed 8: exact match: recomputed 0.4312 | stated 0.4312 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, fixed 8: mean passages: recomputed 8.0000 | stated 8.0000 | tolerance 0.006 | p62_bgem3.txt
+[PASS] E bgem3, fixed 8: mean prompt tokens: recomputed 1047.0536 | stated 1047.0000 | tolerance 0.6 | p62_bgem3.txt
+[PASS] E bgem3, fixed 9: answer F1: recomputed 0.5403 | stated 0.5403 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, fixed 9: exact match: recomputed 0.4275 | stated 0.4275 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, fixed 9: mean passages: recomputed 9.0000 | stated 9.0000 | tolerance 0.006 | p62_bgem3.txt
+[PASS] E bgem3, fixed 9: mean prompt tokens: recomputed 1170.5852 | stated 1171.0000 | tolerance 0.6 | p62_bgem3.txt
+[PASS] E bgem3, fixed 10: answer F1: recomputed 0.5416 | stated 0.5416 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, fixed 10: exact match: recomputed 0.4294 | stated 0.4294 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, fixed 10: mean passages: recomputed 10.0000 | stated 10.0000 | tolerance 0.006 | p62_bgem3.txt
+[PASS] E bgem3, fixed 10: mean prompt tokens: recomputed 1295.5362 | stated 1296.0000 | tolerance 0.6 | p62_bgem3.txt
+[PASS] E bgem3, margin(8): answer F1: recomputed 0.5545 | stated 0.5545 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, margin(8): exact match: recomputed 0.4420 | stated 0.4420 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, margin(8): mean passages: recomputed 7.9370 | stated 7.9400 | tolerance 0.006 | p62_bgem3.txt
+[PASS] E bgem3, margin(8): mean prompt tokens: recomputed 1031.9744 | stated 1032.0000 | tolerance 0.6 | p62_bgem3.txt
+[PASS] E bgem3, prefix(8): answer F1: recomputed 0.5424 | stated 0.5424 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, prefix(8): exact match: recomputed 0.4298 | stated 0.4298 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, prefix(8): mean passages: recomputed 8.4644 | stated 8.4600 | tolerance 0.006 | p62_bgem3.txt
+[PASS] E bgem3, prefix(8): mean prompt tokens: recomputed 1051.4993 | stated 1051.0000 | tolerance 0.6 | p62_bgem3.txt
+[PASS] E bgem3, margin(10): answer F1: recomputed 0.5484 | stated 0.5484 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, margin(10): exact match: recomputed 0.4364 | stated 0.4364 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, margin(10): mean passages: recomputed 9.9025 | stated 9.9000 | tolerance 0.006 | p62_bgem3.txt
+[PASS] E bgem3, margin(10): mean prompt tokens: recomputed 1274.9932 | stated 1275.0000 | tolerance 0.6 | p62_bgem3.txt
+[PASS] E bgem3, prefix(10): answer F1: recomputed 0.5381 | stated 0.5381 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, prefix(10): exact match: recomputed 0.4243 | stated 0.4243 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] E bgem3, prefix(10): mean passages: recomputed 10.4980 | stated 10.5000 | tolerance 0.006 | p62_bgem3.txt
+[PASS] E bgem3, prefix(10): mean prompt tokens: recomputed 1297.9399 | stated 1298.0000 | tolerance 0.6 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 8: mean difference: recomputed 0.0114 | stated 0.0114 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 8: lower end of the bootstrap interval (own draws): recomputed 0.0039 | stated 0.0041 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 8: upper end of the bootstrap interval (own draws): recomputed 0.0188 | stated 0.0189 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 8: lower end by the normal approximation, mean - 1.96 standard errors: recomputed 0.0039 | stated 0.0041 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 8: upper end by the normal approximation: recomputed 0.0189 | stated 0.0189 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 8: bootstrap p (own draws; same side of 0.05): recomputed 0.0030 | stated 0.0026 | tolerance 0.01 or 25 % | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - prefix(8): mean difference: recomputed 0.0121 | stated 0.0121 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - prefix(8): lower end of the bootstrap interval (own draws): recomputed 0.0046 | stated 0.0047 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - prefix(8): upper end of the bootstrap interval (own draws): recomputed 0.0197 | stated 0.0198 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - prefix(8): lower end by the normal approximation, mean - 1.96 standard errors: recomputed 0.0046 | stated 0.0047 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - prefix(8): upper end by the normal approximation: recomputed 0.0196 | stated 0.0198 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - prefix(8): bootstrap p (own draws; same side of 0.05): recomputed 0.0022 | stated 0.0016 | tolerance 0.01 or 25 % | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 9: mean difference: recomputed 0.0142 | stated 0.0142 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 9: lower end of the bootstrap interval (own draws): recomputed 0.0066 | stated 0.0069 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 9: upper end of the bootstrap interval (own draws): recomputed 0.0217 | stated 0.0219 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 9: lower end by the normal approximation, mean - 1.96 standard errors: recomputed 0.0067 | stated 0.0069 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 9: upper end by the normal approximation: recomputed 0.0217 | stated 0.0219 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 9: bootstrap p (own draws; same side of 0.05): recomputed 0.0001 | stated 0.0004 | tolerance 0.01 or 25 % | p62_bgem3.txt
+[PASS] F bgem3, prefix(8) - fixed 8: mean difference: recomputed -0.0007 | stated -0.0007 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] F bgem3, prefix(8) - fixed 8: lower end of the bootstrap interval (own draws): recomputed -0.0053 | stated -0.0052 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, prefix(8) - fixed 8: upper end of the bootstrap interval (own draws): recomputed 0.0039 | stated 0.0039 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, prefix(8) - fixed 8: lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0053 | stated -0.0052 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, prefix(8) - fixed 8: upper end by the normal approximation: recomputed 0.0039 | stated 0.0039 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, prefix(8) - fixed 8: bootstrap p (own draws; same side of 0.05): recomputed 0.7596 | stated 0.7532 | tolerance 0.01 or 25 % | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - fixed 10: mean difference: recomputed 0.0069 | stated 0.0069 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - fixed 10: lower end of the bootstrap interval (own draws): recomputed -0.0004 | stated -0.0004 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - fixed 10: upper end of the bootstrap interval (own draws): recomputed 0.0140 | stated 0.0142 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - fixed 10: lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0004 | stated -0.0004 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - fixed 10: upper end by the normal approximation: recomputed 0.0141 | stated 0.0142 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - fixed 10: bootstrap p (own draws; same side of 0.05): recomputed 0.0656 | stated 0.0634 | tolerance 0.01 or 25 % | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - prefix(10): mean difference: recomputed 0.0104 | stated 0.0104 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - prefix(10): lower end of the bootstrap interval (own draws): recomputed 0.0028 | stated 0.0033 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - prefix(10): upper end of the bootstrap interval (own draws): recomputed 0.0177 | stated 0.0178 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - prefix(10): lower end by the normal approximation, mean - 1.96 standard errors: recomputed 0.0030 | stated 0.0033 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - prefix(10): upper end by the normal approximation: recomputed 0.0177 | stated 0.0178 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, margin(10) - prefix(10): bootstrap p (own draws; same side of 0.05): recomputed 0.0052 | stated 0.0050 | tolerance 0.01 or 25 % | p62_bgem3.txt
+[PASS] F bgem3, prefix(10) - fixed 10: mean difference: recomputed -0.0035 | stated -0.0035 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] F bgem3, prefix(10) - fixed 10: lower end of the bootstrap interval (own draws): recomputed -0.0080 | stated -0.0080 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, prefix(10) - fixed 10: upper end of the bootstrap interval (own draws): recomputed 0.0010 | stated 0.0010 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, prefix(10) - fixed 10: lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0080 | stated -0.0080 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, prefix(10) - fixed 10: upper end by the normal approximation: recomputed 0.0010 | stated 0.0010 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, prefix(10) - fixed 10: bootstrap p (own draws; same side of 0.05): recomputed 0.1260 | stated 0.1274 | tolerance 0.01 or 25 % | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - fixed 8: mean difference: recomputed 0.0108 | stated 0.0108 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - fixed 8: lower end of the bootstrap interval (own draws): recomputed 0.0035 | stated 0.0035 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - fixed 8: upper end of the bootstrap interval (own draws): recomputed 0.0183 | stated 0.0183 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - fixed 8: lower end by the normal approximation, mean - 1.96 standard errors: recomputed 0.0034 | stated 0.0035 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - fixed 8: upper end by the normal approximation: recomputed 0.0182 | stated 0.0183 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - fixed 8: bootstrap p (own draws; same side of 0.05): recomputed 0.0056 | stated 0.0028 | tolerance 0.01 or 25 % | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - prefix(8): mean difference: recomputed 0.0123 | stated 0.0123 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - prefix(8): lower end of the bootstrap interval (own draws): recomputed 0.0046 | stated 0.0048 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - prefix(8): upper end of the bootstrap interval (own draws): recomputed 0.0196 | stated 0.0199 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - prefix(8): lower end by the normal approximation, mean - 1.96 standard errors: recomputed 0.0048 | stated 0.0048 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - prefix(8): upper end by the normal approximation: recomputed 0.0197 | stated 0.0199 | tolerance 0.002 | p62_bgem3.txt
+[PASS] F bgem3, exact match, margin(8) - prefix(8): bootstrap p (own draws; same side of 0.05): recomputed 0.0024 | stated 0.0010 | tolerance 0.01 or 25 % | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - prefix(8): Holm p over the two primary tests, from the stated p-values: recomputed 0.0032 | stated 0.0032 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] F bgem3, margin(8) - fixed 8: Holm p over the two primary tests, from the stated p-values: recomputed 0.0032 | stated 0.0032 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] G bgem3: prompt tokens of margin(8) relative to fixed 8, percent: recomputed -1.44 | stated -1.40 | tolerance 0.06 | p62_bgem3.txt
+[PASS] G bgem3: inside the 3 percent band: recomputed within | stated within | tolerance 0 | p62_bgem3.txt
+[PASS] A minilm6: new questions are positions 1 000 onwards of the permutation, in order: recomputed 6285 | stated 6285 | tolerance 0 | candidates csv, p62 plan.json
+[PASS] A minilm6: the 1 000 earlier questions are the first of the permutation and none is among the new ones: recomputed 0 | stated 0 | tolerance 0 | ragv plan.json
+[PASS] B minilm6: passages and distances to the top score of the plan equal those of the candidate file (questions that differ): recomputed 0 | stated 0 | tolerance 0 | candidates csv
+[PASS] C minilm6, m=8: mean prompt tokens of the fixed depth on the earlier questions: recomputed 911.347 | stated 911.347 | tolerance 0.001 | p62_frozen.json
+[PASS] C minilm6, m=8: frozen delta (value whose mean tokens are closest to the fixed depth): recomputed 4.077209 | stated 4.077209 | tolerance 1e-06 | p62_frozen.json
+[PASS] C minilm6, m=8: frozen budget (value whose mean tokens are closest to the fixed depth): recomputed 974.000000 | stated 974.000000 | tolerance 1e-06 | p62_frozen.json
+[PASS] C minilm6, m=10: mean prompt tokens of the fixed depth on the earlier questions: recomputed 1117.555 | stated 1117.555 | tolerance 0.001 | p62_frozen.json
+[PASS] C minilm6, m=10: frozen delta (value whose mean tokens are closest to the fixed depth): recomputed 4.666992 | stated 4.666992 | tolerance 1e-06 | p62_frozen.json
+[PASS] C minilm6, m=10: frozen budget (value whose mean tokens are closest to the fixed depth): recomputed 1177.000000 | stated 1177.000000 | tolerance 1e-06 | p62_frozen.json
+[PASS] E minilm6: questions with every answer needed: recomputed 6285 | stated 6285 | tolerance 0 | p62_minilm6.txt
+[PASS] E minilm6, fixed 8: answer F1: recomputed 0.5130 | stated 0.5130 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, fixed 8: exact match: recomputed 0.4062 | stated 0.4062 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, fixed 8: mean passages: recomputed 8.0000 | stated 8.0000 | tolerance 0.006 | p62_minilm6.txt
+[PASS] E minilm6, fixed 8: mean prompt tokens: recomputed 907.1540 | stated 907.0000 | tolerance 0.6 | p62_minilm6.txt
+[PASS] E minilm6, fixed 9: answer F1: recomputed 0.5113 | stated 0.5113 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, fixed 9: exact match: recomputed 0.4033 | stated 0.4033 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, fixed 9: mean passages: recomputed 9.0000 | stated 9.0000 | tolerance 0.006 | p62_minilm6.txt
+[PASS] E minilm6, fixed 9: mean prompt tokens: recomputed 1010.2519 | stated 1010.0000 | tolerance 0.6 | p62_minilm6.txt
+[PASS] E minilm6, fixed 10: answer F1: recomputed 0.5105 | stated 0.5105 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, fixed 10: exact match: recomputed 0.4045 | stated 0.4045 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, fixed 10: mean passages: recomputed 10.0000 | stated 10.0000 | tolerance 0.006 | p62_minilm6.txt
+[PASS] E minilm6, fixed 10: mean prompt tokens: recomputed 1113.7341 | stated 1114.0000 | tolerance 0.6 | p62_minilm6.txt
+[PASS] E minilm6, margin(8): answer F1: recomputed 0.5050 | stated 0.5050 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, margin(8): exact match: recomputed 0.3970 | stated 0.3970 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, margin(8): mean passages: recomputed 7.9717 | stated 7.9700 | tolerance 0.006 | p62_minilm6.txt
+[PASS] E minilm6, margin(8): mean prompt tokens: recomputed 898.6361 | stated 899.0000 | tolerance 0.6 | p62_minilm6.txt
+[PASS] E minilm6, prefix(8): answer F1: recomputed 0.5063 | stated 0.5063 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, prefix(8): exact match: recomputed 0.3986 | stated 0.3986 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, prefix(8): mean passages: recomputed 8.5812 | stated 8.5800 | tolerance 0.006 | p62_minilm6.txt
+[PASS] E minilm6, prefix(8): mean prompt tokens: recomputed 911.9088 | stated 912.0000 | tolerance 0.6 | p62_minilm6.txt
+[PASS] E minilm6, margin(10): answer F1: recomputed 0.5063 | stated 0.5063 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, margin(10): exact match: recomputed 0.3990 | stated 0.3990 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, margin(10): mean passages: recomputed 10.0469 | stated 10.0500 | tolerance 0.006 | p62_minilm6.txt
+[PASS] E minilm6, margin(10): mean prompt tokens: recomputed 1109.2762 | stated 1109.0000 | tolerance 0.6 | p62_minilm6.txt
+[PASS] E minilm6, prefix(10): answer F1: recomputed 0.5080 | stated 0.5080 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, prefix(10): exact match: recomputed 0.4019 | stated 0.4019 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] E minilm6, prefix(10): mean passages: recomputed 10.6153 | stated 10.6200 | tolerance 0.006 | p62_minilm6.txt
+[PASS] E minilm6, prefix(10): mean prompt tokens: recomputed 1113.4651 | stated 1113.0000 | tolerance 0.6 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 8: mean difference: recomputed -0.0080 | stated -0.0080 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 8: lower end of the bootstrap interval (own draws): recomputed -0.0158 | stated -0.0157 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 8: upper end of the bootstrap interval (own draws): recomputed -0.0004 | stated -0.0005 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 8: lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0157 | stated -0.0157 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 8: upper end by the normal approximation: recomputed -0.0003 | stated -0.0005 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 8: bootstrap p (own draws; same side of 0.05): recomputed 0.0398 | stated 0.0376 | tolerance 0.01 or 25 % | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - prefix(8): mean difference: recomputed -0.0013 | stated -0.0013 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - prefix(8): lower end of the bootstrap interval (own draws): recomputed -0.0090 | stated -0.0091 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - prefix(8): upper end of the bootstrap interval (own draws): recomputed 0.0065 | stated 0.0063 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - prefix(8): lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0091 | stated -0.0091 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - prefix(8): upper end by the normal approximation: recomputed 0.0064 | stated 0.0063 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - prefix(8): bootstrap p (own draws; same side of 0.05): recomputed 0.7390 | stated 0.7280 | tolerance 0.01 or 25 % | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 9: mean difference: recomputed -0.0063 | stated -0.0063 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 9: lower end of the bootstrap interval (own draws): recomputed -0.0141 | stated -0.0140 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 9: upper end of the bootstrap interval (own draws): recomputed 0.0014 | stated 0.0013 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 9: lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0140 | stated -0.0140 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 9: upper end by the normal approximation: recomputed 0.0014 | stated 0.0013 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, margin(8) - fixed 9: bootstrap p (own draws; same side of 0.05): recomputed 0.1100 | stated 0.1028 | tolerance 0.01 or 25 % | p62_minilm6.txt
+[PASS] F minilm6, prefix(8) - fixed 8: mean difference: recomputed -0.0067 | stated -0.0067 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] F minilm6, prefix(8) - fixed 8: lower end of the bootstrap interval (own draws): recomputed -0.0118 | stated -0.0118 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, prefix(8) - fixed 8: upper end of the bootstrap interval (own draws): recomputed -0.0016 | stated -0.0015 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, prefix(8) - fixed 8: lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0118 | stated -0.0118 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, prefix(8) - fixed 8: upper end by the normal approximation: recomputed -0.0016 | stated -0.0015 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, prefix(8) - fixed 8: bootstrap p (own draws; same side of 0.05): recomputed 0.0112 | stated 0.0080 | tolerance 0.01 or 25 % | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - fixed 10: mean difference: recomputed -0.0042 | stated -0.0042 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - fixed 10: lower end of the bootstrap interval (own draws): recomputed -0.0114 | stated -0.0116 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - fixed 10: upper end of the bootstrap interval (own draws): recomputed 0.0033 | stated 0.0031 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - fixed 10: lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0116 | stated -0.0116 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - fixed 10: upper end by the normal approximation: recomputed 0.0032 | stated 0.0031 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - fixed 10: bootstrap p (own draws; same side of 0.05): recomputed 0.2724 | stated 0.2658 | tolerance 0.01 or 25 % | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - prefix(10): mean difference: recomputed -0.0017 | stated -0.0017 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - prefix(10): lower end of the bootstrap interval (own draws): recomputed -0.0091 | stated -0.0091 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - prefix(10): upper end of the bootstrap interval (own draws): recomputed 0.0059 | stated 0.0058 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - prefix(10): lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0092 | stated -0.0091 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - prefix(10): upper end by the normal approximation: recomputed 0.0058 | stated 0.0058 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, margin(10) - prefix(10): bootstrap p (own draws; same side of 0.05): recomputed 0.6710 | stated 0.6696 | tolerance 0.01 or 25 % | p62_minilm6.txt
+[PASS] F minilm6, prefix(10) - fixed 10: mean difference: recomputed -0.0025 | stated -0.0025 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] F minilm6, prefix(10) - fixed 10: lower end of the bootstrap interval (own draws): recomputed -0.0076 | stated -0.0077 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, prefix(10) - fixed 10: upper end of the bootstrap interval (own draws): recomputed 0.0025 | stated 0.0025 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, prefix(10) - fixed 10: lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0076 | stated -0.0077 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, prefix(10) - fixed 10: upper end by the normal approximation: recomputed 0.0025 | stated 0.0025 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, prefix(10) - fixed 10: bootstrap p (own draws; same side of 0.05): recomputed 0.3122 | stated 0.3170 | tolerance 0.01 or 25 % | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - fixed 8: mean difference: recomputed -0.0092 | stated -0.0092 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - fixed 8: lower end of the bootstrap interval (own draws): recomputed -0.0169 | stated -0.0169 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - fixed 8: upper end of the bootstrap interval (own draws): recomputed -0.0014 | stated -0.0018 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - fixed 8: lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0169 | stated -0.0169 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - fixed 8: upper end by the normal approximation: recomputed -0.0015 | stated -0.0018 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - fixed 8: bootstrap p (own draws; same side of 0.05): recomputed 0.0220 | stated 0.0162 | tolerance 0.01 or 25 % | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - prefix(8): mean difference: recomputed -0.0016 | stated -0.0016 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - prefix(8): lower end of the bootstrap interval (own draws): recomputed -0.0092 | stated -0.0092 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - prefix(8): upper end of the bootstrap interval (own draws): recomputed 0.0064 | stated 0.0060 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - prefix(8): lower end by the normal approximation, mean - 1.96 standard errors: recomputed -0.0093 | stated -0.0092 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - prefix(8): upper end by the normal approximation: recomputed 0.0061 | stated 0.0060 | tolerance 0.002 | p62_minilm6.txt
+[PASS] F minilm6, exact match, margin(8) - prefix(8): bootstrap p (own draws; same side of 0.05): recomputed 0.7130 | stated 0.6872 | tolerance 0.01 or 25 % | p62_minilm6.txt
+[PASS] G minilm6: prompt tokens of margin(8) relative to fixed 8, percent: recomputed -0.94 | stated -0.90 | tolerance 0.06 | p62_minilm6.txt
+[PASS] G minilm6: inside the 3 percent band: recomputed within | stated within | tolerance 0 | p62_minilm6.txt
+[PASS] F bgem3: questions in the effect of the re-ranker: recomputed 6285 | stated 6285 | tolerance 0 | p62_bgem3.txt
+[PASS] F bgem3: (margin(8) - fixed 8) minus the same with minilm6: recomputed 0.0194 | stated 0.0194 | tolerance 6e-05 | p62_bgem3.txt
+[PASS] F bgem3: effect of the re-ranker, lower end (own draws): recomputed 0.0095 | stated 0.0094 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F bgem3: effect of the re-ranker, upper end (own draws): recomputed 0.0298 | stated 0.0294 | tolerance 0.0015 | p62_bgem3.txt
+[PASS] F minilm6: questions in the effect of the re-ranker: recomputed 6285 | stated 6285 | tolerance 0 | p62_minilm6.txt
+[PASS] F minilm6: (margin(8) - fixed 8) minus the same with bgem3: recomputed -0.0194 | stated -0.0194 | tolerance 6e-05 | p62_minilm6.txt
+[PASS] F minilm6: effect of the re-ranker, lower end (own draws): recomputed -0.0298 | stated -0.0294 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] F minilm6: effect of the re-ranker, upper end (own draws): recomputed -0.0095 | stated -0.0094 | tolerance 0.0015 | p62_minilm6.txt
+[PASS] D: last commit of p62_frozen.json and of the pre-specification (day hour) precedes a watcher line that still counts zero answers on the rented machine, and neither file changed since: recomputed 02 21:48 | stated 02 22:01 | tolerance 0 | git log, vast_watch/log62.txt
+
+199 PASS, 0 FAIL, 0 SKIP

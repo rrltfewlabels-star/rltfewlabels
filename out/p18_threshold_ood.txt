@@ -1,0 +1,64 @@
+zero-shot parameters from TREC DL 2019 + 2020 (95 queries): drop threshold 3.867, fixed depth 22
+
+== trec-covid: 50 queries; percent of oracle (mean oracle F1 0.240) ==
+  fixed20 34.3 | greedy 90.7 | maxgap 48.7 | thr_raw 91.0 | thr_drop 91.9 | zs_greedy 36.7 | zs_drop 83.0
+  thr_drop - greedy: +0.0030 F1, p=0.1833, better 30/50, worse 20
+  thr_drop - thr_raw: +0.0021 F1, p=0.4195, better 26/50, worse 24
+  thr_drop - fixed20: +0.1383 F1, p=0.0000, better 44/50, worse 6
+  thr_drop - maxgap: +0.1039 F1, p=0.0000, better 40/50, worse 10
+  zs_drop - zs_greedy: +0.1112 F1, p=0.0000, better 45/50, worse 5
+  zs_drop - greedy: -0.0184 F1, p=0.0045, better 15/50, worse 35
+
+== scifact: 282 queries; percent of oracle (mean oracle F1 0.676) ==
+  fixed20 13.3 | greedy 80.3 | maxgap 77.6 | thr_raw 80.7 | thr_drop 79.8 | zs_greedy 12.2 | zs_drop 56.6
+  thr_drop - greedy: -0.0031 F1, p=0.7175, better 28/282, worse 30
+  thr_drop - thr_raw: -0.0059 F1, p=0.4839, better 28/282, worse 31
+  thr_drop - fixed20: +0.4494 F1, p=0.0000, better 178/282, worse 66
+  thr_drop - maxgap: +0.0152 F1, p=0.0749, better 50/282, worse 31
+  zs_drop - zs_greedy: +0.2999 F1, p=0.0000, better 193/282, worse 49
+  zs_drop - greedy: -0.1601 F1, p=0.0000, better 78/282, worse 96
+
+== nfcorpus: 89 queries; percent of oracle (mean oracle F1 0.380) ==
+  fixed20 40.3 | greedy 50.5 | maxgap 61.1 | thr_raw 50.4 | thr_drop 59.9 | zs_greedy 38.4 | zs_drop 63.4
+  thr_drop - greedy: +0.0360 F1, p=0.0216, better 47/89, worse 26
+  thr_drop - thr_raw: +0.0363 F1, p=0.0254, better 51/89, worse 23
+  thr_drop - fixed20: +0.0748 F1, p=0.0024, better 47/89, worse 33
+  thr_drop - maxgap: -0.0045 F1, p=0.7456, better 42/89, worse 24
+  zs_drop - zs_greedy: +0.0950 F1, p=0.0002, better 50/89, worse 29
+  zs_drop - greedy: +0.0491 F1, p=0.0040, better 48/89, worse 23
+
+== fiqa: 517 queries; percent of oracle (mean oracle F1 0.352) ==
+  fixed20 25.9 | greedy 56.6 | maxgap 58.6 | thr_raw 50.7 | thr_drop 59.7 | zs_greedy 24.6 | zs_drop 40.5
+  thr_drop - greedy: +0.0106 F1, p=0.1273, better 167/517, worse 99
+  thr_drop - thr_raw: +0.0315 F1, p=0.0000, better 141/517, worse 89
+  thr_drop - fixed20: +0.1187 F1, p=0.0000, better 225/517, worse 155
+  thr_drop - maxgap: +0.0037 F1, p=0.4787, better 140/517, worse 104
+  zs_drop - zs_greedy: +0.0558 F1, p=0.0000, better 227/517, worse 177
+  zs_drop - greedy: -0.0569 F1, p=0.0000, better 225/517, worse 169
+
+== dbpedia-entity: 287 queries; percent of oracle (mean oracle F1 0.393) ==
+  fixed20 38.5 | greedy 54.0 | maxgap 52.1 | thr_raw 51.5 | thr_drop 58.1 | zs_greedy 38.0 | zs_drop 47.7
+  thr_drop - greedy: +0.0162 F1, p=0.1052, better 122/287, worse 92
+  thr_drop - thr_raw: +0.0257 F1, p=0.0046, better 122/287, worse 54
+  thr_drop - fixed20: +0.0772 F1, p=0.0000, better 130/287, worse 129
+  thr_drop - maxgap: +0.0237 F1, p=0.0246, better 114/287, worse 81
+  zs_drop - zs_greedy: +0.0380 F1, p=0.0002, better 139/287, worse 129
+  zs_drop - greedy: -0.0248 F1, p=0.0503, better 149/287, worse 111
+
+== PRIMARY: five collections pooled: 1225 queries; percent of oracle (mean oracle F1 0.434) ==
+  fixed20 25.2 | greedy 64.9 | maxgap 64.0 | thr_raw 62.5 | thr_drop 67.3 | zs_greedy 24.2 | zs_drop 50.2
+  thr_drop - greedy: +0.0103 F1, p=0.0194, better 394/1225, worse 267
+  thr_drop - thr_raw: +0.0207 F1, p=0.0000, better 368/1225, worse 221
+  thr_drop - fixed20: +0.1827 F1, p=0.0000, better 624/1225, worse 389
+  thr_drop - maxgap: +0.0145 F1, p=0.0004, better 386/1225, worse 250
+  zs_drop - zs_greedy: +0.1129 F1, p=0.0000, better 654/1225, worse 389
+  zs_drop - greedy: -0.0639 F1, p=0.0000, better 515/1225, worse 434
+
+thr_drop - greedy per collection: mean difference, p, Holm p, queries better/worse
+  trec-covid       +0.0030  p=0.1833  Holm=0.4207  30/20
+  scifact          -0.0031  p=0.7175  Holm=0.7175  28/30
+  nfcorpus         +0.0360  p=0.0216  Holm=0.1082  47/26
+  fiqa             +0.0106  p=0.1273  Holm=0.4207  167/99
+  dbpedia-entity   +0.0162  p=0.1052  Holm=0.4207  122/92
+macro-average of the five collection means: +0.0125, positive in 4/5, t-test over collections p=0.136
+sign test over all queries (ties dropped): better 394, worse 267, ties 564, p=8.87e-07

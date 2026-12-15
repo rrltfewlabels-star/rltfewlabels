@@ -1,0 +1,133 @@
+nq, re-ranker minilm6, reader Qwen/Qwen2.5-14B-Instruct, 1000 queries, 10 labelled queries, 200 draws
+primary tests of p64, mean difference in answer F1 [95 % bootstrap interval], p, Holm p over the two
+  margin (F1) - k=10: -0.0978 [-0.1175; -0.0781], p=0.0001, Holm p=0.0002
+  margin (F3) - margin (F1): +0.0507 [+0.0419; +0.0595], p=0.0001, Holm p=0.0002
+  mean passages: margin (F1) 2.25, margin (F3) 4.94
+mean answer F1 by fixed depth (highest at 22 passages):
+  0:0.2288  1:0.4924  2:0.5794  3:0.6068  4:0.6266  5:0.6339  6:0.6474  7:0.6487  8:0.6512  9:0.6558  10:0.6576  11:0.6604  12:0.6602  13:0.6553  14:0.6596  15:0.6590  16:0.6540  17:0.6610  18:0.6646  19:0.6735  20:0.6767  21:0.6702  22:0.6791  23:0.6760  24:0.6779  25:0.6678  26:0.6631  27:0.6631  28:0.6753  29:0.6791  30:0.6752
+
+nq, 1000 queries, reader Qwen/Qwen2.5-14B-Instruct, re-ranker minilm6, cuts capped at 30; mean answer F1 by fixed number of passages:
+  0:0.229  1:0.492  2:0.579  3:0.607  4:0.627  5:0.634  6:0.647  8:0.651  10:0.658  12:0.660  15:0.659  20:0.677  25:0.668  30:0.675
+
+10 labelled queries, 200 draws
+rule (fitted on)        answer F1   exact  passages   tokens
+fixed (passage)            0.5359  0.4414      1.61      285
+margin (passage)           0.5598  0.4621      2.25      377
+range (passage)            0.5585  0.4609      2.28      381
+best answer (bound)        0.7988  0.6800      3.15      534
+best passage F1            0.6759  0.5610      4.57      747
+k=5                        0.6339  0.5180      5.00      762
+k=10                       0.6576  0.5300     10.00     1481
+margin (answer)            0.6450  0.5286     13.14     2010
+fixed (answer)             0.6486  0.5287     13.61     2050
+range (answer)             0.6463  0.5291     14.10     2147
+k=20                       0.6767  0.5560     20.00     2995
+primary tests, mean difference in answer F1 [95 % bootstrap interval], p, Holm-adjusted p over the four
+  margin (answer) - margin (passage): +0.0852 [+0.0715; +0.0994], p=0.0001, Holm p=0.0004
+  margin (answer) - fixed (answer): -0.0036 [-0.0102; +0.0031], p=0.2940, Holm p=0.5880
+  range (answer) - fixed (answer): -0.0023 [-0.0086; +0.0042], p=0.5036, Holm p=0.5880
+  margin (answer) - k=10: -0.0126 [-0.0256; +0.0005], p=0.0600, Holm p=0.1800
+secondary
+  fixed (answer) - k=10: -0.0090 [-0.0193; +0.0016], p=0.0986
+  range (answer) - range (passage): +0.0878 [+0.0738; +0.1024], p=0.0001
+  range (answer) - k=10: -0.0113 [-0.0240; +0.0018], p=0.0904
+  fixed (answer) - fixed (passage): +0.1127 [+0.0963; +0.1299], p=0.0001
+  best answer (bound) - k=10: +0.1412 [+0.1222; +0.1611], p=0.0001
+  best passage F1 - k=10: +0.0184 [-0.0016; +0.0380], p=0.0704
+
+20 labelled queries, 200 draws
+rule (fitted on)        answer F1   exact  passages   tokens
+fixed (passage)            0.5310  0.4377      1.53      273
+range (passage)            0.5590  0.4617      2.07      350
+margin (passage)           0.5623  0.4644      2.13      360
+best answer (bound)        0.7988  0.6800      3.15      534
+best passage F1            0.6759  0.5610      4.57      747
+k=5                        0.6339  0.5180      5.00      762
+k=10                       0.6576  0.5300     10.00     1481
+margin (answer)            0.6584  0.5393     16.06     2448
+range (answer)             0.6584  0.5388     16.62     2524
+fixed (answer)             0.6592  0.5373     17.06     2570
+k=20                       0.6767  0.5560     20.00     2995
+same comparisons (descriptive), mean difference in answer F1 [95 % bootstrap interval], p, Holm-adjusted p over the four
+  margin (answer) - margin (passage): +0.0961 [+0.0795; +0.1131], p=0.0001, Holm p=0.0004
+  margin (answer) - fixed (answer): -0.0009 [-0.0076; +0.0060], p=0.8150, Holm p=1.0000
+  range (answer) - fixed (answer): -0.0008 [-0.0075; +0.0058], p=0.8260, Holm p=1.0000
+  margin (answer) - k=10: +0.0008 [-0.0124; +0.0143], p=0.8926, Holm p=1.0000
+secondary
+  fixed (answer) - k=10: +0.0016 [-0.0095; +0.0129], p=0.7626
+  range (answer) - range (passage): +0.0994 [+0.0826; +0.1168], p=0.0001
+  range (answer) - k=10: +0.0008 [-0.0120; +0.0141], p=0.8908
+  fixed (answer) - fixed (passage): +0.1283 [+0.1093; +0.1478], p=0.0001
+  best answer (bound) - k=10: +0.1412 [+0.1222; +0.1611], p=0.0001
+  best passage F1 - k=10: +0.0184 [-0.0016; +0.0380], p=0.0704
+
+50 labelled queries, 200 draws
+rule (fitted on)        answer F1   exact  passages   tokens
+fixed (passage)            0.5230  0.4315      1.38      253
+range (passage)            0.5586  0.4620      1.96      333
+margin (passage)           0.5613  0.4642      2.00      340
+best answer (bound)        0.7988  0.6800      3.15      534
+best passage F1            0.6759  0.5610      4.57      747
+k=5                        0.6339  0.5180      5.00      762
+k=10                       0.6576  0.5300     10.00     1481
+margin (answer)            0.6664  0.5459     17.97     2738
+range (answer)             0.6668  0.5456     18.74     2843
+fixed (answer)             0.6663  0.5437     20.00     3016
+k=20                       0.6767  0.5560     20.00     2995
+same comparisons (descriptive), mean difference in answer F1 [95 % bootstrap interval], p, Holm-adjusted p over the four
+  margin (answer) - margin (passage): +0.1050 [+0.0860; +0.1246], p=0.0001, Holm p=0.0004
+  margin (answer) - fixed (answer): +0.0001 [-0.0069; +0.0071], p=0.9704, Holm p=1.0000
+  range (answer) - fixed (answer): +0.0005 [-0.0065; +0.0075], p=0.8754, Holm p=1.0000
+  margin (answer) - k=10: +0.0088 [-0.0047; +0.0230], p=0.2072, Holm p=0.6216
+secondary
+  fixed (answer) - k=10: +0.0087 [-0.0033; +0.0211], p=0.1590
+  range (answer) - range (passage): +0.1082 [+0.0891; +0.1279], p=0.0001
+  range (answer) - k=10: +0.0093 [-0.0042; +0.0233], p=0.1830
+  fixed (answer) - fixed (passage): +0.1433 [+0.1222; +0.1649], p=0.0001
+  best answer (bound) - k=10: +0.1412 [+0.1222; +0.1611], p=0.0001
+  best passage F1 - k=10: +0.0184 [-0.0016; +0.0380], p=0.0704
+
+nq, 1000 queries, reader Qwen/Qwen2.5-14B-Instruct, re-ranker minilm6, 10 labelled queries, 200 draws, cuts capped at 30
+rule (fitted on)  answer F1  passages   tokens
+fixed (F1)           0.5359      1.61      285
+margin (F1)          0.5598      2.25      377
+range (F1)           0.5585      2.28      381
+fixed (F2)           0.5892      2.97      477
+range (F2)           0.5871      3.39      542
+margin (F2)          0.5904      3.46      554
+fixed (F3)           0.6129      4.03      626
+range (F3)           0.6068      4.75      742
+margin (F3)          0.6104      4.94      774
+k=5                  0.6339      5.00      762
+fixed (F5)           0.6346      6.37      961
+range (F5)           0.6326      7.40     1137
+margin (F5)          0.6371      7.69     1187
+k=10                 0.6576     10.00     1481
+k=20                 0.6767     20.00     2995
+primary tests, mean difference in answer F1 [95 % bootstrap interval], p, Holm-adjusted p over the three
+  margin (F3) - margin (F1): +0.0507 [+0.0419; +0.0595], p=0.0001, Holm p=0.0003
+  margin (F3) - k=10: -0.0472 [-0.0626; -0.0318], p=0.0001, Holm p=0.0003
+  margin (F3) - fixed (F3): -0.0025 [-0.0120; +0.0068], p=0.6160, Holm p=0.6160
+secondary
+  range (F3) - range (F1): +0.0483 [+0.0400; +0.0568], p=0.0001
+  range (F3) - k=10: -0.0508 [-0.0667; -0.0352], p=0.0001
+  range (F3) - fixed (F3): -0.0061 [-0.0154; +0.0031], p=0.2026
+  margin (F2) - k=10: -0.0671 [-0.0844; -0.0498], p=0.0001
+  range (F2) - k=10: -0.0705 [-0.0880; -0.0531], p=0.0001
+  margin (F5) - k=10: -0.0205 [-0.0344; -0.0066], p=0.0032
+  range (F5) - k=10: -0.0250 [-0.0391; -0.0111], p=0.0006
+  fixed (F3) - k=10: -0.0447 [-0.0593; -0.0300], p=0.0001
+  fixed (F5) - k=10: -0.0230 [-0.0336; -0.0121], p=0.0001
+
+quality against cost without labels: threshold delivering m passages on average against the fixed depth m
+  m      k=m  margin F1  passages    difference to k=m [95 % interval]   range F1  passages    difference to k=m [95 % interval]
+  1   0.4924     0.4934      1.00           +0.0010 [+0.0000; +0.0030]     0.4934      1.00           +0.0010 [+0.0000; +0.0030] 
+  2   0.5794     0.5734      2.00           -0.0060 [-0.0231; +0.0110]     0.5677      2.00           -0.0118 [-0.0292; +0.0053] 
+  3   0.6068     0.6009      3.00           -0.0058 [-0.0236; +0.0118]     0.6018      3.00           -0.0049 [-0.0222; +0.0123] 
+  4   0.6266     0.6140      4.00           -0.0126 [-0.0296; +0.0039]     0.6136      4.00           -0.0130 [-0.0292; +0.0031] 
+  5   0.6339     0.6229      4.99           -0.0110 [-0.0268; +0.0050]     0.6193      5.00           -0.0146 [-0.0308; +0.0013] 
+  6   0.6474     0.6282      6.00           -0.0191 [-0.0352; -0.0027]     0.6283      6.00           -0.0191 [-0.0354; -0.0025] 
+  8   0.6512     0.6496      7.99           -0.0016 [-0.0168; +0.0136]     0.6456      8.00           -0.0056 [-0.0210; +0.0099] 
+ 10   0.6576     0.6577      9.99           +0.0002 [-0.0156; +0.0161]     0.6560     10.00           -0.0015 [-0.0176; +0.0150] 
+ 15   0.6590     0.6756     15.00           +0.0167 [+0.0020; +0.0317]     0.6667     15.00           +0.0077 [-0.0076; +0.0232] 
+ 20   0.6767     0.6719     20.00           -0.0048 [-0.0195; +0.0096]     0.6735     20.00           -0.0032 [-0.0184; +0.0124] 

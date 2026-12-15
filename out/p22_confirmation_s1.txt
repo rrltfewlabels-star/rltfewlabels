@@ -1,0 +1,37 @@
+seed 1; relevant = stored grade >= 1; R = relevant among the 200 candidates
+arguana: 1342 of 1406 pooled queries kept, mean oracle F1 0.428
+scidocs: 826 of 999 pooled queries kept, mean oracle F1 0.290
+webis-touche2020: 48 of 48 pooled queries kept, mean oracle F1 0.352
+climate-fever: 1205 of 1535 pooled queries kept, mean oracle F1 0.294
+nq: 2857 of 3452 pooled queries kept, mean oracle F1 0.523
+hotpotqa: 7285 of 7405 pooled queries kept, mean oracle F1 0.686
+
+percent of oracle
+                  adaptive-k     maxgap   fixed(5)     raw(5)    drop(5)  fixed(10)    raw(10)   drop(10)  fixed(20)    raw(20)   drop(20)
+arguana                 34.0       46.2       43.1       40.1       42.6       44.0       41.7       45.6       44.8       42.3       47.0
+scidocs                 48.6       48.6       46.9       40.4       46.5       47.6       40.8       47.9       48.9       41.5       49.0
+webis-touche2020        65.1       53.5       69.6       61.0       70.9       70.4       62.6       72.4       71.3       62.9       73.0
+climate-fever           38.4       47.9       42.7       38.4       45.0       44.0       40.0       46.9       45.0       40.8       47.8
+nq                      30.2       52.6       52.7       48.4       54.8       54.2       50.7       57.9       55.1       52.8       59.2
+hotpotqa                39.7       77.3       72.7       71.9       76.3       73.8       73.3       77.0       74.5       74.5       78.0
+macro-average           42.7       54.4       54.6       50.1       56.0       55.7       51.5       57.9       56.6       52.5       59.0
+
+macro-average difference in F1 [95 % bootstrap interval], p, collections with positive difference
+  PRIMARY A  drop(10) - fixed(10): +0.0107 [+0.0078; +0.0137], p=0.0001, positive in 6/6
+  PRIMARY B  drop(10) - adaptive-k: +0.0831 [+0.0779; +0.0883], p=0.0001, positive in 5/6
+  secondary  drop(10) - raw(10): +0.0258 [+0.0231; +0.0286], p=0.0001, positive in 6/6
+  secondary  drop(10) - maxgap: +0.0141 [+0.0097; +0.0188], p=0.0001, positive in 2/6
+  secondary  drop(5) - fixed(5): +0.0073 [+0.0046; +0.0100], p=0.0001, positive in 4/6
+  secondary  drop(5) - adaptive-k: +0.0749 [+0.0700; +0.0799], p=0.0001, positive in 5/6
+  secondary  drop(5) - maxgap: +0.0060 [+0.0016; +0.0106], p=0.0072, positive in 2/6
+  secondary  drop(20) - fixed(20): +0.0115 [+0.0082; +0.0147], p=0.0001, positive in 6/6
+  secondary  drop(20) - raw(20): +0.0259 [+0.0230; +0.0288], p=0.0001, positive in 6/6
+  Holm-adjusted p of the two primary tests: A 0.0002, B 0.0002
+
+per collection, drop(10) minus fixed(10) | minus adaptive-k | minus raw(10): mean dF1, paired t-test p, queries better/worse
+  arguana            | +0.0070 p=0.0127 786/473 | +0.0496 p=0.0000 764/464 | +0.0167 p=0.0000 744/518
+  scidocs            | +0.0009 p=0.7478 448/299 | -0.0021 p=0.6473 465/242 | +0.0205 p=0.0000 449/337
+  webis-touche2020   | +0.0070 p=0.3664 27/21 | +0.0256 p=0.0204 35/13 | +0.0345 p=0.0000 37/11
+  climate-fever      | +0.0085 p=0.0001 767/306 | +0.0250 p=0.0000 769/299 | +0.0204 p=0.0000 684/408
+  nq                 | +0.0193 p=0.0000 1561/915 | +0.1449 p=0.0000 1623/841 | +0.0374 p=0.0000 1453/1001
+  hotpotqa           | +0.0217 p=0.0000 4842/2122 | +0.2553 p=0.0000 5787/1217 | +0.0253 p=0.0000 4140/2406

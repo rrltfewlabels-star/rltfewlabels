@@ -1,0 +1,21 @@
+
+=== BERT-L2 ===
+   n units | percent of oracle: fixed margin range | share of draws where the rule beats fixed depth: margin range | sd over draws of the mean F1: fixed range
+   5    15 |   57.9   60.1   60.5 |   0.61   0.61 | 0.0304 0.0279
+  10    15 |   59.2   61.9   62.1 |   0.68   0.67 | 0.0228 0.0186
+  20    15 |   60.3   63.0   63.2 |   0.71   0.72 | 0.0177 0.0149
+  40    13 |   59.0   62.7   62.6 |   0.82   0.82 | 0.0138 0.0120
+
+=== MiniLM-L6 ===
+   n units | percent of oracle: fixed margin range | share of draws where the rule beats fixed depth: margin range | sd over draws of the mean F1: fixed range
+   5    15 |   61.4   64.6   65.5 |   0.68   0.74 | 0.0349 0.0302
+  10    15 |   62.8   66.0   66.9 |   0.72   0.79 | 0.0248 0.0221
+  20    15 |   63.8   67.1   68.0 |   0.77   0.84 | 0.0181 0.0160
+  40    13 |   63.8   67.1   67.7 |   0.83   0.88 | 0.0135 0.0138
+
+=== bge-reranker-base ===
+   n units | percent of oracle: fixed margin range | share of draws where the rule beats fixed depth: margin range | sd over draws of the mean F1: fixed range
+   5    15 |   61.9   63.5   65.0 |   0.55   0.63 | 0.0327 0.0286
+  10    15 |   63.3   65.1   66.3 |   0.58   0.67 | 0.0235 0.0194
+  20    15 |   64.3   66.1   67.2 |   0.61   0.70 | 0.0174 0.0163
+  40    13 |   64.2   66.2   67.0 |   0.66   0.72 | 0.0133 0.0128

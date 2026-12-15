@@ -1,0 +1,120 @@
+[PASS] hotpotqa: answers of two generation runs for identical prompts with passages: recomputed 1030 of 1030 equal | stated all equal | tolerance 0 | rag*/answers.jsonl against ragv/*__bgem3/answers_qwen7b.jsonl
+[PASS] hotpotqa: regenerated sample against the stored answers: recomputed 309 of 310 equal | stated at least 99 percent equal | tolerance 0 | smoke_qwen7b.jsonl
+[PASS] nq: answers of two generation runs for identical prompts with passages: recomputed 814 of 814 equal | stated all equal | tolerance 0 | rag*/answers.jsonl against ragv/*__bgem3/answers_qwen7b.jsonl
+[PASS] nq: regenerated sample against the stored answers: recomputed 310 of 310 equal | stated at least 99 percent equal | tolerance 0 | smoke_qwen7b.jsonl
+[PASS] hotpotqa/minilm6/qwen7b: answer F1 at k=10: recomputed 0.5043 | stated 0.5043 | tolerance 0.0001 | p47_hotpotqa.txt
+[PASS] hotpotqa/minilm6/qwen7b: answer F1 of margin (passage): recomputed 0.4390 | stated 0.4390 | tolerance 0.001 | p47_hotpotqa.txt
+[PASS] hotpotqa/minilm6/qwen7b: mean passages of margin (passage): recomputed 2.0128 | stated 2.0200 | tolerance 0.05 | p47_hotpotqa.txt
+[PASS] hotpotqa/minilm6/qwen7b: answer F1 of margin (answer): recomputed 0.4657 | stated 0.4660 | tolerance 0.001 | p47_hotpotqa.txt
+[PASS] hotpotqa/minilm6/qwen7b: mean passages of margin (answer): recomputed 9.9431 | stated 9.9600 | tolerance 0.05 | p47_hotpotqa.txt
+[PASS] hotpotqa/minilm6/qwen7b: answer F1 of fixed (answer): recomputed 0.4810 | stated 0.4810 | tolerance 0.001 | p47_hotpotqa.txt
+[PASS] hotpotqa/minilm6/qwen7b: mean passages of fixed (answer): recomputed 10.2100 | stated 10.2100 | tolerance 0.05 | p47_hotpotqa.txt
+[PASS] hotpotqa/minilm6/qwen7b: answer F1 of margin (F3): recomputed 0.4599 | stated 0.4599 | tolerance 0.001 | p50_hotpotqa_minilm6_qwen7b.txt
+[PASS] hotpotqa/minilm6/qwen7b: answer F1 of fixed (F3): recomputed 0.4610 | stated 0.4610 | tolerance 0.001 | p50_hotpotqa_minilm6_qwen7b.txt
+[PASS] hotpotqa/minilm6/qwen7b: answer F1 of margin fitted on F1 (p50): recomputed 0.4390 | stated 0.4390 | tolerance 0.001 | p50_hotpotqa_minilm6_qwen7b.txt
+[PASS] hotpotqa/minilm6/qwen7b: answer F1 when stopping at the first repeated answer: recomputed 0.4668 | stated 0.4668 | tolerance 0.0001 | p53_answer_stability.txt
+[PASS] hotpotqa/minilm6/qwen7b: mean stopping depth: recomputed 2.6790 | stated 2.6800 | tolerance 0.01 | p53_answer_stability.txt
+[PASS] hotpotqa/minilm6/qwen7b: share of questions correct, then wrong, then correct again: recomputed 0.2590 | stated 0.2590 | tolerance 0.001 | p54_answer_instability.txt
+[PASS] hotpotqa/bgem3/qwen7b: answer F1 at k=10: recomputed 0.5257 | stated 0.5257 | tolerance 0.0001 | p49_hotpotqa_bgem3_qwen7b.txt
+[PASS] hotpotqa/bgem3/qwen7b: answer F1 of margin (passage): recomputed 0.4977 | stated 0.4980 | tolerance 0.001 | p49_hotpotqa_bgem3_qwen7b.txt
+[PASS] hotpotqa/bgem3/qwen7b: mean passages of margin (passage): recomputed 1.9905 | stated 1.9900 | tolerance 0.05 | p49_hotpotqa_bgem3_qwen7b.txt
+[PASS] hotpotqa/bgem3/qwen7b: answer F1 of margin (answer): recomputed 0.5205 | stated 0.5205 | tolerance 0.001 | p49_hotpotqa_bgem3_qwen7b.txt
+[PASS] hotpotqa/bgem3/qwen7b: mean passages of margin (answer): recomputed 8.4485 | stated 8.4500 | tolerance 0.05 | p49_hotpotqa_bgem3_qwen7b.txt
+[PASS] hotpotqa/bgem3/qwen7b: answer F1 of fixed (answer): recomputed 0.5217 | stated 0.5217 | tolerance 0.001 | p49_hotpotqa_bgem3_qwen7b.txt
+[PASS] hotpotqa/bgem3/qwen7b: mean passages of fixed (answer): recomputed 9.2000 | stated 9.2000 | tolerance 0.05 | p49_hotpotqa_bgem3_qwen7b.txt
+[PASS] hotpotqa/bgem3/qwen7b: answer F1 of margin (F3): recomputed 0.5210 | stated 0.5210 | tolerance 0.001 | p50_hotpotqa_bgem3_qwen7b.txt
+[PASS] hotpotqa/bgem3/qwen7b: answer F1 of fixed (F3): recomputed 0.5277 | stated 0.5277 | tolerance 0.001 | p50_hotpotqa_bgem3_qwen7b.txt
+[PASS] hotpotqa/bgem3/qwen7b: answer F1 of margin fitted on F1 (p50): recomputed 0.4977 | stated 0.4980 | tolerance 0.001 | p50_hotpotqa_bgem3_qwen7b.txt
+[PASS] hotpotqa/bgem3/qwen7b: answer F1 when stopping at the first repeated answer: recomputed 0.5424 | stated 0.5424 | tolerance 0.0001 | p53_answer_stability.txt
+[PASS] hotpotqa/bgem3/qwen7b: mean stopping depth: recomputed 2.7520 | stated 2.7500 | tolerance 0.01 | p53_answer_stability.txt
+[PASS] hotpotqa/bgem3/qwen7b: share of questions correct, then wrong, then correct again: recomputed 0.2470 | stated 0.2470 | tolerance 0.001 | p54_answer_instability.txt
+[PASS] hotpotqa/minilm6/phi35: answer F1 at k=10: recomputed 0.4723 | stated 0.4723 | tolerance 0.0001 | p49_hotpotqa_minilm6_phi35.txt
+[PASS] hotpotqa/minilm6/phi35: answer F1 of margin (passage): recomputed 0.4256 | stated 0.4257 | tolerance 0.001 | p49_hotpotqa_minilm6_phi35.txt
+[PASS] hotpotqa/minilm6/phi35: mean passages of margin (passage): recomputed 2.0128 | stated 2.0200 | tolerance 0.05 | p49_hotpotqa_minilm6_phi35.txt
+[PASS] hotpotqa/minilm6/phi35: answer F1 of margin (answer): recomputed 0.4396 | stated 0.4396 | tolerance 0.001 | p49_hotpotqa_minilm6_phi35.txt
+[PASS] hotpotqa/minilm6/phi35: mean passages of margin (answer): recomputed 8.8675 | stated 8.8700 | tolerance 0.05 | p49_hotpotqa_minilm6_phi35.txt
+[PASS] hotpotqa/minilm6/phi35: answer F1 of fixed (answer): recomputed 0.4457 | stated 0.4457 | tolerance 0.001 | p49_hotpotqa_minilm6_phi35.txt
+[PASS] hotpotqa/minilm6/phi35: mean passages of fixed (answer): recomputed 9.5800 | stated 9.5800 | tolerance 0.05 | p49_hotpotqa_minilm6_phi35.txt
+[PASS] hotpotqa/minilm6/phi35: answer F1 of margin (F3): recomputed 0.4467 | stated 0.4467 | tolerance 0.001 | p50_hotpotqa_minilm6_phi35.txt
+[PASS] hotpotqa/minilm6/phi35: answer F1 of fixed (F3): recomputed 0.4477 | stated 0.4477 | tolerance 0.001 | p50_hotpotqa_minilm6_phi35.txt
+[PASS] hotpotqa/minilm6/phi35: answer F1 of margin fitted on F1 (p50): recomputed 0.4256 | stated 0.4257 | tolerance 0.001 | p50_hotpotqa_minilm6_phi35.txt
+[PASS] hotpotqa/minilm6/phi35: answer F1 when stopping at the first repeated answer: recomputed 0.4684 | stated 0.4684 | tolerance 0.0001 | p53_answer_stability.txt
+[PASS] hotpotqa/minilm6/phi35: mean stopping depth: recomputed 3.0600 | stated 3.0600 | tolerance 0.01 | p53_answer_stability.txt
+[PASS] hotpotqa/minilm6/phi35: share of questions correct, then wrong, then correct again: recomputed 0.2690 | stated 0.2690 | tolerance 0.001 | p54_answer_instability.txt
+[PASS] hotpotqa/bgem3/phi35: answer F1 at k=10: recomputed 0.4922 | stated 0.4922 | tolerance 0.0001 | p49_hotpotqa_bgem3_phi35.txt
+[PASS] hotpotqa/bgem3/phi35: answer F1 of margin (passage): recomputed 0.4722 | stated 0.4724 | tolerance 0.001 | p49_hotpotqa_bgem3_phi35.txt
+[PASS] hotpotqa/bgem3/phi35: mean passages of margin (passage): recomputed 1.9905 | stated 1.9900 | tolerance 0.05 | p49_hotpotqa_bgem3_phi35.txt
+[PASS] hotpotqa/bgem3/phi35: answer F1 of margin (answer): recomputed 0.4836 | stated 0.4836 | tolerance 0.001 | p49_hotpotqa_bgem3_phi35.txt
+[PASS] hotpotqa/bgem3/phi35: mean passages of margin (answer): recomputed 8.6435 | stated 8.6500 | tolerance 0.05 | p49_hotpotqa_bgem3_phi35.txt
+[PASS] hotpotqa/bgem3/phi35: answer F1 of fixed (answer): recomputed 0.4882 | stated 0.4882 | tolerance 0.001 | p49_hotpotqa_bgem3_phi35.txt
+[PASS] hotpotqa/bgem3/phi35: mean passages of fixed (answer): recomputed 8.1800 | stated 8.1800 | tolerance 0.05 | p49_hotpotqa_bgem3_phi35.txt
+[PASS] hotpotqa/bgem3/phi35: answer F1 of margin (F3): recomputed 0.4921 | stated 0.4921 | tolerance 0.001 | p50_hotpotqa_bgem3_phi35.txt
+[PASS] hotpotqa/bgem3/phi35: answer F1 of fixed (F3): recomputed 0.5082 | stated 0.5082 | tolerance 0.001 | p50_hotpotqa_bgem3_phi35.txt
+[PASS] hotpotqa/bgem3/phi35: answer F1 of margin fitted on F1 (p50): recomputed 0.4722 | stated 0.4724 | tolerance 0.001 | p50_hotpotqa_bgem3_phi35.txt
+[PASS] hotpotqa/bgem3/phi35: answer F1 when stopping at the first repeated answer: recomputed 0.5281 | stated 0.5281 | tolerance 0.0001 | p53_answer_stability.txt
+[PASS] hotpotqa/bgem3/phi35: mean stopping depth: recomputed 3.0620 | stated 3.0600 | tolerance 0.01 | p53_answer_stability.txt
+[PASS] hotpotqa/bgem3/phi35: share of questions correct, then wrong, then correct again: recomputed 0.3300 | stated 0.3300 | tolerance 0.001 | p54_answer_instability.txt
+[PASS] nq/minilm6/qwen7b: answer F1 at k=10: recomputed 0.6685 | stated 0.6685 | tolerance 0.0001 | p47_nq.txt
+[PASS] nq/minilm6/qwen7b: answer F1 of margin (passage): recomputed 0.6118 | stated 0.6122 | tolerance 0.001 | p47_nq.txt
+[PASS] nq/minilm6/qwen7b: mean passages of margin (passage): recomputed 2.2378 | stated 2.2500 | tolerance 0.05 | p47_nq.txt
+[PASS] nq/minilm6/qwen7b: answer F1 of margin (answer): recomputed 0.6510 | stated 0.6510 | tolerance 0.001 | p47_nq.txt
+[PASS] nq/minilm6/qwen7b: mean passages of margin (answer): recomputed 9.8552 | stated 9.8600 | tolerance 0.05 | p47_nq.txt
+[PASS] nq/minilm6/qwen7b: answer F1 of fixed (answer): recomputed 0.6539 | stated 0.6539 | tolerance 0.001 | p47_nq.txt
+[PASS] nq/minilm6/qwen7b: mean passages of fixed (answer): recomputed 10.8050 | stated 10.8000 | tolerance 0.05 | p47_nq.txt
+[PASS] nq/minilm6/qwen7b: answer F1 of margin (F3): recomputed 0.6485 | stated 0.6485 | tolerance 0.001 | p50_nq_minilm6_qwen7b.txt
+[PASS] nq/minilm6/qwen7b: answer F1 of fixed (F3): recomputed 0.6416 | stated 0.6416 | tolerance 0.001 | p50_nq_minilm6_qwen7b.txt
+[PASS] nq/minilm6/qwen7b: answer F1 of margin fitted on F1 (p50): recomputed 0.6118 | stated 0.6122 | tolerance 0.001 | p50_nq_minilm6_qwen7b.txt
+[PASS] nq/minilm6/qwen7b: answer F1 when stopping at the first repeated answer: recomputed 0.6425 | stated 0.6425 | tolerance 0.0001 | p53_answer_stability.txt
+[PASS] nq/minilm6/qwen7b: mean stopping depth: recomputed 2.6210 | stated 2.6200 | tolerance 0.01 | p53_answer_stability.txt
+[PASS] nq/minilm6/qwen7b: share of questions correct, then wrong, then correct again: recomputed 0.2720 | stated 0.2720 | tolerance 0.001 | p54_answer_instability.txt
+[PASS] nq/bgem3/qwen7b: answer F1 at k=10: recomputed 0.6783 | stated 0.6783 | tolerance 0.0001 | p49_nq_bgem3_qwen7b.txt
+[PASS] nq/bgem3/qwen7b: answer F1 of margin (passage): recomputed 0.6681 | stated 0.6682 | tolerance 0.001 | p49_nq_bgem3_qwen7b.txt
+[PASS] nq/bgem3/qwen7b: mean passages of margin (passage): recomputed 1.8189 | stated 1.8200 | tolerance 0.05 | p49_nq_bgem3_qwen7b.txt
+[PASS] nq/bgem3/qwen7b: answer F1 of margin (answer): recomputed 0.6754 | stated 0.6755 | tolerance 0.001 | p49_nq_bgem3_qwen7b.txt
+[PASS] nq/bgem3/qwen7b: mean passages of margin (answer): recomputed 6.8718 | stated 6.8800 | tolerance 0.05 | p49_nq_bgem3_qwen7b.txt
+[PASS] nq/bgem3/qwen7b: answer F1 of fixed (answer): recomputed 0.6719 | stated 0.6719 | tolerance 0.001 | p49_nq_bgem3_qwen7b.txt
+[PASS] nq/bgem3/qwen7b: mean passages of fixed (answer): recomputed 8.9400 | stated 8.9400 | tolerance 0.05 | p49_nq_bgem3_qwen7b.txt
+[PASS] nq/bgem3/qwen7b: answer F1 of margin (F3): recomputed 0.6804 | stated 0.6804 | tolerance 0.001 | p50_nq_bgem3_qwen7b.txt
+[PASS] nq/bgem3/qwen7b: answer F1 of fixed (F3): recomputed 0.6730 | stated 0.6730 | tolerance 0.001 | p50_nq_bgem3_qwen7b.txt
+[PASS] nq/bgem3/qwen7b: answer F1 of margin fitted on F1 (p50): recomputed 0.6681 | stated 0.6682 | tolerance 0.001 | p50_nq_bgem3_qwen7b.txt
+[PASS] nq/bgem3/qwen7b: answer F1 when stopping at the first repeated answer: recomputed 0.6870 | stated 0.6870 | tolerance 0.0001 | p53_answer_stability.txt
+[PASS] nq/bgem3/qwen7b: mean stopping depth: recomputed 2.5070 | stated 2.5100 | tolerance 0.01 | p53_answer_stability.txt
+[PASS] nq/bgem3/qwen7b: share of questions correct, then wrong, then correct again: recomputed 0.2380 | stated 0.2380 | tolerance 0.001 | p54_answer_instability.txt
+[PASS] nq/minilm6/phi35: answer F1 at k=10: recomputed 0.5925 | stated 0.5925 | tolerance 0.0001 | p49_nq_minilm6_phi35.txt
+[PASS] nq/minilm6/phi35: answer F1 of margin (passage): recomputed 0.5663 | stated 0.5667 | tolerance 0.001 | p49_nq_minilm6_phi35.txt
+[PASS] nq/minilm6/phi35: mean passages of margin (passage): recomputed 2.2378 | stated 2.2500 | tolerance 0.05 | p49_nq_minilm6_phi35.txt
+[PASS] nq/minilm6/phi35: answer F1 of margin (answer): recomputed 0.5831 | stated 0.5830 | tolerance 0.001 | p49_nq_minilm6_phi35.txt
+[PASS] nq/minilm6/phi35: mean passages of margin (answer): recomputed 10.7432 | stated 10.7600 | tolerance 0.05 | p49_nq_minilm6_phi35.txt
+[PASS] nq/minilm6/phi35: answer F1 of fixed (answer): recomputed 0.5688 | stated 0.5688 | tolerance 0.001 | p49_nq_minilm6_phi35.txt
+[PASS] nq/minilm6/phi35: mean passages of fixed (answer): recomputed 12.3300 | stated 12.3300 | tolerance 0.05 | p49_nq_minilm6_phi35.txt
+[PASS] nq/minilm6/phi35: answer F1 of margin (F3): recomputed 0.5890 | stated 0.5890 | tolerance 0.001 | p50_nq_minilm6_phi35.txt
+[PASS] nq/minilm6/phi35: answer F1 of fixed (F3): recomputed 0.5747 | stated 0.5747 | tolerance 0.001 | p50_nq_minilm6_phi35.txt
+[PASS] nq/minilm6/phi35: answer F1 of margin fitted on F1 (p50): recomputed 0.5663 | stated 0.5667 | tolerance 0.001 | p50_nq_minilm6_phi35.txt
+[PASS] nq/minilm6/phi35: answer F1 when stopping at the first repeated answer: recomputed 0.5887 | stated 0.5887 | tolerance 0.0001 | p53_answer_stability.txt
+[PASS] nq/minilm6/phi35: mean stopping depth: recomputed 3.0790 | stated 3.0800 | tolerance 0.01 | p53_answer_stability.txt
+[PASS] nq/minilm6/phi35: share of questions correct, then wrong, then correct again: recomputed 0.3920 | stated 0.3920 | tolerance 0.001 | p54_answer_instability.txt
+[PASS] nq/bgem3/phi35: answer F1 at k=10: recomputed 0.5994 | stated 0.5994 | tolerance 0.0001 | p49_nq_bgem3_phi35.txt
+[PASS] nq/bgem3/phi35: answer F1 of margin (passage): recomputed 0.6275 | stated 0.6275 | tolerance 0.001 | p49_nq_bgem3_phi35.txt
+[PASS] nq/bgem3/phi35: mean passages of margin (passage): recomputed 1.8189 | stated 1.8200 | tolerance 0.05 | p49_nq_bgem3_phi35.txt
+[PASS] nq/bgem3/phi35: answer F1 of margin (answer): recomputed 0.6159 | stated 0.6159 | tolerance 0.001 | p49_nq_bgem3_phi35.txt
+[PASS] nq/bgem3/phi35: mean passages of margin (answer): recomputed 6.9276 | stated 6.9300 | tolerance 0.05 | p49_nq_bgem3_phi35.txt
+[PASS] nq/bgem3/phi35: answer F1 of fixed (answer): recomputed 0.5992 | stated 0.5992 | tolerance 0.001 | p49_nq_bgem3_phi35.txt
+[PASS] nq/bgem3/phi35: mean passages of fixed (answer): recomputed 8.7400 | stated 8.7400 | tolerance 0.05 | p49_nq_bgem3_phi35.txt
+[PASS] nq/bgem3/phi35: answer F1 of margin (F3): recomputed 0.6273 | stated 0.6273 | tolerance 0.001 | p50_nq_bgem3_phi35.txt
+[PASS] nq/bgem3/phi35: answer F1 of fixed (F3): recomputed 0.6094 | stated 0.6094 | tolerance 0.001 | p50_nq_bgem3_phi35.txt
+[PASS] nq/bgem3/phi35: answer F1 of margin fitted on F1 (p50): recomputed 0.6275 | stated 0.6275 | tolerance 0.001 | p50_nq_bgem3_phi35.txt
+[PASS] nq/bgem3/phi35: answer F1 when stopping at the first repeated answer: recomputed 0.6293 | stated 0.6293 | tolerance 0.0001 | p53_answer_stability.txt
+[PASS] nq/bgem3/phi35: mean stopping depth: recomputed 3.0090 | stated 3.0100 | tolerance 0.01 | p53_answer_stability.txt
+[PASS] nq/bgem3/phi35: share of questions correct, then wrong, then correct again: recomputed 0.4080 | stated 0.4080 | tolerance 0.001 | p54_answer_instability.txt
+[PASS] p51 hotpotqa, n=10, seed 0: F1 of the fixed depth on the test queries: recomputed 0.6458 | stated 0.6458 | tolerance 0.0005 | p51_choppy_label_curve.jsonl
+[PASS] p51 hotpotqa, n=10, seed 0: F1 of the margin rule on the test queries: recomputed 0.6917 | stated 0.6917 | tolerance 0.0005 | p51_choppy_label_curve.jsonl
+[PASS] p51 hotpotqa, n=10, seed 1: F1 of the fixed depth on the test queries: recomputed 0.6583 | stated 0.6583 | tolerance 0.0005 | p51_choppy_label_curve.jsonl
+[PASS] p51 hotpotqa, n=10, seed 1: F1 of the margin rule on the test queries: recomputed 0.6583 | stated 0.6583 | tolerance 0.0005 | p51_choppy_label_curve.jsonl
+[PASS] p51 hotpotqa, n=10, seed 2: F1 of the fixed depth on the test queries: recomputed 0.6583 | stated 0.6583 | tolerance 0.0005 | p51_choppy_label_curve.jsonl
+[PASS] p51 hotpotqa, n=10, seed 2: F1 of the margin rule on the test queries: recomputed 0.6997 | stated 0.6997 | tolerance 0.0005 | p51_choppy_label_curve.jsonl
+[PASS] p51 hotpotqa, n=10, seed 3: F1 of the fixed depth on the test queries: recomputed 0.6583 | stated 0.6583 | tolerance 0.0005 | p51_choppy_label_curve.jsonl
+[PASS] p51 hotpotqa, n=10, seed 3: F1 of the margin rule on the test queries: recomputed 0.7013 | stated 0.7013 | tolerance 0.0005 | p51_choppy_label_curve.jsonl
+[PASS] p51 hotpotqa, n=10, seed 4: F1 of the fixed depth on the test queries: recomputed 0.6583 | stated 0.6583 | tolerance 0.0005 | p51_choppy_label_curve.jsonl
+[PASS] p51 hotpotqa, n=10, seed 4: F1 of the margin rule on the test queries: recomputed 0.6646 | stated 0.6646 | tolerance 0.0005 | p51_choppy_label_curve.jsonl
+
+118 PASS, 0 FAIL, 0 SKIP

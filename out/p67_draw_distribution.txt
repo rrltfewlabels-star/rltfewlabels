@@ -1,0 +1,10 @@
+gate: share of draws won equal to the value stored by p45 in 108 (margin) and 108 (range) of 108 collections
+
+rule minus fixed depth, both fitted on the same ten labelled queries, points of passage F1 over the unlabelled queries; 200 draws per collection, mean over units
+re-ranker           rule    units    p10  median    p90   mean  share of draws ahead
+BERT-L2            margin     15  -0.98    1.26   4.87   1.44     0.68
+BERT-L2            range      15  -0.84    1.33   4.92   1.54     0.67
+MiniLM-L6          margin     15  -0.88    1.70   5.01   1.84     0.72
+MiniLM-L6          range      15  -0.53    2.13   5.52   2.27     0.79
+bge-reranker-base  margin     15  -1.55    1.07   4.57   1.25     0.58
+bge-reranker-base  range      15  -0.89    1.63   5.09   1.81     0.67

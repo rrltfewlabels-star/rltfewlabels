@@ -1,0 +1,7 @@
+p28_confirmation: Holm over 6 primary tests (bootstrap p-values, floor 0.0001)
+  BERT-L2            range(10) - fixed(10)    +0.0231 [+0.0173; +0.0290]  p=0.0001  Holm p=0.0006  positive in 3/4  confirmed
+  BERT-L2            range(10) - drop(10)     +0.0005 [-0.0016; +0.0027]  p=0.6536  Holm p=0.6536  positive in 2/4  not confirmed
+  MiniLM-L6          range(10) - fixed(10)    +0.0328 [+0.0248; +0.0410]  p=0.0001  Holm p=0.0006  positive in 4/4  confirmed
+  MiniLM-L6          range(10) - drop(10)     +0.0080 [+0.0047; +0.0113]  p=0.0001  Holm p=0.0006  positive in 3/4  confirmed
+  bge-reranker-base  range(10) - fixed(10)    +0.0219 [+0.0162; +0.0277]  p=0.0001  Holm p=0.0006  positive in 2/4  confirmed
+  bge-reranker-base  range(10) - drop(10)     +0.0049 [+0.0025; +0.0074]  p=0.0001  Holm p=0.0006  positive in 4/4  confirmed

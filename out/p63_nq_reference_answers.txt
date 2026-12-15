@@ -1,0 +1,4 @@
+queries with a relevant candidate: 2857
+with accepted answers in NQ-open (validation): 1865
+evaluation queries of p40: 1000; identical to the stored plan: True
+remaining queries: 1857; with accepted answers: 865

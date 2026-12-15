@@ -1,0 +1,66 @@
+{
+ "bgem3/qwen14b_pb": {
+  "10": {
+   "budget": 1371.0,
+   "delta": 8.5302734375,
+   "target tokens": 1295.325,
+   "tokens with budget": 1295.032,
+   "tokens with delta": 1295.341
+  },
+  "8": {
+   "budget": 1125.0,
+   "delta": 7.6533203125,
+   "target tokens": 1047.66,
+   "tokens with budget": 1048.182,
+   "tokens with delta": 1047.487
+  }
+ },
+ "bgem3/qwen14b_pc": {
+  "10": {
+   "budget": 1371.0,
+   "delta": 8.5302734375,
+   "target tokens": 1295.325,
+   "tokens with budget": 1295.032,
+   "tokens with delta": 1295.341
+  },
+  "8": {
+   "budget": 1125.0,
+   "delta": 7.6533203125,
+   "target tokens": 1047.66,
+   "tokens with budget": 1048.182,
+   "tokens with delta": 1047.487
+  }
+ },
+ "bgem3/qwen7b_pb": {
+  "10": {
+   "budget": 1371.0,
+   "delta": 8.5302734375,
+   "target tokens": 1295.325,
+   "tokens with budget": 1295.032,
+   "tokens with delta": 1295.341
+  },
+  "8": {
+   "budget": 1125.0,
+   "delta": 7.6533203125,
+   "target tokens": 1047.66,
+   "tokens with budget": 1048.182,
+   "tokens with delta": 1047.487
+  }
+ },
+ "bgem3/qwen7b_pc": {
+  "10": {
+   "budget": 1371.0,
+   "delta": 8.5302734375,
+   "target tokens": 1295.325,
+   "tokens with budget": 1295.032,
+   "tokens with delta": 1295.341
+  },
+  "8": {
+   "budget": 1125.0,
+   "delta": 7.6533203125,
+   "target tokens": 1047.66,
+   "tokens with budget": 1048.182,
+   "tokens with delta": 1047.487
+  }
+ }
+}

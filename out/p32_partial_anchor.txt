@@ -1,0 +1,129 @@
+
+=== BERT-L2: percent of oracle F1, 10 labelled queries ===
+                             anchor(0.0) anchor(0.25)  anchor(0.5) anchor(0.75)  anchor(1.0) anchor(1.25)  anchor(fit)        range        fixed
+p22   arguana                       41.7         42.5         43.8         44.5         45.6         46.1         44.9         45.3         44.0
+p22   climate-fever                 40.0         41.4         42.9         45.3         46.9         46.3         45.4         46.2         44.0
+p22   hotpotqa                      73.3         73.5         74.0         75.2         77.0         76.9         76.2         77.0         73.8
+p22   nq                            50.7         51.9         53.4         55.3         57.9         57.3         56.4         58.0         54.2
+p22   scidocs                       40.8         43.6         46.7         48.8         47.9         45.5         47.0         48.9         47.6
+p22   webis-touche2020              62.6         65.8         67.9         70.6         72.4         72.9         71.8         71.6         70.4
+p27   cqadupstack                   64.6         65.0         65.8         66.9         67.9         67.3         66.7         67.7         64.0
+p27   fever                         72.0         72.6         72.8         73.7         75.9         75.0         74.7         75.7         73.1
+p27   quora                         74.8         74.9         75.5         76.6         78.0         77.8         77.0         78.0         74.3
+p27   robust04                      70.9         73.1         74.5         75.2         74.3         72.3         73.2         75.1         66.6
+p27   trec-news                     66.4         66.7         64.9         64.2         62.4         59.2         65.1         65.6         71.3
+p28   bioasq                        62.1         63.9         65.6         67.5         66.8         63.4         66.0         67.9         55.4
+p28   bright                        31.4         32.2         32.9         34.1         34.3         34.1         33.7         34.5         36.1
+p28   miracl-en                     51.0         52.6         54.7         57.1         58.9         59.1         58.4         58.7         55.0
+p28   signal1m                      49.4         53.4         56.3         59.2         61.2         62.0         60.3         60.2         57.7
+all   macro-average                 56.8         58.2         59.4         60.9         61.8         61.0         61.1         62.0         59.2
+  anchor(fit) - anchor(1.0): -0.0034 [-0.0048; -0.0020], p=0.0001, positive in 1/15
+  anchor(0.75) - anchor(1.0): -0.0046 [-0.0057; -0.0036], p=0.0001, positive in 4/15
+  anchor(0.5) - anchor(1.0): -0.0112 [-0.0130; -0.0095], p=0.0001, positive in 2/15
+  anchor(fit) - range: -0.0044 [-0.0054; -0.0035], p=0.0001, positive in 2/15
+  anchor(0.75) - range: -0.0057 [-0.0068; -0.0046], p=0.0001, positive in 1/15
+  anchor(0.75) - fixed: +0.0097 [+0.0067; +0.0127], p=0.0001, positive in 13/15
+ceiling: parameters fitted on all the queries of each collection (in sample), percent of oracle, and the beta with the highest ceiling
+                             anchor(0.0) anchor(0.25)  anchor(0.5) anchor(0.75)  anchor(1.0) anchor(1.25)        range    best beta   mean beta chosen with 10 labels
+p22   arguana                       46.0         46.2         46.4         48.5         50.7         50.0         50.2     anchor(1.0)   0.69
+p22   climate-fever                 43.5         44.3         45.9         49.3         51.3         50.3         50.5     anchor(1.0)   0.73
+p22   hotpotqa                      76.1         76.1         76.2         77.4         79.2         78.9         79.3     anchor(1.0)   0.87
+p22   nq                            56.1         56.2         56.6         57.9         61.9         61.0         61.6     anchor(1.0)   0.80
+p22   scidocs                       45.5         48.5         52.5         54.2         53.4         50.9         54.1    anchor(0.75)   0.70
+p22   webis-touche2020              67.6         70.1         71.2         74.3         75.9         76.3         75.6    anchor(1.25)   1.06
+p27   cqadupstack                   68.8         69.1         69.7         70.5         71.2         70.4         71.2     anchor(1.0)   0.68
+p27   fever                         75.7         75.7         75.7         75.8         77.8         76.4         77.9     anchor(1.0)   0.80
+p27   quora                         77.2         77.4         77.7         78.5         80.0         79.2         79.9     anchor(1.0)   0.81
+p27   robust04                      75.3         77.3         77.8         78.5         77.7         75.6         78.4    anchor(0.75)   0.71
+p27   trec-news                     70.6         70.7         70.7         69.9         67.3         65.9         71.1    anchor(0.25)   0.40
+p28   bioasq                        65.9         67.4         69.7         71.0         70.5         67.3         71.7    anchor(0.75)   0.73
+p28   bright                        42.5         43.3         44.2         45.5         44.6         45.3         45.6    anchor(0.75)   0.64
+p28   miracl-en                     55.5         56.6         57.9         60.8         63.6         63.3         63.5     anchor(1.0)   0.90
+p28   signal1m                      55.5         59.6         62.1         64.5         66.2         67.6         65.7    anchor(1.25)   0.96
+all   macro-average                 61.4         62.6         63.6         65.1         66.1         65.2         66.4
+
+=== MiniLM-L6: percent of oracle F1, 10 labelled queries ===
+                             anchor(0.0) anchor(0.25)  anchor(0.5) anchor(0.75)  anchor(1.0) anchor(1.25)  anchor(fit)        range        fixed
+p22   arguana                       44.1         44.8         45.9         47.3         48.1         47.0         47.0         48.1         46.5
+p22   climate-fever                 46.3         47.7         49.7         52.1         52.8         51.4         51.2         52.4         50.2
+p22   hotpotqa                      77.1         77.5         78.8         80.6         81.8         81.2         80.2         81.9         78.5
+p22   nq                            60.4         61.1         62.0         63.6         65.7         65.5         64.1         65.6         62.6
+p22   scidocs                       46.3         48.5         49.9         51.8         51.6         49.4         51.0         52.6         49.1
+p22   webis-touche2020              71.2         74.3         75.1         75.6         72.6         69.8         73.9         73.4         61.8
+p27   cqadupstack                   67.2         67.7         68.6         69.8         71.0         70.5         69.8         70.9         66.5
+p27   fever                         83.0         83.0         83.3         84.0         85.0         84.0         83.8         84.9         84.3
+p27   quora                         78.3         78.5         79.5         80.6         81.3         80.3         80.4         81.3         76.9
+p27   robust04                      68.7         72.2         75.0         76.8         77.2         76.4         76.3         76.7         71.4
+p27   trec-news                     64.6         68.0         70.6         68.9         65.0         61.8         67.4         70.6         71.6
+p28   bioasq                        61.4         63.3         64.6         67.0         67.8         65.4         66.3         68.6         56.0
+p28   bright                        39.9         41.7         43.2         44.4         44.4         43.0         43.7         45.0         43.2
+p28   miracl-en                     59.3         60.9         62.7         64.5         66.3         64.4         64.8         65.9         60.0
+p28   signal1m                      55.1         59.5         64.2         63.6         58.9         54.1         61.3         64.7         62.2
+all   macro-average                 61.5         63.3         64.9         66.1         66.0         64.3         65.4         66.8         62.7
+  anchor(fit) - anchor(1.0): -0.0038 [-0.0057; -0.0019], p=0.0001, positive in 3/15
+  anchor(0.75) - anchor(1.0): -0.0009 [-0.0024; +0.0007], p=0.2730, positive in 5/15
+  anchor(0.5) - anchor(1.0): -0.0075 [-0.0104; -0.0045], p=0.0001, positive in 3/15
+  anchor(fit) - range: -0.0081 [-0.0096; -0.0067], p=0.0001, positive in 1/15
+  anchor(0.75) - range: -0.0051 [-0.0063; -0.0040], p=0.0001, positive in 2/15
+  anchor(0.75) - fixed: +0.0175 [+0.0139; +0.0213], p=0.0001, positive in 13/15
+ceiling: parameters fitted on all the queries of each collection (in sample), percent of oracle, and the beta with the highest ceiling
+                             anchor(0.0) anchor(0.25)  anchor(0.5) anchor(0.75)  anchor(1.0) anchor(1.25)        range    best beta   mean beta chosen with 10 labels
+p22   arguana                       49.2         49.8         50.1         50.8         51.7         49.8         51.9     anchor(1.0)   0.64
+p22   climate-fever                 49.8         50.9         52.6         55.3         56.4         55.8         56.3     anchor(1.0)   0.73
+p22   hotpotqa                      79.3         79.5         80.8         82.5         83.8         83.3         83.9     anchor(1.0)   0.74
+p22   nq                            65.0         65.0         65.2         66.5         68.3         67.3         68.4     anchor(1.0)   0.80
+p22   scidocs                       50.9         52.8         55.1         56.9         56.6         54.3         57.7    anchor(0.75)   0.69
+p22   webis-touche2020              76.5         78.6         79.2         79.2         76.5         74.1         77.1    anchor(0.75)   0.51
+p27   cqadupstack                   71.1         71.7         72.4         73.1         74.4         73.4         74.4     anchor(1.0)   0.71
+p27   fever                         85.4         85.4         85.4         85.6         86.8         85.7         86.5     anchor(1.0)   0.62
+p27   quora                         80.1         80.7         81.5         82.4         83.2         81.8         83.3     anchor(1.0)   0.73
+p27   robust04                      72.8         75.7         78.4         79.6         79.6         79.4         79.2    anchor(0.75)   0.83
+p27   trec-news                     69.0         72.0         75.1         73.3         69.8         66.8         74.7     anchor(0.5)   0.55
+p28   bioasq                        65.9         67.6         69.6         71.3         71.7         69.9         72.6     anchor(1.0)   0.76
+p28   bright                        50.5         52.0         53.7         54.7         54.3         53.7         54.5    anchor(0.75)   0.69
+p28   miracl-en                     62.6         64.0         65.8         67.9         69.9         68.7         70.0     anchor(1.0)   0.84
+p28   signal1m                      60.9         65.9         70.1         68.9         63.9         60.9         69.7     anchor(0.5)   0.62
+all   macro-average                 65.9         67.4         69.0         69.9         69.8         68.3         70.7
+
+=== bge-reranker-base: percent of oracle F1, 10 labelled queries ===
+                             anchor(0.0) anchor(0.25)  anchor(0.5) anchor(0.75)  anchor(1.0) anchor(1.25)  anchor(fit)        range        fixed
+p22   arguana                       36.9         37.4         39.1         39.5         40.0         39.8         38.7         41.3         40.8
+p22   climate-fever                 61.6         63.8         65.9         67.4         66.8         64.9         66.3         67.5         62.1
+p22   hotpotqa                      86.1         86.4         87.0         86.9         86.4         85.1         86.9         87.0         82.7
+p22   nq                            61.9         63.4         64.8         66.8         67.4         66.2         65.9         67.7         62.6
+p22   scidocs                       45.1         47.4         49.0         48.6         46.7         43.2         48.3         49.3         48.9
+p22   webis-touche2020              69.7         69.9         70.2         69.9         69.0         67.5         68.7         70.1         69.0
+p27   cqadupstack                   65.1         65.9         67.0         68.3         68.5         67.3         67.3         68.7         64.4
+p27   fever                         93.4         93.3         93.3         93.4         93.4         93.7         93.3         93.4         94.0
+p27   quora                         73.4         73.5         74.0         75.2         75.7         75.2         75.1         75.8         72.6
+p27   robust04                      65.6         70.7         73.3         73.0         70.8         65.5         71.3         73.0         68.8
+p27   trec-news                     64.1         68.7         69.5         68.6         64.9         60.3         66.8         69.7         68.0
+p28   bioasq                        57.4         59.7         61.9         63.7         64.7         62.9         63.1         65.2         54.2
+p28   bright                        34.7         35.7         37.0         38.5         39.3         39.3         39.1         39.9         40.5
+p28   miracl-en                     58.4         60.5         62.9         64.3         64.4         62.4         63.7         64.6         60.2
+p28   signal1m                      52.8         57.0         58.9         58.9         55.7         51.4         56.8         59.8         59.9
+all   macro-average                 61.7         63.6         64.9         65.5         64.9         63.0         64.8         66.2         63.3
+  anchor(fit) - anchor(1.0): -0.0012 [-0.0029; +0.0006], p=0.1950, positive in 5/15
+  anchor(0.75) - anchor(1.0): +0.0026 [+0.0015; +0.0038], p=0.0001, positive in 8/15
+  anchor(0.5) - anchor(1.0): -0.0009 [-0.0030; +0.0012], p=0.3944, positive in 6/15
+  anchor(fit) - range: -0.0067 [-0.0078; -0.0056], p=0.0001, positive in 0/15
+  anchor(0.75) - range: -0.0029 [-0.0039; -0.0019], p=0.0001, positive in 1/15
+  anchor(0.75) - fixed: +0.0150 [+0.0114; +0.0185], p=0.0001, positive in 10/15
+ceiling: parameters fitted on all the queries of each collection (in sample), percent of oracle, and the beta with the highest ceiling
+                             anchor(0.0) anchor(0.25)  anchor(0.5) anchor(0.75)  anchor(1.0) anchor(1.25)        range    best beta   mean beta chosen with 10 labels
+p22   arguana                       44.5         44.5         45.0         45.2         45.0         44.6         45.9    anchor(0.75)   0.66
+p22   climate-fever                 64.8         67.1         68.9         70.5         69.9         68.4         70.1    anchor(0.75)   0.72
+p22   hotpotqa                      87.8         88.2         88.9         89.0         88.3         87.2         88.8    anchor(0.75)   0.45
+p22   nq                            65.8         66.2         67.5         69.5         70.7         68.8         70.3     anchor(1.0)   0.78
+p22   scidocs                       50.6         53.1         54.6         54.5         51.8         48.0         54.7     anchor(0.5)   0.55
+p22   webis-touche2020              74.4         74.0         74.6         74.9         73.5         72.2         74.9    anchor(0.75)   0.60
+p27   cqadupstack                   69.2         69.6         70.3         71.5         72.0         70.7         72.1     anchor(1.0)   0.66
+p27   fever                         94.0         94.0         94.0         94.0         94.1         94.3         94.1    anchor(1.25)   0.30
+p27   quora                         75.5         75.8         76.3         77.2         78.6         77.3         78.6     anchor(1.0)   0.72
+p27   robust04                      69.8         73.6         76.7         77.6         74.4         69.9         76.9    anchor(0.75)   0.58
+p27   trec-news                     68.4         74.1         73.3         72.5         69.7         65.1         73.4    anchor(0.25)   0.45
+p28   bioasq                        61.6         63.3         65.5         67.5         68.0         66.8         68.6     anchor(1.0)   0.81
+p28   bright                        46.8         47.4         48.2         49.8         50.3         51.0         50.7    anchor(1.25)   0.66
+p28   miracl-en                     62.3         63.4         66.2         67.6         67.4         65.7         67.7    anchor(0.75)   0.78
+p28   signal1m                      59.4         63.4         65.2         65.2         61.8         58.2         65.3     anchor(0.5)   0.63
+all   macro-average                 66.3         67.9         69.0         69.8         69.0         67.2         70.1

@@ -1,0 +1,38 @@
+seed 1 dl19: 42 queries, 848 s
+seed 1 dl20: 53 queries, 1124 s
+
+== dl19: 42 queries; percent of oracle | difference to greedy-k (F1, p, queries better) ==
+  fixed20                 66.20 % | +0.0064 p=0.000 33/42
+  greedy                  64.90 %
+  EF1-iso(score)          72.18 % | +0.0355 p=0.218 19/42
+  EF1-logit(shape)        74.42 % | +0.0465 p=0.102 22/42
+  EF1-gbm(shape)          70.67 % | +0.0282 p=0.270 20/42
+  EF1-gbm(shape+bm25)     68.79 % | +0.0190 p=0.426 18/42
+  D                       64.92 % | +0.0001 p=0.994 21/42
+  DSHAPE                  65.76 % | +0.0042 p=0.837 16/42
+  DSHAPE+                 65.74 % | +0.0041 p=0.880 15/42
+  DSHAPE+BM25             64.77 % | -0.0006 p=0.979 17/42
+
+== dl20: 53 queries; percent of oracle | difference to greedy-k (F1, p, queries better) ==
+  fixed20                 67.11 % | -0.0084 p=0.467 23/53
+  greedy                  68.93 %
+  EF1-iso(score)          75.28 % | +0.0290 p=0.113 32/53
+  EF1-logit(shape)        78.77 % | +0.0450 p=0.002 37/53
+  EF1-gbm(shape)          79.17 % | +0.0469 p=0.003 36/53
+  EF1-gbm(shape+bm25)     77.73 % | +0.0403 p=0.007 35/53
+  D                       70.76 % | +0.0084 p=0.595 31/53
+  DSHAPE                  74.31 % | +0.0246 p=0.132 28/53
+  DSHAPE+                 75.49 % | +0.0300 p=0.059 33/53
+  DSHAPE+BM25             73.27 % | +0.0198 p=0.226 33/53
+
+== pooled: 95 queries; percent of oracle | difference to greedy-k (F1, p, queries better) ==
+  fixed20                 66.70 % | -0.0018 p=0.775 56/95
+  greedy                  67.09 %
+  EF1-iso(score)          73.86 % | +0.0319 p=0.049 51/95
+  EF1-logit(shape)        76.78 % | +0.0457 p=0.002 59/95
+  EF1-gbm(shape)          75.28 % | +0.0386 p=0.006 56/95
+  EF1-gbm(shape+bm25)     73.64 % | +0.0309 p=0.021 53/95
+  D                       68.09 % | +0.0047 p=0.682 52/95
+  DSHAPE                  70.39 % | +0.0156 p=0.222 44/95
+  DSHAPE+                 71.03 % | +0.0186 p=0.212 48/95
+  DSHAPE+BM25             69.38 % | +0.0108 p=0.417 50/95

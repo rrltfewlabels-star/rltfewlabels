@@ -1,0 +1,47 @@
+relevant = grade >= 2; R = all judged relevant
+held-out             n | percent of oracle: fixed(others) raw(others) drop(others) maxgap | drop - fixed: dF1, p | drop - maxgap: dF1, p
+dl19                42 |   15.3 (k=  1)   69.2   45.4   57.9 | +0.1466, p=0.0000 | -0.0611, p=0.1016
+dl20                53 |   19.1 (k=  1)   72.9   55.8   60.8 | +0.1679, p=0.0000 | -0.0229, p=0.2662
+trec-covid          50 |    2.7 (k=  1)   21.4   19.7   48.7 | +0.0408, p=0.0000 | -0.0695, p=0.0002
+scifact            282 |   50.7 (k=  3)   80.3   75.8   77.6 | +0.1699, p=0.0000 | -0.0117, p=0.2414
+nfcorpus            89 |   42.7 (k=  1)   44.0   56.5   61.1 | +0.0526, p=0.0011 | -0.0176, p=0.1998
+fiqa               517 |   49.8 (k=  1)   50.7   57.8   58.6 | +0.0282, p=0.0031 | -0.0027, p=0.6891
+dbpedia-entity     287 |   47.9 (k=  1)   41.5   60.1   52.1 | +0.0478, p=0.0001 | +0.0317, p=0.0045
+pooled            1320 |   45.8           59.3   62.8   63.6 | +0.0742, p=0.0000 | -0.0033, p=0.4659
+macro-average over collections, percent of oracle: fixed 32.6 | raw 54.3 | drop 53.0 | maxgap 59.5
+
+relevant = grade >= 2; R = relevant among the 200 candidates
+held-out             n | percent of oracle: fixed(others) raw(others) drop(others) maxgap | drop - fixed: dF1, p | drop - maxgap: dF1, p
+dl19                42 |   18.7 (k=  1)   70.6   51.0   57.2 | +0.2140, p=0.0000 | -0.0415, p=0.3229
+dl20                53 |   25.4 (k=  1)   66.1   57.1   61.2 | +0.1931, p=0.0000 | -0.0249, p=0.3673
+trec-covid          50 |    6.0 (k=  1)   28.4   34.6   48.7 | +0.1594, p=0.0000 | -0.0786, p=0.0175
+scifact            282 |   50.7 (k=  3)   80.6   75.8   77.5 | +0.1700, p=0.0000 | -0.0116, p=0.2447
+nfcorpus            89 |   46.1 (k=  1)   48.0   60.0   63.6 | +0.0619, p=0.0008 | -0.0158, p=0.3314
+fiqa               517 |   51.7 (k=  1)   52.7   57.8   59.2 | +0.0244, p=0.0199 | -0.0056, p=0.4365
+dbpedia-entity     287 |   46.9 (k=  1)   41.9   59.4   51.7 | +0.0593, p=0.0000 | +0.0366, p=0.0039
+pooled            1320 |   45.5           58.6   62.1   62.8 | +0.0835, p=0.0000 | -0.0031, p=0.5451
+macro-average over collections, percent of oracle: fixed 35.1 | raw 55.5 | drop 56.5 | maxgap 59.9
+
+relevant = grade >= 1; R = all judged relevant
+held-out             n | percent of oracle: fixed(others) raw(others) drop(others) maxgap | drop - fixed: dF1, p | drop - maxgap: dF1, p
+dl19                43 |    8.2 (k=  1)   76.4   46.0   47.9 | +0.1960, p=0.0000 | -0.0094, p=0.7680
+dl20                54 |   13.6 (k=  1)   78.1   56.2   56.2 | +0.1994, p=0.0000 | +0.0002, p=0.9940
+trec-covid          50 |    1.9 (k=  1)   44.4   35.8   46.5 | +0.0808, p=0.0000 | -0.0255, p=0.1174
+scifact            282 |   27.8 (k=  8)   80.4   69.0   77.6 | +0.2785, p=0.0000 | -0.0577, p=0.0000
+nfcorpus            94 |   29.7 (k=  1)   32.2   45.3   45.9 | +0.0400, p=0.0005 | -0.0016, p=0.8727
+fiqa               517 |   49.8 (k=  1)   51.4   56.4   58.6 | +0.0230, p=0.0183 | -0.0079, p=0.2567
+dbpedia-entity     338 |   26.9 (k=  1)   63.1   49.8   46.5 | +0.0809, p=0.0000 | +0.0115, p=0.1105
+pooled            1378 |   32.7           64.6   57.9   61.1 | +0.1051, p=0.0000 | -0.0133, p=0.0024
+macro-average over collections, percent of oracle: fixed 22.6 | raw 60.9 | drop 51.2 | maxgap 54.2
+
+Traceback (most recent call last):
+  File "~/rlt-few-labels/p19_robustness_transfer.py", line 51, in <module>
+    D = {k: load(*v) for k, v in SETS.items()}
+            ^^^^^^^^
+  File "~/rlt-few-labels/p19_robustness_transfer.py", line 39, in load
+    return np.stack(S), np.stack(C)
+           ^^^^^^^^^^^
+  File "~/.venvs/c2c4/lib/python3.12/site-packages/numpy/_core/shape_base.py", line 454, in stack
+    raise ValueError('need at least one array to stack')
+ValueError: need at least one array to stack
+

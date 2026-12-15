@@ -1,0 +1,65 @@
+fitted on TREC DL (95 queries): fixed depth 13, raw threshold 1.342, margin 3.351, range 0.194; Choppy trained with 5 seeds, 300 epochs
+  done arguana
+  done climate-fever
+  done hotpotqa
+  done nq
+  done scidocs
+  done webis-touche2020
+  done cqadupstack-android
+  done cqadupstack-english
+  done cqadupstack-gaming
+  done cqadupstack-gis
+  done cqadupstack-mathematica
+  done cqadupstack-physics
+  done cqadupstack-programmers
+  done cqadupstack-stats
+  done cqadupstack-tex
+  done cqadupstack-unix
+  done cqadupstack-webmasters
+  done cqadupstack-wordpress
+  done fever
+  done quora
+  done robust04
+  done trec-news
+  done bioasq
+  done bright-aops
+  done bright-biology
+  done bright-earth-science
+  done bright-economics
+  done bright-leetcode
+  done bright-pony
+  done bright-psychology
+  done bright-robotics
+  done bright-stackoverflow
+  done bright-sustainable-living
+  done bright-theoremqa-questions
+  done bright-theoremqa-theorems
+  done miracl-en
+  done signal1m
+
+percent of oracle F1 per unit, nothing fitted on the target collection (BERT-L2)
+                       fixed (DL)  maxgap  adaptive-k  raw (DL)  margin (DL)  range (DL)  choppy-D (DL)  choppy-shape (DL)
+conf unit                                                                                                                 
+p22  arguana                 25.0    46.2        34.0      45.7         16.3        28.1           31.8               24.5
+     climate-fever           31.4    47.9        38.4      43.5         39.8        48.1           46.6               47.1
+     hotpotqa                25.9    77.3        39.7      75.2         55.2        64.1           57.0               58.6
+     nq                      24.3    52.6        30.2      41.6         31.6        32.3           30.3               34.5
+     scidocs                 41.8    48.6        48.6      39.4         50.7        53.7           52.3               50.8
+     webis-touche2020        73.1    53.5        65.1      63.4         73.3        71.8           68.5               70.6
+p27  cqadupstack             22.2    68.4        32.2      66.6         53.0        55.4           45.8               53.4
+     fever                   18.9    70.9        29.6      62.6         43.7        46.3           38.4               48.1
+     quora                   21.6    72.3        31.0      68.3         52.6        54.0           46.3               55.1
+     robust04                67.8    45.4        66.3      20.2         71.0        65.1           46.4               61.5
+     trec-news               63.1    32.1        55.9      13.9         57.6        43.1           32.6               43.6
+p28  bioasq                  39.4    67.9        48.1      64.6         53.7        60.4           52.7               56.0
+     bright                  33.7    25.5        33.6      25.2         35.0        37.7           31.8               34.4
+     miracl-en               42.8    53.7        44.6      41.0         36.3        39.2           36.0               38.9
+     signal1m                60.6    51.8        56.1      43.1         62.9        59.7           55.4               57.3
+macro-average: fixed (DL) 39.4, maxgap 54.3, adaptive-k 43.6, raw (DL) 47.6, margin (DL) 48.9, range (DL) 50.6, choppy-D (DL) 44.8, choppy-shape (DL) 49.0
+units where each rule is best: fixed (DL) 1, maxgap 8, adaptive-k 0, raw (DL) 0, margin (DL) 3, range (DL) 3, choppy-D (DL) 0, choppy-shape (DL) 0
+  margin (DL) - choppy-shape (DL): mean -0.0023 F1, positive in 5/15 units
+  margin (DL) - choppy-D (DL): mean +0.0204 F1, positive in 11/15 units
+  margin (DL) - fixed (DL): mean +0.0569 F1, positive in 12/15 units
+  margin (DL) - maxgap: mean -0.0419 F1, positive in 6/15 units
+  range (DL) - margin (DL): mean +0.0089 F1, positive in 11/15 units
+  choppy-shape (DL) - fixed (DL): mean +0.0591 F1, positive in 9/15 units

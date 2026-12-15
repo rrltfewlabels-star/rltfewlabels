@@ -1,0 +1,183 @@
+  BERT-L2 arguana: 1342 queries, median TAA-k cut 33
+  BERT-L2 climate-fever: 1205 queries, median TAA-k cut 32
+  BERT-L2 hotpotqa: 7285 queries, median TAA-k cut 32
+  BERT-L2 nq: 2857 queries, median TAA-k cut 31
+  BERT-L2 scidocs: 826 queries, median TAA-k cut 32
+  BERT-L2 webis-touche2020: 48 queries, median TAA-k cut 27
+  BERT-L2 cqadupstack-android: 559 queries, median TAA-k cut 32
+  BERT-L2 cqadupstack-english: 1070 queries, median TAA-k cut 28
+  BERT-L2 cqadupstack-gaming: 1353 queries, median TAA-k cut 31
+  BERT-L2 cqadupstack-gis: 640 queries, median TAA-k cut 30
+  BERT-L2 cqadupstack-mathematica: 509 queries, median TAA-k cut 30
+  BERT-L2 cqadupstack-physics: 800 queries, median TAA-k cut 31
+  BERT-L2 cqadupstack-programmers: 615 queries, median TAA-k cut 31
+  BERT-L2 cqadupstack-stats: 429 queries, median TAA-k cut 30
+  BERT-L2 cqadupstack-tex: 1747 queries, median TAA-k cut 29
+  BERT-L2 cqadupstack-unix: 706 queries, median TAA-k cut 31
+  BERT-L2 cqadupstack-webmasters: 358 queries, median TAA-k cut 31
+  BERT-L2 cqadupstack-wordpress: 336 queries, median TAA-k cut 30
+  BERT-L2 fever: 6428 queries, median TAA-k cut 31
+  BERT-L2 quora: 9924 queries, median TAA-k cut 30
+  BERT-L2 robust04: 81 queries, median TAA-k cut 29
+  BERT-L2 trec-news: 53 queries, median TAA-k cut 29
+  BERT-L2 bioasq: 469 queries, median TAA-k cut 32
+  BERT-L2 bright-aops: 57 queries, median TAA-k cut 30
+  BERT-L2 bright-biology: 79 queries, median TAA-k cut 32
+  BERT-L2 bright-earth-science: 105 queries, median TAA-k cut 32
+  BERT-L2 bright-economics: 69 queries, median TAA-k cut 31
+  BERT-L2 bright-leetcode: 98 queries, median TAA-k cut 33
+  BERT-L2 bright-pony: 107 queries, median TAA-k cut 33
+  BERT-L2 bright-psychology: 65 queries, median TAA-k cut 31
+  BERT-L2 bright-robotics: 63 queries, median TAA-k cut 31
+  BERT-L2 bright-stackoverflow: 77 queries, median TAA-k cut 31
+  BERT-L2 bright-sustainable-living: 80 queries, median TAA-k cut 32
+  BERT-L2 bright-theoremqa-questions: 44 queries, median TAA-k cut 27
+  BERT-L2 bright-theoremqa-theorems: 18 queries, median TAA-k cut 31
+  BERT-L2 miracl-en: 734 queries, median TAA-k cut 31
+  BERT-L2 signal1m: 86 queries, median TAA-k cut 30
+
+=== BERT-L2: percent of oracle F1 (41322 queries) ===
+                            adaptive-k     maxgap      taa-k   surprise      fixed       drop      range
+p22   arguana                     34.0       46.2       13.2       39.4       44.0       45.6       45.3
+p22   climate-fever               38.4       47.9       21.0       40.1       44.0       46.9       46.2
+p22   hotpotqa                    39.7       77.3       14.9       72.2       73.8       77.0       77.0
+p22   nq                          30.2       52.6       15.5       48.9       54.2       57.9       58.0
+p22   scidocs                     48.6       48.6       28.1       43.2       47.6       47.9       48.9
+p22   webis-touche2020            65.1       53.5       62.7       60.3       70.4       72.4       71.6
+p27   cqadupstack                 32.2       68.4       14.2       61.7       64.0       67.9       67.7
+p27   fever                       29.6       70.9       10.9       71.7       73.1       75.9       75.7
+p27   quora                       31.0       72.3       14.7       72.8       74.3       78.0       78.0
+p27   robust04                    66.3       45.4       65.4       65.3       66.6       74.3       75.1
+p27   trec-news                   55.9       32.1       73.0       70.5       71.3       62.4       65.6
+p28   bioasq                      48.1       67.9       27.6       53.8       55.4       66.8       67.9
+p28   bright                      33.6       25.5       30.5       31.3       36.1       34.3       34.5
+p28   miracl-en                   44.6       53.7       30.0       43.5       55.0       58.9       58.7
+p28   signal1m                    56.1       51.8       54.0       47.8       57.7       61.2       60.2
+all   macro-average               43.6       54.3       31.7       54.8       59.2       61.8       62.0
+  range - surprise: macro-average +0.0332 F1, positive in 14/15 units
+  drop - surprise: macro-average +0.0321 F1, positive in 14/15 units
+  range - taa-k: macro-average +0.1692 F1, positive in 14/15 units
+  surprise - fixed: macro-average -0.0178 F1, positive in 0/15 units
+  taa-k - fixed: macro-average -0.1538 F1, positive in 1/15 units
+  MiniLM-L6 arguana: 1342 queries, median TAA-k cut 33
+  MiniLM-L6 climate-fever: 1205 queries, median TAA-k cut 31
+  MiniLM-L6 hotpotqa: 7285 queries, median TAA-k cut 31
+  MiniLM-L6 nq: 2857 queries, median TAA-k cut 29
+  MiniLM-L6 scidocs: 826 queries, median TAA-k cut 30
+  MiniLM-L6 webis-touche2020: 48 queries, median TAA-k cut 33
+  MiniLM-L6 cqadupstack-android: 559 queries, median TAA-k cut 32
+  MiniLM-L6 cqadupstack-english: 1070 queries, median TAA-k cut 31
+  MiniLM-L6 cqadupstack-gaming: 1353 queries, median TAA-k cut 30
+  MiniLM-L6 cqadupstack-gis: 640 queries, median TAA-k cut 31
+  MiniLM-L6 cqadupstack-mathematica: 509 queries, median TAA-k cut 29
+  MiniLM-L6 cqadupstack-physics: 800 queries, median TAA-k cut 31
+  MiniLM-L6 cqadupstack-programmers: 615 queries, median TAA-k cut 31
+  MiniLM-L6 cqadupstack-stats: 429 queries, median TAA-k cut 32
+  MiniLM-L6 cqadupstack-tex: 1747 queries, median TAA-k cut 31
+  MiniLM-L6 cqadupstack-unix: 706 queries, median TAA-k cut 31
+  MiniLM-L6 cqadupstack-webmasters: 358 queries, median TAA-k cut 30
+  MiniLM-L6 cqadupstack-wordpress: 336 queries, median TAA-k cut 32
+  MiniLM-L6 fever: 6428 queries, median TAA-k cut 32
+  MiniLM-L6 quora: 9924 queries, median TAA-k cut 30
+  MiniLM-L6 robust04: 81 queries, median TAA-k cut 31
+  MiniLM-L6 trec-news: 53 queries, median TAA-k cut 29
+  MiniLM-L6 bioasq: 469 queries, median TAA-k cut 32
+  MiniLM-L6 bright-aops: 57 queries, median TAA-k cut 30
+  MiniLM-L6 bright-biology: 79 queries, median TAA-k cut 30
+  MiniLM-L6 bright-earth-science: 105 queries, median TAA-k cut 33
+  MiniLM-L6 bright-economics: 69 queries, median TAA-k cut 33
+  MiniLM-L6 bright-leetcode: 98 queries, median TAA-k cut 32
+  MiniLM-L6 bright-pony: 107 queries, median TAA-k cut 19
+  MiniLM-L6 bright-psychology: 65 queries, median TAA-k cut 32
+  MiniLM-L6 bright-robotics: 63 queries, median TAA-k cut 32
+  MiniLM-L6 bright-stackoverflow: 77 queries, median TAA-k cut 32
+  MiniLM-L6 bright-sustainable-living: 80 queries, median TAA-k cut 31
+  MiniLM-L6 bright-theoremqa-questions: 44 queries, median TAA-k cut 30
+  MiniLM-L6 bright-theoremqa-theorems: 18 queries, median TAA-k cut 34
+  MiniLM-L6 miracl-en: 734 queries, median TAA-k cut 30
+  MiniLM-L6 signal1m: 86 queries, median TAA-k cut 30
+
+=== MiniLM-L6: percent of oracle F1 (41322 queries) ===
+                            adaptive-k     maxgap      taa-k   surprise      fixed       drop      range
+p22   arguana                     33.2       49.5       12.8       45.3       46.5       48.1       48.1
+p22   climate-fever               42.2       54.9       20.9       45.9       50.2       52.8       52.4
+p22   hotpotqa                    41.1       83.5       15.7       76.6       78.5       81.8       81.9
+p22   nq                          29.1       56.5       14.7       58.9       62.6       65.7       65.6
+p22   scidocs                     48.0       52.0       29.9       40.8       49.1       51.6       52.6
+p22   webis-touche2020            62.2       48.2       60.9       57.3       61.8       72.6       73.4
+p27   cqadupstack                 33.1       71.7       13.5       64.5       66.5       71.0       70.9
+p27   fever                       29.1       79.2        9.8       82.3       84.3       85.0       84.9
+p27   quora                       32.3       77.6       13.6       75.0       76.9       81.3       81.3
+p27   robust04                    67.9       47.8       72.2       64.7       71.4       77.2       76.7
+p27   trec-news                   61.2       39.0       71.6       69.6       71.6       65.0       70.6
+p28   bioasq                      49.1       68.5       27.9       54.2       56.0       67.8       68.6
+p28   bright                      44.5       44.9       30.1       40.1       43.2       44.4       45.0
+p28   miracl-en                   47.4       62.8       29.3       50.4       60.0       66.3       65.9
+p28   signal1m                    62.9       57.1       48.0       52.7       62.2       58.9       64.7
+all   macro-average               45.6       59.6       31.4       58.6       62.7       66.0       66.8
+  range - surprise: macro-average +0.0444 F1, positive in 15/15 units
+  drop - surprise: macro-average +0.0401 F1, positive in 14/15 units
+  range - taa-k: macro-average +0.2303 F1, positive in 14/15 units
+  surprise - fixed: macro-average -0.0217 F1, positive in 0/15 units
+  taa-k - fixed: macro-average -0.2076 F1, positive in 1/15 units
+  bge-reranker-base arguana: 1342 queries, median TAA-k cut 33
+  bge-reranker-base climate-fever: 1205 queries, median TAA-k cut 32
+  bge-reranker-base hotpotqa: 7285 queries, median TAA-k cut 27
+  bge-reranker-base nq: 2857 queries, median TAA-k cut 33
+  bge-reranker-base scidocs: 826 queries, median TAA-k cut 32
+  bge-reranker-base webis-touche2020: 48 queries, median TAA-k cut 32
+  bge-reranker-base cqadupstack-android: 559 queries, median TAA-k cut 30
+  bge-reranker-base cqadupstack-english: 1070 queries, median TAA-k cut 31
+  bge-reranker-base cqadupstack-gaming: 1353 queries, median TAA-k cut 26
+  bge-reranker-base cqadupstack-gis: 640 queries, median TAA-k cut 32
+  bge-reranker-base cqadupstack-mathematica: 509 queries, median TAA-k cut 31
+  bge-reranker-base cqadupstack-physics: 800 queries, median TAA-k cut 31
+  bge-reranker-base cqadupstack-programmers: 615 queries, median TAA-k cut 31
+  bge-reranker-base cqadupstack-stats: 429 queries, median TAA-k cut 32
+  bge-reranker-base cqadupstack-tex: 1747 queries, median TAA-k cut 32
+  bge-reranker-base cqadupstack-unix: 706 queries, median TAA-k cut 31
+  bge-reranker-base cqadupstack-webmasters: 358 queries, median TAA-k cut 31
+  bge-reranker-base cqadupstack-wordpress: 336 queries, median TAA-k cut 32
+  bge-reranker-base fever: 6428 queries, median TAA-k cut 31
+  bge-reranker-base quora: 9924 queries, median TAA-k cut 27
+  bge-reranker-base robust04: 81 queries, median TAA-k cut 29
+  bge-reranker-base trec-news: 53 queries, median TAA-k cut 26
+  bge-reranker-base bioasq: 469 queries, median TAA-k cut 31
+  bge-reranker-base bright-aops: 57 queries, median TAA-k cut 31
+  bge-reranker-base bright-biology: 79 queries, median TAA-k cut 30
+  bge-reranker-base bright-earth-science: 105 queries, median TAA-k cut 31
+  bge-reranker-base bright-economics: 69 queries, median TAA-k cut 31
+  bge-reranker-base bright-leetcode: 98 queries, median TAA-k cut 33
+  bge-reranker-base bright-pony: 107 queries, median TAA-k cut 32
+  bge-reranker-base bright-psychology: 65 queries, median TAA-k cut 29
+  bge-reranker-base bright-robotics: 63 queries, median TAA-k cut 31
+  bge-reranker-base bright-stackoverflow: 77 queries, median TAA-k cut 32
+  bge-reranker-base bright-sustainable-living: 80 queries, median TAA-k cut 28
+  bge-reranker-base bright-theoremqa-questions: 44 queries, median TAA-k cut 28
+  bge-reranker-base bright-theoremqa-theorems: 18 queries, median TAA-k cut 19
+  bge-reranker-base miracl-en: 734 queries, median TAA-k cut 31
+  bge-reranker-base signal1m: 86 queries, median TAA-k cut 31
+
+=== bge-reranker-base: percent of oracle F1 (41322 queries) ===
+                            adaptive-k     maxgap      taa-k   surprise      fixed       drop      range
+p22   arguana                     31.8       44.8       14.9       39.9       40.8       40.0       41.3
+p22   climate-fever               44.6       69.5       17.5       60.8       62.1       66.8       67.5
+p22   hotpotqa                    40.7       88.9       17.2       80.9       82.7       86.4       87.0
+p22   nq                          33.1       65.3       11.6       60.8       62.6       67.4       67.7
+p22   scidocs                     50.7       45.6       29.4       42.8       48.9       46.7       49.3
+p22   webis-touche2020            60.6       44.5       68.4       62.5       69.0       69.0       70.1
+p27   cqadupstack                 33.9       70.6       14.3       63.5       64.4       68.5       68.7
+p27   fever                       29.2       87.4        9.7       93.0       94.0       93.4       93.4
+p27   quora                       33.6       75.2       16.7       71.0       72.6       75.7       75.8
+p27   robust04                    58.9       37.0       69.2       66.0       68.8       70.8       73.0
+p27   trec-news                   51.2       27.3       63.9       64.2       68.0       64.9       69.7
+p28   bioasq                      47.8       63.6       28.8       56.6       54.2       64.7       65.2
+p28   bright                      37.0       36.5       32.2       40.3       40.5       39.3       39.9
+p28   miracl-en                   49.1       65.0       26.0       56.2       60.2       64.4       64.6
+p28   signal1m                    64.9       46.0       59.7       60.7       59.9       55.7       59.8
+all   macro-average               44.5       57.8       32.0       61.3       63.3       64.9       66.2
+  range - surprise: macro-average +0.0278 F1, positive in 13/15 units
+  drop - surprise: macro-average +0.0222 F1, positive in 13/15 units
+  range - taa-k: macro-average +0.2316 F1, positive in 15/15 units
+  surprise - fixed: macro-average -0.0099 F1, positive in 2/15 units
+  taa-k - fixed: macro-average -0.2137 F1, positive in 1/15 units

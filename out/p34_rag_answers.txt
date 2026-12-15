@@ -1,0 +1,41 @@
+HotpotQA, 1000 queries, reader Qwen/Qwen2.5-1.5B-Instruct, re-ranker MiniLM-L6, cuts capped at 30 passages
+rule          answer F1   exact  contains  passages   tokens  passage F1
+maxgap           0.4123  0.3080    0.3460      2.79      373      0.6948
+adaptive-k       0.4167  0.3050    0.3450      7.69      879      0.3363
+k=5              0.4201  0.3090    0.3560      5.00      599      0.4182
+k=10             0.4234  0.3130    0.3550     10.00     1118      0.2544
+oracle           0.4432  0.3320    0.3770      2.41      331      0.8259
+none             0.1893  0.1350    0.1530      0.00       71      0.0000
+fixed            0.3637  0.2722    0.3032      1.20      205      0.6558
+margin           0.3773  0.2808    0.3152      1.63      251      0.6831
+range            0.3848  0.2866    0.3216      1.70      258      0.6902
+
+mean difference in answer F1 [95 % bootstrap interval], p
+  PRIMARY A  range - fixed: +0.0211 [+0.0116; +0.0309], p=0.0001
+  PRIMARY B  margin - fixed: +0.0137 [+0.0060; +0.0214], p=0.0006
+  secondary  range - k=5: -0.0353 [-0.0590; -0.0117], p=0.0040
+  secondary  range - k=10: -0.0386 [-0.0636; -0.0130], p=0.0014
+  secondary  range - maxgap: -0.0275 [-0.0393; -0.0162], p=0.0001
+  secondary  range - adaptive-k: -0.0320 [-0.0568; -0.0070], p=0.0140
+  secondary  margin - k=5: -0.0428 [-0.0671; -0.0184], p=0.0002
+  secondary  margin - k=10: -0.0461 [-0.0715; -0.0199], p=0.0002
+  secondary  margin - maxgap: -0.0349 [-0.0478; -0.0224], p=0.0001
+  secondary  margin - adaptive-k: -0.0394 [-0.0650; -0.0141], p=0.0026
+  secondary  fixed - k=5: -0.0565 [-0.0816; -0.0312], p=0.0001
+  reference  oracle - range: +0.0584 [+0.0422; +0.0752], p=0.0001
+  reference  range - none: +0.1954 [+0.1693; +0.2232], p=0.0001
+  Holm-adjusted p of the two primary tests: A 0.0002, B 0.0006
+
+exact match, same comparisons
+  range - fixed: +0.0144 [+0.0052; +0.0236], p=0.0016
+  margin - fixed: +0.0086 [+0.0012; +0.0160], p=0.0194
+  range - k=5: -0.0224 [-0.0454; +0.0010], p=0.0640
+  range - k=10: -0.0264 [-0.0508; -0.0012], p=0.0416
+
+answer F1 by stratum of passage F1 relative to fixed depth (queries, rule mean, fixed mean)
+  range   passage F1 higher    630 0.3832 0.3443
+  range   equal                116 0.2931 0.2913
+  range   lower                254 0.4305 0.4447
+  margin  passage F1 higher    645 0.3690 0.3383
+  margin  equal                 89 0.3025 0.3005
+  margin  lower                266 0.4225 0.4463

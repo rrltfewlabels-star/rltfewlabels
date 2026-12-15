@@ -1,0 +1,24 @@
+nq, 1000 queries, reader microsoft/Phi-3.5-mini-instruct, re-ranker bgem3; 10 labelled queries, 200 draws, cuts 1 to 30
+p56a and p57: rule, objective | answer F1, passages, tokens | fixed depth of closest tokens: k, tokens, answer F1, difference [95 % interval] | share of draws above the fixed depth fitted on the same objective | sd over draws
+  fixed    passage F1 | 0.6180  1.31   286 | k= 1   233 0.6223 -0.0043 [-0.0092; +0.0006] | nan | 0.0072
+  margin   passage F1 | 0.6275  1.82   379 | k= 2   406 0.6051 +0.0224 [+0.0080; +0.0370] | 0.82 | 0.0044
+  range    passage F1 | 0.6280  1.74   365 | k= 2   406 0.6051 +0.0229 [+0.0087; +0.0374] | 0.83 | 0.0040
+  fixed    passage F3 | 0.6094  3.27   624 | k= 3   578 0.6054 +0.0040 [-0.0049; +0.0131] | nan | 0.0057
+  margin   passage F3 | 0.6273  3.54   685 | k= 4   752 0.6145 +0.0128 [-0.0011; +0.0272] | 0.96 | 0.0059
+  range    passage F3 | 0.6284  3.26   633 | k= 3   578 0.6054 +0.0231 [+0.0098; +0.0368] | 0.95 | 0.0058
+  fixed    answer     | 0.5992  8.74  1598 | k= 9  1615 0.6043 -0.0052 [-0.0176; +0.0073] | nan | 0.0202
+  margin   answer     | 0.6159  6.93  1288 | k= 7  1267 0.6056 +0.0103 [-0.0039; +0.0246] | 0.76 | 0.0199
+  range    answer     | 0.6147  7.27  1341 | k= 7  1267 0.6056 +0.0091 [-0.0045; +0.0229] | 0.78 | 0.0198
+  margin30 answer     | 0.6143  7.16  1330 | k= 7  1267 0.6056 +0.0087 [-0.0055; +0.0230] | 0.71 | 0.0196
+p56b: threshold calibrated without labels on one half to the mean tokens of a fixed depth m, applied to the other half (mean, lowest, highest over five partitions)
+  m= 2 | margin: tokens   411 against   407, answer F1 difference +0.0203 (+0.0129, +0.0311) | range: tokens   410 against   407, answer F1 difference +0.0245 (+0.0118, +0.0338)
+  m= 3 | margin: tokens   581 against   579, answer F1 difference +0.0249 (+0.0134, +0.0290) | range: tokens   574 against   579, answer F1 difference +0.0249 (+0.0202, +0.0287)
+  m= 5 | margin: tokens   928 against   928, answer F1 difference +0.0111 (+0.0005, +0.0169) | range: tokens   931 against   928, answer F1 difference +0.0093 (+0.0019, +0.0205)
+  m= 8 | margin: tokens  1482 against  1456, answer F1 difference +0.0103 (-0.0000, +0.0179) | range: tokens  1478 against  1456, answer F1 difference -0.0024 (-0.0093, +0.0084)
+  m=10 | margin: tokens  1833 against  1808, answer F1 difference +0.0025 (-0.0079, +0.0236) | range: tokens  1847 against  1808, answer F1 difference +0.0071 (-0.0016, +0.0249)
+  m=15 | margin: tokens  2758 against  2709, answer F1 difference +0.0182 (-0.0023, +0.0369) | range: tokens  2732 against  2709, answer F1 difference +0.0196 (+0.0094, +0.0344)
+p58: instability with other definitions of a correct answer (steps between depths 1 and 10; share of questions correct, wrong, correct again over depths 1 to 30)
+  exact match      : back and forth 0.336 | added passage labelled relevant: wrong to correct 0.1333, correct to wrong 0.0263 | not labelled relevant: wrong to correct 0.0288, correct to wrong 0.0403
+  answer F1 >= 0.3 : back and forth 0.412 | added passage labelled relevant: wrong to correct 0.1616, correct to wrong 0.0303 | not labelled relevant: wrong to correct 0.0337, correct to wrong 0.0421
+  answer F1 >= 0.5 : back and forth 0.408 | added passage labelled relevant: wrong to correct 0.1677, correct to wrong 0.0283 | not labelled relevant: wrong to correct 0.0339, correct to wrong 0.0435
+  answer F1 >= 0.8 : back and forth 0.357 | added passage labelled relevant: wrong to correct 0.1313, correct to wrong 0.0303 | not labelled relevant: wrong to correct 0.0307, correct to wrong 0.0415

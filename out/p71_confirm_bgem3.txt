@@ -1,0 +1,24 @@
+gate bgem3/phi4: 33599 answers; same (question, depth) pairs as p62: True; empty answers 0
+hotpotqa, re-ranker bgem3, reader microsoft/phi-4: 6285 of 6285 new questions with every answer needed (first in permutation order)
+policy        answer F1   exact  passages   tokens
+fixed 8          0.5939  0.4312      8.00     1000
+fixed 9          0.5893  0.4266      9.00     1118
+fixed 10         0.5879  0.4199     10.00     1237
+margin(8)        0.6030  0.4431      7.94      981
+prefix(8)        0.5927  0.4305      8.46     1005
+margin(10)       0.5991  0.4390      9.90     1212
+prefix(10)       0.5830  0.4159     10.50     1239
+answer F1, mean difference [95 % bootstrap interval], p, Holm p over the two (primary tests)
+  margin(8) - fixed 8: +0.0091 [+0.0028; +0.0155], p=0.0072, Holm p=0.0072
+  margin(8) - prefix(8): +0.0104 [+0.0040; +0.0168], p=0.0012, Holm p=0.0024
+cost: mean prompt tokens of margin(8) are -1.9 % of those of fixed 8 (within the 3 % band)
+secondary, descriptive
+  margin(8) - fixed 9: +0.0138 [+0.0073; +0.0201], p=0.0001
+  prefix(8) - fixed 8: -0.0012 [-0.0050; +0.0024], p=0.5180
+  margin(10) - fixed 10: +0.0112 [+0.0050; +0.0173], p=0.0002
+  margin(10) - prefix(10): +0.0161 [+0.0098; +0.0223], p=0.0001
+  prefix(10) - fixed 10: -0.0048 [-0.0089; -0.0009], p=0.0138
+  exact match, margin(8) - fixed 8: +0.0119 [+0.0045; +0.0193], p=0.0016
+  exact match, margin(8) - prefix(8): +0.0126 [+0.0053; +0.0200], p=0.0008
+  answers that are exactly yes or no: fixed 8 0.065, margin(8) 0.066, prefix(8) 0.065; references 0.062
+  effect of the reader, (margin(8) - fixed 8) with phi4 minus the same with qwen7b, 6285 questions: -0.0023 [-0.0110; +0.0061]

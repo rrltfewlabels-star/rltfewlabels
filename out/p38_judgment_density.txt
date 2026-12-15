@@ -1,0 +1,44 @@
+mean relevant passages per query among the candidates, per unit:
+unit
+arguana              1.0
+fever                1.1
+nq                   1.2
+cqadupstack          1.3
+quora                1.5
+hotpotqa             1.7
+climate-fever        1.8
+scidocs              2.5
+miracl-en            2.8
+bright               2.9
+bioasq               4.0
+signal1m             9.6
+webis-touche2020    11.9
+robust04            20.6
+trec-news           25.4
+
+BERT-L2            densely judged (mean R >= 4)    4 units | maxgap 45.7 fixed 66.5 raw 62.3 ratio 64.8 drop 67.6 range 68.1 | range - fixed +0.0065 F1, positive in 3/4
+BERT-L2            sparsely judged (mean R < 4)   11 units | maxgap 57.4 fixed 56.5 raw 54.8 ratio 57.8 drop 59.7 range 59.8 | range - fixed +0.0186 F1, positive in 10/11
+MiniLM-L6          densely judged (mean R >= 4)    4 units | maxgap 48.0 fixed 66.8 raw 64.9 ratio 67.8 drop 68.4 range 71.3 | range - fixed +0.0192 F1, positive in 3/4
+MiniLM-L6          sparsely judged (mean R < 4)   11 units | maxgap 63.7 fixed 61.3 raw 60.3 ratio 62.0 drop 65.1 range 65.2 | range - fixed +0.0239 F1, positive in 11/11
+bge-reranker-base  densely judged (mean R >= 4)    4 units | maxgap 38.7 fixed 66.4 raw 63.0 ratio 67.0 drop 65.1 range 68.1 | range - fixed +0.0079 F1, positive in 3/4
+bge-reranker-base  sparsely judged (mean R < 4)   11 units | maxgap 64.8 fixed 62.1 raw 61.3 ratio 62.8 drop 64.9 range 65.5 | range - fixed +0.0215 F1, positive in 9/11
+
+range minus fixed (F1) per unit, ordered by judgment density:
+                  mean R  BERT-L2  MiniLM-L6  bge-reranker-base
+unit                                                           
+arguana              1.0  +0.0058    +0.0071            +0.0014
+fever                1.1  +0.0182    +0.0058            -0.0062
+nq                   1.2  +0.0200    +0.0201            +0.0336
+cqadupstack          1.3  +0.0178    +0.0244            +0.0223
+quora                1.5  +0.0276    +0.0366            +0.0223
+hotpotqa             1.7  +0.0219    +0.0280            +0.0395
+climate-fever        1.8  +0.0063    +0.0098            +0.0336
+scidocs              2.5  +0.0039    +0.0119            +0.0014
+miracl-en            2.8  +0.0187    +0.0371            +0.0260
+bright               2.9  -0.0022    +0.0045            -0.0013
+bioasq               4.0  +0.0672    +0.0775            +0.0636
+signal1m             9.6  +0.0088    +0.0121            -0.0007
+webis-touche2020    11.9  +0.0044    +0.0412            +0.0035
+robust04            20.6  +0.0391    +0.0290            +0.0208
+trec-news           25.4  -0.0264    -0.0054            +0.0082
+Spearman correlation between mean R and the difference: BERT-L2 -0.17, MiniLM-L6 +0.18, bge-reranker-base -0.05

@@ -1,0 +1,5 @@
+percent of the oracle F1, macro-average over the 15 units; median number of passages kept
+re-ranker           fixed  range | taa-k (code), raw scores: percent, median cut | taa-k (code), sigmoid of the scores: percent, median cut | units where the sigmoid version is higher
+BERT-L2              59.2   62.0 |   19.5 177 |   37.4 18 | 15 of 15
+MiniLM-L6            62.7   66.8 |   20.1 175 |   35.9 18 | 15 of 15
+bge-reranker-base    63.3   66.2 |   25.9 150 |   34.6 18 | 15 of 15

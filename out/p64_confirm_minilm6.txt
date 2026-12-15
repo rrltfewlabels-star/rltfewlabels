@@ -1,0 +1,22 @@
+hotpotqa, re-ranker minilm6, reader Qwen/Qwen2.5-14B-Instruct: 6285 of 6285 new questions with every answer needed (first in permutation order)
+policy        answer F1   exact  passages   tokens
+fixed 8          0.5099  0.4080      8.00      907
+fixed 9          0.5139  0.4119      9.00     1010
+fixed 10         0.5168  0.4135     10.00     1114
+margin(8)        0.4763  0.3807      7.97      899
+prefix(8)        0.5152  0.4134      8.58      912
+margin(10)       0.4893  0.3924     10.05     1109
+prefix(10)       0.5159  0.4105     10.62     1113
+answer F1, mean difference [95 % bootstrap interval], p (secondary, descriptive)
+  margin(8) - fixed 8: -0.0336 [-0.0417; -0.0255], p=0.0001
+  margin(8) - prefix(8): -0.0389 [-0.0470; -0.0306], p=0.0001
+cost: mean prompt tokens of margin(8) are -0.9 % of those of fixed 8 (within the 3 % band)
+secondary, descriptive
+  margin(8) - fixed 9: -0.0376 [-0.0458; -0.0293], p=0.0001
+  prefix(8) - fixed 8: +0.0053 [+0.0002; +0.0103], p=0.0412
+  margin(10) - fixed 10: -0.0275 [-0.0353; -0.0197], p=0.0001
+  margin(10) - prefix(10): -0.0266 [-0.0345; -0.0186], p=0.0001
+  prefix(10) - fixed 10: -0.0009 [-0.0059; +0.0040], p=0.7092
+  exact match, margin(8) - fixed 8: -0.0272 [-0.0352; -0.0193], p=0.0001
+  exact match, margin(8) - prefix(8): -0.0326 [-0.0406; -0.0247], p=0.0001
+  effect of the re-ranker, (margin(8) - fixed 8) with minilm6 minus the same with bgem3, 6285 questions: -0.0091 [-0.0195; +0.0013]

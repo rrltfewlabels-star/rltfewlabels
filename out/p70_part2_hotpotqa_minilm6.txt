@@ -1,0 +1,11 @@
+Part 2, hotpotqa, re-ranker minilm6, 1000 queries, 10 labelled queries, 200 draws; judgment = Phi-4 as judge
+reader qwen7b; over the 31 depths the judge and exact match disagree on a share 0.2404 of the answers; judged correct 0.6061, exact match 0.3755; at ten passages judged 0.6230, answer F1 0.5043
+  answer F1  margin (F1) - k=10: -0.0653 [-0.0898; -0.0408], p=0.0001, Holm p=0.0002
+  answer F1  margin (F3) - margin (F1): +0.0209 [+0.0117; +0.0300], p=0.0001, Holm p=0.0002
+  judged     margin (F1) - k=10: -0.0486 [-0.0752; -0.0224], p=0.0002, Holm p=0.0002
+  judged     margin (F3) - margin (F1): +0.0216 [+0.0113; +0.0319], p=0.0001, Holm p=0.0002
+reader qwen14b; over the 31 depths the judge and exact match disagree on a share 0.2146 of the answers; judged correct 0.5824, exact match 0.3738; at ten passages judged 0.5940, answer F1 0.4807
+  answer F1  margin (F1) - k=10: -0.1192 [-0.1434; -0.0956], p=0.0001, Holm p=0.0002
+  answer F1  margin (F3) - margin (F1): +0.0462 [+0.0368; +0.0554], p=0.0001, Holm p=0.0002
+  judged     margin (F1) - k=10: -0.1262 [-0.1525; -0.1001], p=0.0001, Holm p=0.0002
+  judged     margin (F3) - margin (F1): +0.0447 [+0.0348; +0.0544], p=0.0001, Holm p=0.0002

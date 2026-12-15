@@ -1,0 +1,11 @@
+Part 2, nq, re-ranker bgem3, 1000 queries, 10 labelled queries, 200 draws; judgment = Phi-4 as judge
+reader qwen7b; over the 31 depths the judge and exact match disagree on a share 0.2598 of the answers; judged correct 0.7810, exact match 0.5394; at ten passages judged 0.7950, answer F1 0.6783
+  answer F1  margin (F1) - k=10: -0.0101 [-0.0284; +0.0088], p=0.2896, Holm p=0.2896
+  answer F1  margin (F3) - margin (F1): +0.0122 [+0.0034; +0.0206], p=0.0062, Holm p=0.0124
+  judged     margin (F1) - k=10: -0.0169 [-0.0383; +0.0044], p=0.1202, Holm p=0.1202
+  judged     margin (F3) - margin (F1): +0.0185 [+0.0084; +0.0283], p=0.0001, Holm p=0.0002
+reader qwen14b; over the 31 depths the judge and exact match disagree on a share 0.2603 of the answers; judged correct 0.7760, exact match 0.5324; at ten passages judged 0.7940, answer F1 0.6685
+  answer F1  margin (F1) - k=10: -0.0498 [-0.0711; -0.0292], p=0.0001, Holm p=0.0002
+  answer F1  margin (F3) - margin (F1): +0.0230 [+0.0140; +0.0324], p=0.0001, Holm p=0.0002
+  judged     margin (F1) - k=10: -0.0688 [-0.0908; -0.0467], p=0.0001, Holm p=0.0002
+  judged     margin (F3) - margin (F1): +0.0318 [+0.0216; +0.0417], p=0.0001, Holm p=0.0002

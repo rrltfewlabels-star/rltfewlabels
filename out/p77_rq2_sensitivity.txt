@@ -1,0 +1,108 @@
+
+BERT-L2: 24 collections; largest deviation of the recomputed fixed depth and margin from the stored csv: 0.000000
+             collection  queries  share_k1  slope_all  r2_all  n_without_k1  slope_without_k1  r2_without_k1  pct_fixed  pct_raw  pct_margin
+                   dl19       42      0.02       0.74    0.17            41              0.75           0.18      65.27    69.51       76.38
+                   dl20       53      0.06       0.96    0.44            50              0.95           0.48      65.75    69.55       78.69
+                arguana     1342      0.19       0.49    0.18          1083              0.41           0.16      48.25    43.91       50.75
+          climate-fever     1205      0.15       1.02    0.47          1021              0.92           0.44      49.23    42.47       50.57
+               hotpotqa     7285      0.51       1.06    0.72          3560              0.98           0.65      76.07    76.07       79.26
+                     nq     2857      0.29       1.20    0.59          2032              1.21           0.58      57.08    55.73       61.58
+                scidocs      826      0.11       0.77    0.37           737              0.71           0.36      49.70    44.41       53.12
+       webis-touche2020       48      0.02       1.28    0.60            47              1.33           0.63      72.20    63.92       70.28
+    cqadupstack-android      559      0.34       1.32    0.54           370              1.11           0.47      69.24    69.49       72.34
+    cqadupstack-english     1070      0.32       1.19    0.52           723              1.11           0.51      67.75    67.36       70.40
+     cqadupstack-gaming     1353      0.40       1.28    0.57           818              1.09           0.49      71.99    71.35       73.89
+        cqadupstack-gis      640      0.31       1.29    0.48           442              1.10           0.42      67.95    66.57       69.05
+cqadupstack-mathematica      509      0.24       1.09    0.41           386              0.94           0.36      60.01    59.45       61.02
+    cqadupstack-physics      800      0.31       1.12    0.49           554              0.99           0.45      65.32    66.25       69.43
+cqadupstack-programmers      615      0.31       1.30    0.59           423              1.11           0.52      66.70    66.82       68.12
+      cqadupstack-stats      429      0.34       1.18    0.44           284              1.02           0.41      71.10    72.16       72.43
+        cqadupstack-tex     1747      0.28       1.32    0.48          1250              1.21           0.45      64.01    65.25       68.28
+       cqadupstack-unix      706      0.36       1.32    0.53           455              1.09           0.43      71.79    71.79       72.17
+ cqadupstack-webmasters      358      0.31       1.31    0.45           248              1.03           0.33      68.55    67.64       73.48
+  cqadupstack-wordpress      336      0.32       1.33    0.54           230              1.20           0.53      66.95    67.72       68.66
+                  fever     6428      0.54       1.11    0.66          2986              1.06           0.57      75.72    75.72       77.82
+                  quora     9924      0.54       1.15    0.67          4577              1.18           0.63      76.66    77.21       80.03
+               robust04       81      0.01       0.81    0.27            80              0.85           0.29      69.90    74.40       77.02
+              trec-news       53      0.02       0.32    0.11            52              0.35           0.12      72.12    66.13       65.55
+share of queries whose best cut is one passage: median 0.31, range 0.01 to 0.54
+slope of the score at the best cut on the top score, median over collections: all queries 1.17, without those queries 1.04
+margin above raw in 23 of 24 collections, mean +3.73; raw above fixed in 10
+  Spearman of shift_slope with margin_minus_fixed: +0.02 (p = 0.942)
+  Spearman of slope_all with margin_minus_fixed: -0.19 (p = 0.386)
+  Spearman of slope_without_k1 with margin_minus_fixed: -0.09 (p = 0.677)
+  Spearman of shift_slope with margin_minus_raw: -0.03 (p = 0.900)
+  Spearman of slope_all with margin_minus_raw: -0.37 (p = 0.074)
+  Spearman of slope_without_k1 with margin_minus_raw: -0.19 (p = 0.386)
+
+MiniLM-L6: 22 collections; largest deviation of the recomputed fixed depth and margin from the stored csv: 0.000000
+             collection  queries  share_k1  slope_all  r2_all  n_without_k1  slope_without_k1  r2_without_k1  pct_fixed  pct_raw  pct_margin
+                arguana     1342      0.21       0.68    0.40          1055              0.62           0.41      47.87    48.55       51.59
+          climate-fever     1205      0.23       0.99    0.54           924              0.85           0.49      52.34    49.12       55.56
+               hotpotqa     7285      0.49       0.97    0.63          3685              0.77           0.49      79.18    79.13       83.77
+                     nq     2857      0.41       1.16    0.69          1676              1.15           0.66      65.00    65.00       68.56
+                scidocs      826      0.14       0.85    0.34           713              0.80           0.34      54.90    49.53       54.81
+       webis-touche2020       48      0.02       0.50    0.16            47              0.56           0.17      62.22    74.74       72.66
+    cqadupstack-android      559      0.40       1.23    0.58           334              1.05           0.51      72.81    74.48       75.60
+    cqadupstack-english     1070      0.44       1.23    0.65           595              1.08           0.58      72.69    73.44       77.26
+     cqadupstack-gaming     1353      0.47       1.22    0.63           715              1.04           0.53      74.90    75.75       77.80
+        cqadupstack-gis      640      0.35       1.31    0.49           418              1.10           0.37      68.39    69.50       72.02
+cqadupstack-mathematica      509      0.28       1.10    0.45           367              0.86           0.34      61.32    61.72       67.44
+    cqadupstack-physics      800      0.35       1.10    0.55           516              0.92           0.46      66.46    67.85       72.27
+cqadupstack-programmers      615      0.36       1.27    0.62           395              1.07           0.49      66.61    68.89       73.57
+      cqadupstack-stats      429      0.40       1.15    0.46           258              0.93           0.33      72.47    73.98       73.57
+        cqadupstack-tex     1747      0.35       1.38    0.55          1131              1.24           0.48      68.17    69.45       72.38
+       cqadupstack-unix      706      0.41       1.36    0.66           414              1.15           0.53      73.34    73.05       76.87
+ cqadupstack-webmasters      358      0.35       1.37    0.61           234              1.13           0.48      68.32    66.41       71.45
+  cqadupstack-wordpress      336      0.39       1.28    0.53           204              1.13           0.44      71.76    70.92       71.99
+                  fever     6428      0.73       1.02    0.79          1731              0.92           0.57      85.38    85.38       86.72
+                  quora     9924      0.60       1.01    0.71          3939              0.96           0.61      79.49    80.06       83.21
+               robust04       81      0.04       0.86    0.44            78              0.89           0.50      73.35    72.72       77.93
+              trec-news       53      0.02       0.25    0.06            52              0.23           0.06      73.38    63.02       68.51
+share of queries whose best cut is one passage: median 0.36, range 0.02 to 0.73
+slope of the score at the best cut on the top score, median over collections: all queries 1.12, without those queries 0.94
+margin above raw in 20 of 22 collections, mean +3.31; raw above fixed in 12
+  Spearman of shift_slope with margin_minus_fixed: +0.07 (p = 0.744)
+  Spearman of slope_all with margin_minus_fixed: -0.03 (p = 0.887)
+  Spearman of slope_without_k1 with margin_minus_fixed: -0.09 (p = 0.699)
+  Spearman of shift_slope with margin_minus_raw: -0.63 (p = 0.002)
+  Spearman of slope_all with margin_minus_raw: -0.23 (p = 0.296)
+  Spearman of slope_without_k1 with margin_minus_raw: -0.28 (p = 0.204)
+
+bge-reranker-base: 22 collections; largest deviation of the recomputed fixed depth and margin from the stored csv: 0.000000
+             collection  queries  share_k1  slope_all  r2_all  n_without_k1  slope_without_k1  r2_without_k1  pct_fixed  pct_raw  pct_margin
+                arguana     1342      0.12       0.83    0.48          1178              0.80           0.49      44.53    43.24       43.78
+          climate-fever     1205      0.35       0.87    0.55           783              0.59           0.42      64.85    64.53       69.18
+               hotpotqa     7285      0.38       0.98    0.45          4518              1.06           0.44      84.62    87.78       88.51
+                     nq     2857      0.42       1.07    0.67          1653              0.94           0.58      65.71    65.49       70.02
+                scidocs      826      0.12       0.69    0.36           728              0.63           0.37      52.15    49.30       49.68
+       webis-touche2020       48      0.00       0.75    0.15            48              0.75           0.15      67.61    71.79       69.06
+    cqadupstack-android      559      0.36       1.02    0.55           356              0.76           0.42      66.02    66.06       70.49
+    cqadupstack-english     1070      0.42       1.11    0.65           617              0.88           0.54      71.15    71.57       76.86
+     cqadupstack-gaming     1353      0.44       1.07    0.62           762              0.83           0.48      73.38    73.77       75.78
+        cqadupstack-gis      640      0.32       1.05    0.46           436              0.86           0.39      68.72    69.70       69.91
+cqadupstack-mathematica      509      0.27       1.01    0.49           374              0.75           0.40      63.51    62.69       65.64
+    cqadupstack-physics      800      0.32       0.98    0.52           544              0.72           0.40      65.18    64.03       70.07
+cqadupstack-programmers      615      0.35       1.10    0.58           398              0.80           0.43      70.30    71.57       72.23
+      cqadupstack-stats      429      0.34       1.11    0.49           282              0.85           0.39      69.61    70.62       70.87
+        cqadupstack-tex     1747      0.31       1.12    0.51          1207              0.92           0.44      65.28    65.38       68.73
+       cqadupstack-unix      706      0.36       1.14    0.64           452              0.88           0.51      70.34    69.80       72.25
+ cqadupstack-webmasters      358      0.32       1.12    0.62           244              0.91           0.54      65.68    66.53       69.79
+  cqadupstack-wordpress      336      0.33       1.13    0.53           226              0.91           0.45      67.94    66.51       68.40
+                  fever     6428      0.88       1.07    0.46           769              0.84           0.24      94.29    94.00       93.98
+                  quora     9924      0.49       1.09    0.55          5015              0.94           0.46      75.14    75.77       78.43
+               robust04       81      0.04       0.68    0.48            78              0.68           0.53      71.06    66.79       72.05
+              trec-news       53      0.04       0.22    0.07            51              0.17           0.06      65.76    64.19       67.30
+share of queries whose best cut is one passage: median 0.34, range 0.00 to 0.88
+slope of the score at the best cut on the top score, median over collections: all queries 1.06, without those queries 0.83
+margin above raw in 20 of 22 collections, mean +2.36; raw above fixed in 11
+  Spearman of shift_slope with margin_minus_fixed: -0.12 (p = 0.608)
+  Spearman of slope_all with margin_minus_fixed: +0.18 (p = 0.422)
+  Spearman of slope_without_k1 with margin_minus_fixed: +0.19 (p = 0.385)
+  Spearman of shift_slope with margin_minus_raw: -0.22 (p = 0.323)
+  Spearman of slope_all with margin_minus_raw: -0.03 (p = 0.903)
+  Spearman of slope_without_k1 with margin_minus_raw: -0.08 (p = 0.710)
+
+Figure 3 (MiniLM-L6)
+bioasq: 469 queries, best cut is one passage in 27.7 %; slope 0.94 (R2 0.53) with all, 0.90 (R2 0.50) with the other 339
+trec-news: 53 queries, best cut is one passage in 1.9 %; slope 0.25 (R2 0.06) with all, 0.23 (R2 0.06) with the other 52

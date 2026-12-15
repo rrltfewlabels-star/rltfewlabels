@@ -1,0 +1,53 @@
+hotpotqa, 1000 queries, reader microsoft/Phi-3.5-mini-instruct, re-ranker bgem3; every rule fitted and evaluated on cuts 1 to 30; 5 partitions into 500 fitting and 500 evaluation queries
+controls on all queries (cut chosen per query with its own labels; smallest cut among ties)
+control                       answer F1   exact  passages   tokens   answer F1 over tied cuts: lowest, highest
+fixed depth 5                    0.5094  0.3630      5.00      743
+fixed depth 10                   0.4922  0.3450     10.00     1442
+best cut of passage F1           0.5420  0.3940      1.87      311   0.5395, 0.5489
+best cut of passage F3           0.5506  0.4000      2.34      374   0.5506, 0.5506
+best cut of answer F1            0.6879  0.5140      3.46      542
+
+fitted rules, mean over the evaluation halves (fixed depth 5: 0.5141, fixed depth 10: 0.4972 on the same halves)
+rule    fitted on      n  answer F1      sd   exact  passages   tokens
+fixed   passage F1    10     0.4722  0.0521  0.3408      1.60      279
+fixed   passage F1    50     0.4925  0.0462  0.3612      1.80      304
+fixed   passage F1   200     0.5163  0.0100  0.3816      2.00      332
+fixed   passage F1   500     0.5163  0.0100  0.3816      2.00      332
+margin  passage F1    10     0.4757  0.0154  0.3404      1.92      321
+margin  passage F1    50     0.4928  0.0089  0.3568      2.27      367
+margin  passage F1   200     0.4842  0.0166  0.3484      2.00      331
+margin  passage F1   500     0.4878  0.0134  0.3528      2.08      343
+range   passage F1    10     0.4804  0.0142  0.3436      1.66      285
+range   passage F1    50     0.4946  0.0103  0.3576      1.90      318
+range   passage F1   200     0.4994  0.0128  0.3624      2.04      337
+range   passage F1   500     0.5010  0.0099  0.3644      2.04      338
+fixed   passage F3    10     0.5169  0.0092  0.3808      2.40      387
+fixed   passage F3    50     0.5123  0.0113  0.3768      2.20      358
+fixed   passage F3   200     0.5125  0.0112  0.3768      2.40      386
+fixed   passage F3   500     0.5123  0.0113  0.3768      2.20      358
+margin  passage F3    10     0.4898  0.0160  0.3548      2.24      364
+margin  passage F3    50     0.5035  0.0157  0.3588      3.00      464
+margin  passage F3   200     0.5011  0.0156  0.3596      2.84      443
+margin  passage F3   500     0.5068  0.0109  0.3628      2.99      463
+range   passage F3    10     0.4923  0.0170  0.3532      2.74      430
+range   passage F3    50     0.5122  0.0078  0.3688      2.86      444
+range   passage F3   200     0.5096  0.0132  0.3688      2.54      403
+range   passage F3   500     0.5102  0.0132  0.3676      2.80      436
+fixed   answer F1     10     0.4974  0.0444  0.3536      9.40     1353
+fixed   answer F1     50     0.5120  0.0094  0.3704      4.60      693
+fixed   answer F1    200     0.5096  0.0148  0.3676      4.80      717
+fixed   answer F1    500     0.5103  0.0104  0.3676      6.00      886
+margin  answer F1     10     0.4672  0.0221  0.3252     19.91     2804
+margin  answer F1     50     0.4886  0.0256  0.3440      9.25     1325
+margin  answer F1    200     0.5090  0.0130  0.3624      7.02     1016
+margin  answer F1    500     0.5073  0.0172  0.3588      8.39     1206
+range   answer F1     10     0.4680  0.0349  0.3216     19.35     2718
+range   answer F1     50     0.4811  0.0247  0.3392      8.64     1232
+range   answer F1    200     0.5018  0.0252  0.3592      6.71      972
+range   answer F1    500     0.5034  0.0240  0.3596      6.81      984
+
+differences in answer F1 per partition (mean, lowest, highest over the five partitions)
+  n= 10: margin(answer) - fixed(answer) -0.0302 (-0.0660, +0.0356) | range(answer) - fixed(answer) -0.0294 (-0.0985, +0.0342) | margin(answer) - margin(passage F1) -0.0084 (-0.0459, +0.0516) | margin(passage F3) - fixed(passage F3) -0.0271 (-0.0471, -0.0151)
+  n= 50: margin(answer) - fixed(answer) -0.0233 (-0.0544, -0.0008) | range(answer) - fixed(answer) -0.0308 (-0.0514, -0.0053) | margin(answer) - margin(passage F1) -0.0042 (-0.0284, +0.0182) | margin(passage F3) - fixed(passage F3) -0.0088 (-0.0260, +0.0011)
+  n=200: margin(answer) - fixed(answer) -0.0006 (-0.0141, +0.0134) | range(answer) - fixed(answer) -0.0078 (-0.0466, +0.0197) | margin(answer) - margin(passage F1) +0.0248 (+0.0066, +0.0530) | margin(passage F3) - fixed(passage F3) -0.0114 (-0.0269, -0.0043)
+  n=500: margin(answer) - fixed(answer) -0.0030 (-0.0193, +0.0054) | range(answer) - fixed(answer) -0.0070 (-0.0351, +0.0110) | margin(answer) - margin(passage F1) +0.0195 (+0.0097, +0.0420) | margin(passage F3) - fixed(passage F3) -0.0055 (-0.0096, -0.0016)
