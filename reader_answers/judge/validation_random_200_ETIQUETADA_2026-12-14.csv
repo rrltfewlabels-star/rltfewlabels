@@ -1,0 +1,201 @@
+id,question,reference answers,candidate answer,label (correct / incorrect)
+1,Thomas Francis Murphy had a role in which 2008 comedy film?,Leatherheads,no,incorrect
+2,What is the main difference between the game Plateau and the game Colt Express?,Colt Express is a railway-themed,number of players,incorrect
+3,"What game was a Philadelphia native, who played college basketball at the University of North Carolina, selected for?",2001 NBA All-Star Game,2016 NCAA Championship Game,incorrect
+4,Were Basil Dean and Francis Ford Coppola both alive at some point in time?,yes,yes,correct
+5,"Which breed was bred first, the English Water Spaniel or the Estonian Hound?",The English Water Spaniel,Estonian Hound,incorrect
+6,"Jessica Lee, former MP for Erewash, served as Parliamentary Private Secretary to the experienced representative for Beaconsfield, when he held which office?",Attorney General,Attorney General,correct
+7,Were both Sinclair Research and the Wave Mate Bullet founded in the 1970s?,yes,no,incorrect
+8,What is the first name of the mother of the artist who interpreted Karla  Bonoff's Tell Me Why ?,Naomi,Naomi,correct
+9,"What is the best known novel from the author of ""Laura Warholic""?","""Darconville’s Cat""",Laura,incorrect
+10,"The 2000–01 A.S. Roma season had several important signings, one of which was a player that Javier Zanetti referred to him as being what kind of player?","""hardest player"" he has played with","the ""hardest player""",correct
+11,Are Joe Walsh and Chester Bennington both guitarists?,no,No,correct
+12,What year was the magazine that Stanley Bing spent a decade at founded in?,1933,1929,incorrect
+13,"Which musician, Ciaran Gribbin or Brett Scallions, is a member of the post-grunge band Fuel?",Brett Allen Scallions,Brett Scallions,correct
+14,Are K. Subash and Jason Bateman from the same country?,no,No,correct
+15,What city was the capital of the Ostrogothic Kingdom and the birth place of Ornella Fiorentini?,"Ravenna (] , also locally ] ; Romagnol: ""Ravèna"" ) is the capital city of the Province of Ravenna",Ravenna,correct
+16,"Just Before I Go stars an actress who plays what character in the series ""24""?",Kim Bauer,Chloe O'Brian,incorrect
+17,"How high on the US ""Billboard"" Hot 100 chart did Dan Smith's song reach in 2013?",number 5,no,incorrect
+18,What is the call sign of the airline that operates the flight with United Express Flight 3411 incident?,Brickyard,United,incorrect
+19,The boxer that defeated Oliver Lavigilante in the 2012 Summer Olympics is of what nationality?,a Ghanaian boxer,Ghanaian,correct
+20,What was Terry Owen's son's profession after retiring from football?,racehorse breeder and owner,racehorse breeder and owner,correct
+21,What is one of the most successful retro-clones that is no longer supported by Wizards of the Coast?,Old School Reference and Index Compilation,OSRIC,correct
+22,"Robert Allen ""Bob"" Case is best known for inspiring the naming of which initial area of low pressure developed off Atlantic Canada on October 29?",1991 Perfect Storm,The 1991 Perfect Storm,correct
+23,Muslim Mahammad oglu Magomayev is the grandfther of what Soviet Azerbaijani singer who was dubbed the King of Songs?,Muslim Magometovich Magomayev,Muslim Magomayev,correct
+24,Tigerair is a budget airline and subsidiary of what Singaporean flag carrier?,Singapore Airlines Limited,Singapore Airlines,correct
+25,"Which was released first, Kolejka or Ghettopoly?",Ghettopoly,Ghettopoly,correct
+26,This singer of A Rather Blustery Day also voiced what hedgehog?,Sonic,Sonic,correct
+27,Are Waco Regional Airport and Idaho Falls Regional Airport both city owned airports?,yes,yes,correct
+28,Who starred in a 2015 zombie film with Northern Irish actor?,Dougray Scott,Jesse Metcalfe,incorrect
+29,What supernatural horror film did Miles Doleac have a role in?,Sleepy Hollow,Treme,incorrect
+30,John Roger Kirkpatrick Scott was a member of the U.S. House of Representatives from a Commonwealth that borders what to the east?,New Jersey,Pennsylvania,incorrect
+31,Where is the movie from that is directed by Raymond Yip and stars the winner of Miss Chinese International Pageant of 1988?,Hong Kong,Hong Kong,correct
+32,The Death of Cook depicts the death of James Cook at a bay on what coast?,Kona coast,Hawaiian,incorrect
+33,"""Clydebuilt"" is on the south bank of what river?",the River Clyde,Yangtze,incorrect
+34,What video game character did the voice actress in the animated film Alpha and Omega voice?,"Kairi in the video game series ""Kingdom Hearts"".",Salty,incorrect
+35,Tile Kolup pretended to be a member of what House?,Hohenstaufen,Frederick II,incorrect
+36,Where was the coach of the 1999 Oklahoma State Cowboys football team hired in 2013?,Boulder High School,Boulder High School,correct
+37,Are the Kabataş Erkek Lisesi school and the Küçüksu Palace located in the same city?,yes,yes,correct
+38,Pandikona and Berger Blanc Suisse are both what kinds of animals?,dogs,dogs,correct
+39,Which author dedicated a 1985 romance novel to the author who did in 2009 and wrote under the pen name Gwyneth Moore?,Eva Ibbotson,no,incorrect
+40,Are both Snowboard Magazine and The Believer sporting magazines?,no,no,correct
+41,In what year did construction begin on the stadium where the 2013 America East Men's Lacrosse Tournament was held?,in 2000,2013,incorrect
+42,Is Rice University or Stanford University further west?,Stanford University,Stanford University,correct
+43,What other jobs did the actress Olivia Munn from Mortdecai have?,model,actress and model,correct
+44,SpongeBob SquarePants 4D: The Great Jelly Rescue was a sequel to which cel-shaded film found at aquariums and theme parks?,SpongeBob SquarePants 4-D,SpongeBob SquarePants 4-D,correct
+45,Were both the Battle of Saipan and the Battle of Manila fought by American forces?,yes,no,incorrect
+46,The retired American professional basketball player Walt Williams attended this institution in 1988 that is in which conference today?,Big Ten Conference,ACC,incorrect
+47,What crossroads is the town located 10 km north of the Charcoal Tank Nature Reserve located?,Newell Highway,no,incorrect
+48,Which mechanical device which engages and disengages power transmission  uses brake fluid?,hydraulic clutch,no,incorrect
+49,"Was Pennsylvania State University or University of California, San Francisco founded first?",Pennsylvania State University,"University of California, San Francisco",incorrect
+50,"what is the group called that Dianne Morgan and Joe Wilkinson a part of in the BBC comedy ""Two Episodes of Mash""",the deadpan sketch group,Two Episodes of Mash,incorrect
+51,Don Holmes played for the football club that is based in what eastern suburb of Perth?,Bassendean,Bassendean,correct
+52,How many years after Madrugada's final concert did Sunday Driver become popular?,one,2,incorrect
+53,What occupations do Charles Burnett and Alan J. Pakula have in common?,"film director, film producer, writer","director, writer",correct
+54,"Rowland Salley's best-known tune is ""Killing the Blues"", which has been most recently covered by which American singer-songwriter active mainly in the outlaw country music and Southern rock genres?",Shooter Jennings,Shooter Jennings,correct
+55,Which building near Piazza San Fedele is the world's oldest shopping mall?,Galleria Vittorio Emanuele II,Paddock Arcade,incorrect
+56,"Which writer won the Nobel Prize, William H. Gass or Naguib Mahfouz?",Naguib Mahfouz,Naguib Mahfouz,correct
+57,What nationality was Oliver Reed's character in the film Royal Flash?,Prussian,English,incorrect
+58,"What type of elevation does Aldgate railway station, Adelaide and Aldgate, South Australia have in common?",Hills,no,incorrect
+59,When was the medieval fortress abandoned that is to the north of Yellowcraig?,end of the 17th century,no,incorrect
+60,In what year was the son of Max Weinreich born?,1926,1926,correct
+61,What is the total circulation of the magazine that called Ohio State Route 78 one of the most scenic highways nationwide?,Car and Driver,no,incorrect
+62,What was the sequel of the game that e was published by U.S. Gold in 1992?,Fade to Black,Flashback,incorrect
+63,Teacher's Pet was both a movie and what?,television series,TV series,correct
+64,Was either Craig Melville or Grover Jones born in Indiana?,"Jones was born in Rosedale, Indiana",No,incorrect
+65,What city is the band that recorded Renegade from?,Chicago,Chicago,correct
+66,"What magazine has been contributed to by the poet who created the album ""The Nikki Giovanni Poetry Collection""?",PEN America,Ploughshares,incorrect
+67,What dance academy did the starring actress from The Glory of Tang Dynasty graduate from?,Beijing Dance Academy,Beijing Dance Academy,correct
+68,What colloquial umbrella do Rutgers and the many Ivy league schools fall under?,colonial colleges,no,incorrect
+69,"In 2010, what was the population for a state which is known for Annalee Dolls?","6,241",300000,incorrect
+70,"The player also known as  ""O Fenômeno"" is responsible for popularized a soccer move first reported to be used by what player?",Law Adam,Law Adam,correct
+71,Ronald Reagan and George H. W. Bush both held which position in office?,President of the United States,President,correct
+72,What city is the army division that conducted Operation Blue Hearts in the Korean War based out of?,"Fort Hood, Texas",Pohang,incorrect
+73,Who is the mother of the princess who opened Middleton Grange Shopping Centre in 1970?,Princess Elizabeth,Frances Shand Kydd,incorrect
+74,What is the name of the Kegeyli District in the Turkic language spoken in Karakalpakstan?,Kegeyli rayonı,Kegeyli rayonı,correct
+75,"Murray Seafield St George Head most recognised for which song from the concept album and subsequent musical ""Chess"" by Tim Rice, Benny Andersson and Björn Ulvaeus?",One Night in Bangkok,"""One Night in Bangkok""",correct
+76,"U.S. Representative Mike Conaway is investigating interference in what US elections with the help of American attorney, politician and former prosecutor Trey Gowdy and Tom Rooney?",2016 United States elections,2016 United States elections,correct
+77,"The rock band Sugar Ray began as a funk metal band, while the band Das Damen was considered what?",alternative rock,alternative rock,correct
+78,When did the car depicted on the cover of Pentastar: In the Style of Demons cease production?,1974,1976,incorrect
+79,"Which tennis player is younger, John Newcombe or Květa Peschke?",Květa Peschke,yes,incorrect
+80,Are Couroupita and Graptopetalum plants both native to central America?,yes,No,incorrect
+81,"How long is the bridge in the Öresund Region that connect Copenhagen, Denmark and Malmo, Sweden?",8 km,8 km,correct
+82,"Of which painting was this German dancer, actress, and writer who lived during the Weimar period and appeared in the 1918 German silent drama film ""The Story of Dida Ibsen"" the subject?",an Otto Dix painting,Otto Dix painting,correct
+83,Kevin Yorn an American entertainment attorney who represents an Australian actor who  played the role of Josh Taylor in what soap opera?,Neighbours,Neighbours,correct
+84,Are both movies Nerdcore Rising and What Would Jesus Buy? focused on similar topics?,no,no,correct
+85,"The author of ""We Were Soldiers Once… And Young"" received what military decoration for valor?",Distinguished Service Cross,no,incorrect
+86,"Who collaborated with Rihanna on the album release ""Numb""?",Eminem,Eminem,correct
+87,"Which magazine eventually had more monthly publications, Vogue or Y'all?",Y'all,no,incorrect
+88,"Professional cyclist Sara Symington competed in which Olympic Games held in Sydeney, Australia?",2000 Summer Olympic Games,2000 Summer Olympics,correct
+89,W41AP is a station owned by the daily newspaper serving what nearby city in Erie County?,Port Clinton,North Tonawanda,incorrect
+90,Jun Ji-hyun rose to fame after her as a girl in a film that's title means what?,"""That Bizarre Girl""",The Sea,incorrect
+91,"What is the name of the largest film production company in Hong Kong that won the ""Best Cinematography"" at the 21st Asia Pacific Film Festival?",Shaw Brothers,no,incorrect
+92,Who is the mother of the king that Walchelin de Ferriers was principal captain to?,Duchess Eleanor of Aquitaine,King Richard I,incorrect
+93,Where is the casino that Summer Nights takes place in?,"Las Vegas Strip in Paradise, Nevada",Flamingo Las Vegas,correct
+94,The memorial commemorating a 1941 Japanese surprise attack was designed by whom?,Alfred Preis,Alfred Preis,correct
+95,"The man Tony Bennet called ""The Father of Rock and Roll"" once toured with what singer who once auditioned for ""Junior Junction"", and landed a recording contract in her teens?",Lola Dee,Lola Dee,correct
+96,Are Jeff Ragsdale and Millard Webb both authors?,no,No,correct
+97,"Which band has the guitarist Gorden Mack, Red House Painters or Daughtry?",Red House Painters,Red House Painters,correct
+98,"Who was born first, Sathish Kalathil or Jacques Feyder?",Jacques Feyder,Jacques Feyder,correct
+99,When was the federal US law made that was responsible for shutting down Braniff Airways?,1978,no,incorrect
+100,"The author of ""The New American Story "" served three terms as a US Senator from what state?",New Jersey,Michigan,incorrect
+101,What else was Baghdad known as during the Abbasid Caliphate?,the City of Peace,City of Peace,correct
+102,"Which game can have more players, The Magic Labyrinth or Shogun?",Shogun,no,incorrect
+103,The lamp used in many lighthouses is similiar to this type of lamp patented in 1780 by Aimé Argand?,Argand lamp,yes,incorrect
+104,"In what year was the narrator of ""Blackadder's Christmas Carol"" born?",1959,1959,correct
+105,What did the screewriter for a 2013 psychological thriller film directed by Denis Villeneuve get a Goya Award nomination for Best Adapted Screenplay at the 27th Goya Awards for?,"""Invader (Invasor)""",Invader (Invasor),correct
+106,On which coast can the California Aqueduct and the Lake Washington Ship Canal be found?,west,West Coast,correct
+107,Which Missing You actor was born August 17 1993?,Yoo Seung-ho,Yoo Seung-ho,correct
+108,Are Stanley Elkin and Anne Tyler from the same country?,yes,No,incorrect
+109,"Who does the previous Vice President of Production at the animation studio that is owned and operated by Viacom, currently work for?",Cartoon Network Studios,Viacom Entertainment Group,incorrect
+110,What did the second First Lady to be born outside the United States or areas that would become part of the United States do before marrying?,fashion model,fashion model,correct
+111,Is the Virgilia found in Africa? And is Koeleria found all over?,yes,Yes,correct
+112,"In what year was the drummer from the album ""Angel of Retribution"" born?",1961,2005,incorrect
+113,What is the middle name of the singer who recorded Would You Like to Take a Walk? with Louis Armstrong in 1951,Jane,Bertha,incorrect
+114,Both Alexander Hall and Pierre Morel are involved in which profession?,film director,no,incorrect
+115,Minneapolis hip hop collective member that released album in 2006?,P.O.S,P.O.S,correct
+116,"The subject of McGinniss' 1983 book ""Fatal Vision"" was convicted of murder in what year?",1979,1979,correct
+117,Who founded Methodism along with the man who was also part of the revival movement in England and the Great Awakening in the United States?,George Whitefield,Charles Wesley,incorrect
+118,"What is the genre of the 1991 film that featured the song ""Breakin' the Rules"" ?",science fiction drama,no,incorrect
+119,What was the job of the character Jack Nicholson played in a 1992 French-American biographical crime film directed by Danny DeVito?,Teamsters leader,Teamsters leader,correct
+120,"Which long-established US university is older: University of California, Berkeley or Syracuse University?","University of California, Berkeley",Syracuse University,incorrect
+121,Devilment finally found a stable vocalist in the founding member of which band?,Cradle of Filth,Cradle of Filth,correct
+122,What company produced the 1978 movie based on a book written by a radio playwright and children's book author born in 1900?,Walt Disney Productions,no,incorrect
+123,Orlando Maturana had to compete with what other Colombian retired footballer for the national football team's striker position?,Adolfo José Valencia Mosquera,Iván Valenciano,incorrect
+124,"Which was developed first, Dick Smith Super-80 Computer or Pecom 32?",Dick Smith Super-80,yes,incorrect
+125,Among the prominent members of the Walla Walla expeditions was member of tribe whose reservation is how many square miles in total?,237,237,correct
+126,What type of beliefs does Mount Ida and Rhea have in common?,Greek mythology,mother goddess,incorrect
+127,How large is the shopping mall where KGOT radio station has its studios ?,"728,000 ft²",N/A,incorrect
+128,What space mission is the Rear Admiral astronuat born 1923 known for?,Mercury Seven,Apollo 14,incorrect
+129,What was the name of the hill that was the seat of an estate uphill Aldbury?,Chiltern Hills,Ivinghoe Beacon,incorrect
+130,Nicholas Pinnock stars as Jason Backland in a series direccted by who ?,Hans Rosenfeldt,no director mentioned for the series Marcella in the given passage,incorrect
+131,What is the name of the film directed by Alex Cox  adapted from a 1606 play starring Diana Quick as the Dutchess?,Revengers Tragedy,Revengers Tragedy,correct
+132,Nicholas Medforth-Mills is a grandson to a king who was born on what day and year?,25 October 1921,1 April 1985,incorrect
+133,Cherie Currie and Steve Augeri were both what?,American musician,singer,correct
+134,"Charles Hurt is currently the opinion editor of ""The Washington Times"", Fox News contributor, Breitbart News contributor, and editor of which politically conservative American news aggregation website?",Drudge Report,Drudge Report,correct
+135,"When did the University, of which The Dove Marine Laboratory is a part, gain University status ? ?",1963,1992,incorrect
+136,Nicole Gordon won a silver medal with Sara Petersen int he women's doubles at a competition held in what city?,Manchester,Brisbane,incorrect
+137,What song originally released by an American rock band active in the late 1960's and early 1970's did The Reels do a cover of in 1986?,"""Bad Moon Rising""","""Bad Moon Rising""",correct
+138,Are Robert Philibosian and David Ignatius both politicians?,no,no,correct
+139,"Which Scottish playwright wrote the poem ""Havisham""?",Carol Ann Duffy,Carol Ann Duffy,correct
+140,What is the English translation of the social group which Baran Khan Kudezai was a part of?,grand assembly,Loya jirga,incorrect
+141,The first edition of the Dungeons & Dragons Basic Set was written by a professor at what university?,University of Southern California,Purdue University,incorrect
+142,What professions did S. Sylvan Simon and Danny Cannon have in common?,director and producer,yes,incorrect
+143,The Amsterdam Tournament 2009 was contested by what club that plays their home games at the Wanda Metropolitano?,Club Atlético de Madrid,Atlético Madrid,correct
+144,"Who was born first, Brooklyn Decker or Andy Roddick?",Andrew Stephen Roddick,Andy Roddick,correct
+145,The 2006 NCAA Wrestling Championships crowned Jake Rosholt and another athlete known for powerful punches from what hand?,left,left hand,incorrect
+146,Who directed the film based on the rock opera 5:15 appeared in?,Franc Roddam,Franc Roddam,correct
+147,"Who was elected more times, Daniel Patrick Moynihan or Dennis Kux?","Daniel Patrick ""Pat"" Moynihan",no,incorrect
+148,Are both Superdrag and Collective Soul rock bands?,yes,yes,correct
+149,In between Berghuis v. Thompkins and Mississippi University for Women v. Hogan which one was a  case decided 5-4 by the Supreme Court of the United States?,Mississippi University for Women,Mississippi University for Women v. Hogan,correct
+150,Graveraet River is a tributary of a lake that is shared between which US states ?,"Minnesota to the west, and Wisconsin and the Upper Peninsula of Michigan to the south",Michigan and Wisconsin,correct
+151,"Which singer is also a comic book writer, Max Bemis or Robert Palmer?","Maxim ""Max"" Bemis",Gerard Way,incorrect
+152,What is the company that currently recognizes the sprinting records set by Leni Junker and Florence Griffith-Joyner?,International Association of Athletics Federations,IAAF,correct
+153,What is the rank of the incumbent that RJ Harris challenged in 2010?,the fourth-ranking Republican leader in the House,incumbent,incorrect
+154,What word or phrase is found in both the history of Belgium and cockfighting?,cockpit,cockpit,correct
+155,The Story of the Man Who Turned into a Dog is a type of play that fits into the genre that was founded during what era?,post–World War II,no,incorrect
+156,Was Pepper Keenan or Rob Parissi born first?,"Robert ""Rob"" Parissi",Rob Parissi,correct
+157,Who supervised the sting operation that implicated Evelyn Dawn Knight?,Federal Bureau of Investigation,John Francis Good,incorrect
+158,Are Brainerd Lakes Regional Airport and Sawyer International Airport located in Europe?,no,No,correct
+159,Tim O'Kelly was cast in a film because he resembled a killer nicknamed what?,Texas Tower Sniper,Charles Whitman,incorrect
+160,"When did the rock band that sang ""All Join Hands"" rise to prominence?",early 1970s,no,incorrect
+161,When was the former IBF World title holder born?,born 1 March 1979,2 July 1977,incorrect
+162,Mamie Gummer played the role of Nancy Crozier on the TV series airing on what network?,CBS,CBS,correct
+163,What languages is the journal that Michel Feher semi-regularly blogs for published in?,"French, English and Spanish",French,incorrect
+164,"Which film was released first, The Celluloid Closet or Station to Station?",The Celluloid Closet,The Celluloid Closet,correct
+165,which has more acts Pagliacci or Suor Angelica?,Pagliacci,no,incorrect
+166,What machine has the same name as another machine created by Ludwig Boltzmann?,Boltzmann machine,Boltzmann brain,correct
+167,The Out of Control Tour began in an indoor arena above what?,Manchester Victoria station,Manchester Victoria station,correct
+168,Are Portland International Airport and Gerald R. Ford International Airport both located in Oregon?,no,no,correct
+169,Cistus and Stapelianthus are both forms of what?,flowering plants,no,incorrect
+170,Kasimir Bileski was a noted stamp dealer based in a Canadian province that is bordered by which 2 US states?,North Dakota and Minnesota,Manitoba,incorrect
+171,The fourth episode The Simpsons' seventh season has what kind of theme?,spiritual,Soul-selling,correct
+172,"Which actor appeared in the films ""Just My Luck"" and ""Into the Woods""?",Christopher Whitelaw Pine,Lindsay Lohan,incorrect
+173,Are both Pomeranian and Sporting Lucas Terrier named after a particular person?,no,no,correct
+174,Who is the chairman of the company that operates Suncoast Hotel and Casino?,Bill Boyd,no,incorrect
+175,Alfie Allen played Theon Greyjoy on which show?,Game of Thrones,Game of Thrones,correct
+176,Are Pago Pago International Airport and Hoonah Airport both on American territory?,yes,No,incorrect
+177,Gül Train is a project of which Eurasian political and economic intergovernmental organization?,Economic Cooperation Organisation,Economic Cooperation Organization,correct
+178,When was the creator of Bully Boy born?,3 May 1958,"June 3, 1959",incorrect
+179,The group formed during the summer of 2007 included what girl born in 1987?,Mollie Elizabeth King,Mollie,correct
+180,Scott Sandelin grew up in a town in what Minnesota county?,Saint Louis County,St. Louis,correct
+181,Nikhil Nanda is the son of the insurance advisor in what business?,life insurance,Ritu Nanda,incorrect
+182,When did Peter Capaldi play the role of Mr. Curry in Paddington 2?,2017,2017,correct
+183,"Boulevardier and Earthquake are cocktails, one of which has a french nickname of what?",The Tremblement de Terre,Earthquake,incorrect
+184,"Which former ""Home and Away"" actor stars in the film ""Office Uprising""?",Brenton Thwaites,no,incorrect
+185,Were both the Battle of Saipan and the Battle of Manila fought by American forces?,yes,yes,correct
+186,"Are both, Boise State University and Syracuse University, public colleges?",no,No,correct
+187,"Which playwright lived a longer life, Edward Albee or J. M. Barrie?",Edward Franklin Albee III,Edward Albee,correct
+188,"What song from the fourth studio album made by The Who reached No.4 on the UK charts and No. 19 o nthe U.S. ""Billboard"" Hot 100?",Tommy,Pinball Wizard,incorrect
+189,In which Sottish Region is the castle in which] Sir Roger de Kirkpatrick was born ?,"Dumfries and Galloway,",Borders,incorrect
+190,"Which band has more constant members, Lilys or Ratatat?",Ratatat,Lilys,incorrect
+191,How large is the lake that is near Wyee Point?,110 km2,Lake Macquarie,incorrect
+192,Ernest Foot was the best friend of the fighter pilot who had how many victories?,44,Albert Ball,incorrect
+193,When was the father of Princess Mafalda of Savoy born ?,11 November 1869,1869,correct
+194,"What character in ""Father Ted"" was played by an actor who starred in Death in Paradise?",Father Dougal McGuire,Father Dougal McGuire,correct
+195,Who was the recipient of a prize also given to a player for Chinese club Tianjin Quanjian?,Rivaldo of Milan,Guo Jianmei,incorrect
+196,"The figure skater who was coached to Olympic, World, and national titles by Richard Callaghan was born in what year?",1982,1982,correct
+197,"Just Before I Go stars an actress who plays what character in the series ""24""?",Kim Bauer,Kate Walsh,incorrect
+198,"Who has written more than 300 papers, Semyon Aranovich Gershgorin or Pavel Alexandrov?",Pavel Sergeyevich Alexandrov,Pavel Alexandrov,correct
+199,"Which film does ""Naked Weapon"" follow in the ""Naked"" series?","""Naked Killer""",Naked Killer,correct
+200,"""Outside of Heaven"" is a popular music song which a recording by Eddie Fisher was made at a building that in 1976 was purchased by who for $3 millon?",the Unification Church,the Unification Church,correct
