@@ -1,0 +1,34 @@
+gate: nq, re-ranker minilm6, original labels, all 1000 questions, against out/p76_values_nq_minilm6.json
+  qwen7b margin (F1), 10 labels   passages 2.2453 tokens 376.81 answer F1 0.612206 | stored 2.2453 376.81 0.612206 | identical
+  qwen7b best cut of passage F1   passages 3.7680 tokens 619.39 answer F1 0.709307 | stored 3.7680 619.39 0.709307 | identical
+  phi35 margin (F1), 10 labels   passages 2.2453 tokens 413.73 answer F1 0.566665 | stored 2.2453 413.73 0.566665 | identical
+  phi35 best cut of passage F1   passages 3.7680 tokens 689.36 answer F1 0.652016 | stored 3.7680 689.36 0.652016 | identical
+
+nq, re-ranker minilm6: 999 of 1000 questions have a reference answer that can be matched in a passage (1 are yes or no)
+passages labeled relevant by the collection that contain the answer: 87.3 % of 1187
+passages that contain the answer and are not labeled relevant, per question: 9.33 among the 200 candidates, 3.77 among the first 30
+  original  relevant per question among 200: 1.19; questions with none: 0
+  answer    relevant per question among 200: 10.37; questions with none: 26
+  union     relevant per question among 200: 10.52; questions with none: 0
+
+nq, re-ranker minilm6, reader qwen7b, 999 questions; fixed depth 10: 0.6691 at 1479 tokens
+point                              passages  tokens answer F1 | minus fixed depth 10 [95 % interval] | nearest fixed depth: k, difference [95 % interval]
+margin fitted on original              2.35     392    0.6143 | -0.0548 [-0.0753; -0.0344] |  2 -0.0134 [-0.0283; +0.0020]
+best cut of passage F1, original       3.75     614    0.7100 | +0.0409 [+0.0210; +0.0611] |  4 +0.0606 [+0.0404; +0.0814]
+margin fitted on answer                6.78    1051    0.6526 | -0.0166 [-0.0317; -0.0017] |  7 -0.0147 [-0.0288; -0.0008]
+best cut of passage F1, answer         9.47    1469    0.7054 | +0.0363 [+0.0177; +0.0556] | 10 +0.0363 [+0.0177; +0.0556]
+margin fitted on union                 6.37     989    0.6523 | -0.0168 [-0.0322; -0.0017] |  7 -0.0150 [-0.0292; -0.0009]
+best cut of passage F1, union          9.40    1462    0.7067 | +0.0376 [+0.0190; +0.0563] | 10 +0.0376 [+0.0190; +0.0563]
+margin fitted on answer minus margin fitted on original, answer F1: +0.0383 [+0.0289; +0.0479]
+margin fitted on union minus margin fitted on original, answer F1: +0.0380 [+0.0288; +0.0475]
+
+nq, re-ranker minilm6, reader phi35, 999 questions; fixed depth 10: 0.5931 at 1659 tokens
+point                              passages  tokens answer F1 | minus fixed depth 10 [95 % interval] | nearest fixed depth: k, difference [95 % interval]
+margin fitted on original              2.35     431    0.5680 | -0.0251 [-0.0436; -0.0066] |  2 +0.0125 [-0.0024; +0.0274]
+best cut of passage F1, original       3.75     683    0.6527 | +0.0596 [+0.0403; +0.0793] |  4 +0.0711 [+0.0521; +0.0899]
+margin fitted on answer                6.78    1174    0.5902 | -0.0029 [-0.0169; +0.0111] |  7 -0.0020 [-0.0155; +0.0116]
+best cut of passage F1, answer         9.47    1648    0.6480 | +0.0549 [+0.0364; +0.0736] | 10 +0.0549 [+0.0364; +0.0736]
+margin fitted on union                 6.37    1105    0.5904 | -0.0027 [-0.0168; +0.0115] |  7 -0.0019 [-0.0155; +0.0118]
+best cut of passage F1, union          9.40    1640    0.6479 | +0.0548 [+0.0363; +0.0735] | 10 +0.0548 [+0.0363; +0.0735]
+margin fitted on answer minus margin fitted on original, answer F1: +0.0222 [+0.0132; +0.0311]
+margin fitted on union minus margin fitted on original, answer F1: +0.0224 [+0.0135; +0.0311]

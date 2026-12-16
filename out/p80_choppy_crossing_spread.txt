@@ -1,0 +1,13 @@
+Choppy with the cross-validated recipe at n labeled queries minus the margin rule fitted with ten queries,
+in points of percent of the oracle F1, macro-average over the five collections, one value per training set.
+Retrospective and descriptive (p80_NOTA_2026-12-15.md).
+
+minilm6  n= 30  -1.44 +2.19 -0.64 -1.80 -3.10   mean -0.96   range -3.1 to +2.2   positive in 1 of 5
+minilm6  n=100  +0.96 +3.33 +0.59 +0.04 -1.25   mean +0.73   range -1.2 to +3.3   positive in 4 of 5
+minilm6  n=300  +1.01 +3.97 +1.54 +0.18 +0.46   mean +1.43   range +0.2 to +4.0   positive in 5 of 5
+minilm6  gate: mean at n=100 is +0.73, the article quotes +0.73: PASS
+
+bgem3    n= 30  +0.46 -1.27 -1.35 -1.00 -1.30   mean -0.89   range -1.4 to +0.5   positive in 1 of 5
+bgem3    n=100  +0.55 -0.12 +0.45 +1.69 +0.59   mean +0.63   range -0.1 to +1.7   positive in 4 of 5
+bgem3    n=300  +1.50 +0.99 +1.39 +1.83 +1.14   mean +1.37   range +1.0 to +1.8   positive in 5 of 5
+bgem3    gate: mean at n=100 is +0.63, the article quotes +0.63: PASS
